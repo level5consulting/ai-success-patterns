@@ -703,3 +703,5 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Source: LinkedIn post by Anton Martyniuk, "How Software Development is Viewed" - developers see dozens of decisions (security, testing, edge cases, backups...); vibe-coders see one prompt, "Claude, build me an app. Make no mistakes." Screenshot: records/bubbles-2026-11-29/source-linkedin-post.png (his graphic - credit it, don't reuse it as ours).
 - Greg: "This applies to more than development. It is really the heart of several patterns and needs to be a part of every talk I do."
 - Open: which patterns it anchors, and what our own version of the picture looks like for Greg's audiences.
+- Greg (Nov 29, 10:16): make it a set by role - "how a finance person sees a task, how a supply chain person sees a task, how a project manager sees a task, how a travel agent sees a trip plan vs how people ask an LLM a single question and expect the same results."
+- Plan: one template, many roles. Claude drafts first bubble lists; each is checked by a real practitioner before use (travel: Jen Vodenlich; PM: Greg).
