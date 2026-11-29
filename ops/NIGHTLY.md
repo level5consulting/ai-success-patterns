@@ -338,6 +338,13 @@ Taco 'bout AI Tuesday (Dec 1, Session 4 + Taco Ep 4), Thirsty Thursday (Dec 3 - 
 
 ## Sunday, November 29
 No 4 PM on Sunday.
+- **DONE IN CHAT Nov 25-29 - don't redo (read first):**
+  - Session 4 is **draft 4** on branch overnight-2026-11-22: Embed the Expert replaced Own the Thinking in slot 5 (story bank talk track; "she still rewrites every comment herself"); Act V reveal line ends "And every story in them is one I lived." Slides artifact v8 and the .pptx (8 slides) both updated and checked. Step 1 is a quick confirm only - change nothing.
+  - Time Saved Is Not a Measure draft 2 is done (records/time-saved-is-not-a-measure-draft-2-2026-11-25.md). Skip step 3.
+  - Embed the Expert was already in the library; Greg's new photo-realistic image went live Nov 27 (main). Black Friday post given to Greg.
+  - Pages deploy recovered Nov 25. Hosting: stay on GitHub; HubSpot form test next week with Greg (records/hosting-move-netlify-2026-11-25.md). No Netlify move.
+  - New: "The hidden decisions" (BACKLOG.md) - interview Wed Dec 2 4 PM, red team Thu Dec 3. Do NOT draft it tonight.
+  - Taco post (step 2): Session 4 now says Embed the Expert, not Own the Thinking - match it.
 0. Greg's answers (anything from Tue/Wed); apply; review time.
 0a. Plans in Motion weekly cleanup (Done before Mon Nov 30 -> archive).
 1. **Session 4 final check:** sessions/session-04/ script, slides (https://claude.ai/artifact/JdWfArYazEDefYfAxJVEpn) and .pptx are ready - confirm the .pptx opens and the slide count matches the deck (standing Monday rule); Monday form item linking it.
