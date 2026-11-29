@@ -363,6 +363,7 @@ No 4 PM on Sunday.
 
 ## Wednesday, December 2
 0. Greg's answers; apply; review time.
+- **4 PM in chat - The hidden decisions: LLM interview (Greg, Nov 29).** Run Avoid AI Slop with an LLM Interview with Greg on the idea (BACKLOG.md "The hidden decisions"; source records/bubbles-2026-11-29/). Load the skill; Phase 1 frame was proposed Nov 29 and not yet confirmed. Do NOT draft bubbles or slides before the interview. At the end, propose the red team (Assemble the Team, adversarial voice) for Greg to confirm Thursday 4 PM.
 1. Pattern cadence (as Monday).
 2. Thirsty Thursday clean copy + photo-realistic image prompt (records/image-style.md) in Thursday's form.
 3. **Fable Friday Dec 4** - **The Wizard Who Asked First** (Avoid AI Slop moral; Greg picked it Nov 20); light polish only, moral line ends it, no explaining the joke; image prompt (photo-realistic, wizard world as real people/props - Greg approves); Thursday's form.
@@ -370,6 +371,7 @@ No 4 PM on Sunday.
 
 ## Thursday, December 3
 0. Greg's answers; apply; review time.
+- **The hidden decisions - red team.** Only if Greg confirmed the team at Thursday 4 PM: run Assemble the Team on the interview draft (each voice, then a numbered list with the persona in brackets, decided one at a time with Greg). Not confirmed: put "Is this the right team?" in Friday's form and wait.
 1. Pattern cadence (as Monday).
 2. Fable Friday clean copy in Friday's form.
 3. Next week's plan and sections (theme from Session 5 if planned). Agent feedback item for Friday.
