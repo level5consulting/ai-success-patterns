@@ -698,3 +698,8 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 ## Embed the Expert - out of In Review, Black Friday special (Greg, Nov 26, 2026)
 - Greg: publish Embed the Expert tomorrow (Fri Nov 27) as a Black Friday special. Work it in chat Friday; merge to main only on Greg's "publish".
 - Why now: the story bank (private, customers/comment-helper/story-bank.md) is Embed the Expert in practice; Session 4 (Tue Dec 1) swaps Own the Thinking for Embed the Expert in slot 5, keeping the spoken line "and she still rewrites every comment herself." Still seven patterns.
+
+## The hidden decisions - a core idea for every talk (Greg, Nov 29, 2026)
+- Source: LinkedIn post by Anton Martyniuk, "How Software Development is Viewed" - developers see dozens of decisions (security, testing, edge cases, backups...); vibe-coders see one prompt, "Claude, build me an app. Make no mistakes." Screenshot: records/bubbles-2026-11-29/source-linkedin-post.png (his graphic - credit it, don't reuse it as ours).
+- Greg: "This applies to more than development. It is really the heart of several patterns and needs to be a part of every talk I do."
+- Open: which patterns it anchors, and what our own version of the picture looks like for Greg's audiences.
