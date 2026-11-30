@@ -361,11 +361,11 @@ No 4 PM on Sunday.
 - **Tonight from the form:** (a) bottom three: Serendipity Is Not a Plan - Keep; Speed Is Not a Value Statement - fold into Time Saved Is Not a Measure (note it in that pattern's record, take it off Coming soon on a branch for Publish); The Observability Trap - Keep. Update records/coming-soon-ranking-2026-11-20.md. (b) Story for the private bank: Greg answered "A team that wasn't ready" on the 2026-11-29-story card - add it from customers/comment-helper/story-inbox-2026-11-30.md (private repo) to the story bank in his exact words.
 - **From Sunday night (Nov 29):** read Greg's answers on 2026-11-29-*. session4: if Yes, fix the four Own the Thinking leftovers in sessions/session-04/webinar-session-04.md (on overnight-2026-11-22 or a branch from it) and the page-copy date - script file only; the slides and .pptx are already right. taco: apply his changes to records/taco-ep4-post-2026-11-29.md; clean copy in Tuesday's form only if he changed it. picture: **[4 PM]** confirm frame / interviewer / team, then the interview in chat (load Avoid AI Slop with an LLM Interview; Phase 3 live, one question at a time; questions in records/picture-the-idea-first-prep-2026-11-29.md). Monday night runs the team ONLY on a draft built from his answers and only with a confirmed team. bottom3: update records/coming-soon-ranking-2026-11-20.md and patterns.json; any Park/Drop of a Coming soon card is a site change - stage it, publish only on "publish". Think Together, Not Alone is next in the ranking (Mon Nov 30) - prep only (frame, interviewer, team proposal for Tuesday 4 PM); no draft before Greg's interview.
 - **HubSpot form test (NO Netlify move - Greg, Nov 25: stay on GitHub) - with Greg in chat this week.** Record: records/hosting-move-netlify-2026-11-25.md. Ask Greg on the form which day this week, and which item goes behind the first form. Night runs don't do any of it - it needs Greg's accounts.
-- **Morning, in chat:** board bio changes (c1-6, c8-10 accepted; c4 "about a year at Wehr"; c7 rejected; c11 "told leaders a team wasn't ready for a technology solution") and the Five board questions interview (Carol Brandt persona, Avoid AI Slop with an LLM Interview). Moved from Nov 23. Then check the 9 board leads.
+- **(Moved to Wed Dec 2 afternoon - Greg, Nov 30)** board bio changes (c1-6, c8-10 accepted; c4 "about a year at Wehr"; c7 rejected; c11 "told leaders a team wasn't ready for a technology solution") and the Five board questions interview (Carol Brandt persona, Avoid AI Slop with an LLM Interview). Moved from Nov 23. Then check the 9 board leads.
 0. Greg's answers; apply; review time.
 1. Pattern cadence: one pattern to Greg (research + interview draft), one to a team (only with the 4 PM-confirmed team).
 2. Plain language, next page: post the queued ops/form-queue/2026-11-17-plain-night.json (The Night Shift) as a form item.
-3. Learning prep for Wed Dec 2 (Copilot - Copilot Cowork, m05) **[4 PM]**.
+3. Learning prep for Wed Dec 2 (Copilot - Copilot Cowork, m05) - **approved at 4 PM Nov 30: web research OK tonight.**
 4. Story-bank card.
 
 ## Tuesday, December 1 - Session 4 day
@@ -376,6 +376,8 @@ No 4 PM on Sunday.
 
 ## Wednesday, December 2
 0. Greg's answers; apply; review time.
+- **Morning, in chat (Greg, Nov 30): HubSpot form test** - one pattern page, email + LLM form, HubSpot emails the download link, file in HubSpot's file manager (records/hosting-move-netlify-2026-11-25.md). Check first whether his tier includes the automatic follow-up email. Ask which item goes behind the first form.
+- **Afternoon, in chat (moved again, Greg Nov 30): board bio changes and the Five board questions interview** (Carol Brandt persona, Avoid AI Slop with an LLM Interview), then the 9 board leads. Before the 4 PM hidden-decisions interview.
 - **4 PM in chat - The hidden decisions: LLM interview (Greg, Nov 29).** Run Avoid AI Slop with an LLM Interview with Greg on the idea (BACKLOG.md "The hidden decisions"; source records/bubbles-2026-11-29/). Load the skill; Phase 1 frame was proposed Nov 29 and not yet confirmed. Do NOT draft bubbles or slides before the interview. At the end, propose the red team (Assemble the Team, adversarial voice) for Greg to confirm Thursday 4 PM.
 1. Pattern cadence (as Monday).
 2. Thirsty Thursday clean copy + photo-realistic image prompt (records/image-style.md) in Thursday's form.
