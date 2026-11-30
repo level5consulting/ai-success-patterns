@@ -1,0 +1,29 @@
+{
+ "order": 2026112915,
+ "title": "Stories for the bank",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+ "linkLabel": "Open the plan",
+ "summary": "All unanswered story questions, oldest first (at most 3). Answer any one in the note, or none. Answers go only to the private story bank (customers repo), never this repo. I won't write it for you. (\"A customer surprise\" is removed for good, as you asked.)\n\n**1. A steering committee moment:** Think of a steering committee meeting where the room changed its mind. What was on the table, what turned it, and what did you learn about how decisions really get made?\n\n**2. A team that wasn't ready:** Think of a time you told a leader their team wasn't ready for a specific technology. What did you see that they didn't, how did you say it, and what happened next?\n\n**3. Automation people were proud of doing by hand:** Think of a task people took pride in doing by hand that got automated on your watch. How did the people who did it react, and what did they end up doing instead?",
+ "questions": [
+  {
+   "id": "story",
+   "text": "Your story",
+   "choices": [
+    "Answered in note",
+    "Skip today"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Sunday, November 29",
+ "status": "open"
+}

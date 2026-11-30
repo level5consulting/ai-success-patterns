@@ -108,12 +108,12 @@
   "id": "P54",
   "workstream": "Sessions and content",
   "plan": "Session 4 - One Routine, Seven Patterns",
-  "horizon": "Later",
-  "status": "Planned",
-  "nextStep": "Reveal kept as is (Greg, Nov 17). Records Tue Dec 1 with Taco Ep 4",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Final check Sun Nov 29: pptx 8 slides = deck 8. Four Own the Thinking leftovers + Nov 17 date in the script - your call on the form. Records Tue Dec 1 with Taco Ep 4",
   "due": "2026-12-01",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/tree/overnight-2026-11-16/sessions/session-04"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-session4"
  },
  {
   "id": "P59",
@@ -182,50 +182,47 @@
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
-  "id": "P80",
+  "id": "P86",
   "workstream": "Patterns",
-  "plan": "\"Who carries this?\" lens on the Start-here five",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Published Mon Nov 23 (in chat) - owner and stop-doing lines on the Start-here five",
-  "due": "",
-  "owner": "Greg",
-  "link": "https://aisuccesspatterns.com/#start",
-  "doneDate": "2026-11-23"
- },
- {
-  "id": "P82",
-  "workstream": "Patterns",
-  "plan": "Celebrate the Win - plain-language rewrite and In Review page",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Prompt published Tue Nov 24 (in chat, main dfb271b) - page and prompt both live",
-  "due": "",
-  "owner": "Greg",
-  "link": "https://aisuccesspatterns.com/patterns/30-celebrate-the-win.html",
-  "doneDate": "2026-11-24"
- },
- {
-  "id": "P83",
-  "workstream": "Site",
-  "plan": "Link the Value Worksheet from every pattern's value line",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Published Mon Nov 23 (in chat) - link on all 28 value lines",
-  "due": "",
-  "owner": "Greg",
-  "link": "https://aisuccesspatterns.com/value/",
-  "doneDate": "2026-11-23"
- },
- {
-  "id": "P85",
-  "workstream": "Patterns",
-  "plan": "Pattern cadence: Time Saved Is Not a Measure (was Prove the Delta, Tue Nov 24); Draw the Number moved to last",
+  "plan": "Pattern cadence: Picture the Idea First (with the Design the Visual interview)",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Tue night: team review of your interview draft (Gloria Fenwick adv., Renee Calloway, Dr. Priya Raman, Tom Becker) - 18 changes, one question each, plus lead, When to use it, level, category, the masking question; Coming soon rename staged (Publish / Hold). Draw the Number / Design the Visual: last priority, old name kept (your Nov 24 call). Next: Picture the Idea First Sun Nov 29",
-  "due": "2026-11-29",
-  "owner": "Claude",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-24-timesaved"
+  "nextStep": "Confirm frame, interviewer (Dana Kowalski) and team on the form; interview Mon Nov 30 4 PM in chat; team runs only on a draft from your answers",
+  "due": "2026-11-30",
+  "owner": "Both",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-picture"
+ },
+ {
+  "id": "P87",
+  "workstream": "Sessions and content",
+  "plan": "Taco 'bout AI Tuesday post (Dec 1) - Session 4 + Taco Ep 4",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Draft 1 on the form - Use as is / Change; posts after the Session 4 card is live",
+  "due": "2026-12-01",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-taco"
+ },
+ {
+  "id": "P88",
+  "workstream": "Patterns",
+  "plan": "Coming soon: do the bottom three stay?",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Keep / Park / Drop each - before Dec 6",
+  "due": "2026-12-06",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-bottom3"
+ },
+ {
+  "id": "P89",
+  "workstream": "Patterns",
+  "plan": "The hidden decisions - core idea for every talk, by role",
+  "horizon": "This week",
+  "status": "Planned",
+  "nextStep": "LLM interview Wed Dec 2 4 PM; red team Thu Dec 3 only with a confirmed team",
+  "due": "2026-12-02",
+  "owner": "Both",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/main/BACKLOG.md"
  }
 ]

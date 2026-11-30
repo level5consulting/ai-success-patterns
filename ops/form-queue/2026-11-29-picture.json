@@ -1,0 +1,45 @@
+{
+ "order": 2026112913,
+ "title": "Picture the Idea First - frame, interviewer and team for Monday 4 PM",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/picture-the-idea-first-prep-2026-11-29.md",
+ "linkLabel": "Open the prep file",
+ "summary": "Next on Coming soon (9 of 10 wins). Following your Nov 24 lesson, nothing is drafted - the interview at **Monday 4 PM** comes first (Avoid AI Slop with an LLM Interview). It brings in your Design the Visual interview (\"I can even feed it pictures of stuff I draw on paper\") since you said that idea reads like this one.\n\n**Frame (Phase 1):** A pattern page for leaders and team leads who argue about ideas in paragraphs - so they walk away having AI draw the idea (from words or a paper sketch) before anyone debates it, and the gaps show up in the picture instead of in the meeting.\n\n**Interviewer (Phase 2):** Dana Kowalski - PMO director at a regional health system. Three planning offsites where the strategy was a six-page memo, everyone nodded, and the gaps surfaced at go-live. Whiteboards and Visio never stuck because drawing took longer than arguing. She'll push on whether an AI picture changes the conversation or just makes a prettier memo.\n\n**Proposed team (runs only after you confirm, on a draft built from your answers):**\n1. Frank Novak (adversarial) - plant manager who whiteboards everything himself; an AI picture is a prettier way to be wrong.\n2. Renee Calloway (standing seat) - who redraws the picture every time the idea changes; what comes off her plate.\n3. Dr. Lena Ortiz - strategy director who runs planning offsites; does a picture surface gaps before the argument?\n4. Kevin Pham - first-year team lead, never drawn a process map; can he do it from a napkin photo?\n\nTen candidate interview questions are in the prep file.",
+ "questions": [
+  {
+   "id": "frame",
+   "text": "The frame",
+   "choices": [
+    "Right frame",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "who",
+   "text": "Dana Kowalski as the interviewer",
+   "choices": [
+    "Yes",
+    "Adjust - see note"
+   ]
+  },
+  {
+   "id": "team",
+   "text": "The team",
+   "choices": [
+    "Confirm as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Sunday, November 29",
+ "status": "open"
+}

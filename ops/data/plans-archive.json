@@ -634,5 +634,53 @@
   "owner": "Greg",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
   "doneDate": "2026-11-20"
+ },
+ {
+  "id": "P80",
+  "workstream": "Patterns",
+  "plan": "\"Who carries this?\" lens on the Start-here five",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Published Mon Nov 23 (in chat) - owner and stop-doing lines on the Start-here five",
+  "due": "",
+  "owner": "Greg",
+  "link": "https://aisuccesspatterns.com/#start",
+  "doneDate": "2026-11-23"
+ },
+ {
+  "id": "P82",
+  "workstream": "Patterns",
+  "plan": "Celebrate the Win - plain-language rewrite and In Review page",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Prompt published Tue Nov 24 (in chat, main dfb271b) - page and prompt both live",
+  "due": "",
+  "owner": "Greg",
+  "link": "https://aisuccesspatterns.com/patterns/30-celebrate-the-win.html",
+  "doneDate": "2026-11-24"
+ },
+ {
+  "id": "P83",
+  "workstream": "Site",
+  "plan": "Link the Value Worksheet from every pattern's value line",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Published Mon Nov 23 (in chat) - link on all 28 value lines",
+  "due": "",
+  "owner": "Greg",
+  "link": "https://aisuccesspatterns.com/value/",
+  "doneDate": "2026-11-23"
+ },
+ {
+  "id": "P85",
+  "workstream": "Patterns",
+  "plan": "Pattern cadence: Time Saved Is Not a Measure (was Prove the Delta, Tue Nov 24); Draw the Number moved to last",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "All 18 changes decided; draft 2 written in chat (Nov 25); Coming soon rename published (main 01dbfd2); Governance, Leadership",
+  "due": "2026-11-29",
+  "owner": "Claude",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/time-saved-is-not-a-measure-draft-2-2026-11-25.md",
+  "doneDate": "2026-11-25"
  }
 ]

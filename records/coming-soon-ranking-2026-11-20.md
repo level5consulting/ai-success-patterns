@@ -52,14 +52,15 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 | Tue Nov 24 | Prove the Delta, renamed **Time Saved Is Not a Measure** - DONE Nov 24: interview in chat; team review that night (records/time-saved-team-2026-11-24.md), 18 changes to Greg (form 2026-11-24-timesaved); Coming soon rename staged on overnight-2026-11-24 (22cb7ba) |
 | Wed Nov 25 | NO RUN |
 | Thu Nov 26 | NO RUN |
-| Sun Nov 29 | Picture the Idea First - bring in Greg's Design the Visual interview (records/design-the-visual-interview-2026-11-23.md); it may absorb that idea |
+| Sun Nov 29 | Picture the Idea First - STARTED Nov 29: prep only (records/picture-the-idea-first-prep-2026-11-29.md) - frame, interviewer Dana Kowalski, team proposed (form 2026-11-29-picture); interview Mon Nov 30 4 PM; brings in the Design the Visual interview |
 | Mon Nov 30 | Think Together, Not Alone |
 | Tue Dec 1 | Give Back the Good Work |
 | Wed Dec 2 | Build for the Room |
 | Thu Dec 3 | The Intelligence Layer |
 | Sun Dec 6 onward | Signal vs. Noise, The Model Velocity Excuse, The Commodity Assumption, then the bottom three, then Draw the Number / Design the Visual (last) |
 
-- Open question for Greg (form, before starting any of them): the bottom three (Serendipity Is Not a Plan, Speed Is Not a Value Statement, The Observability Trap - 1 win each) - stay on Coming soon at all?
+- 2026-11-29: Picture the Idea First started (prep only; no draft before Greg's Monday 4 PM interview). Bottom-three question asked on the form (2026-11-29-bottom3).
+- Open question for Greg (form 2026-11-29-bottom3, before starting any of them): the bottom three (Serendipity Is Not a Plan, Speed Is Not a Value Statement, The Observability Trap - 1 win each) - stay on Coming soon at all?
 
 ## Notes for the next session
 - Update this file whenever a pattern starts, moves to In Review, gets published, or the order changes. Mark each row done with the date.

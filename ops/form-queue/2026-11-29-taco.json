@@ -1,0 +1,30 @@
+{
+ "order": 2026112912,
+ "title": "Taco 'bout AI Tuesday post (Tue Dec 1) - Session 4 + Taco Episode 4",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-29/records/taco-ep4-post-2026-11-29.md",
+ "linkLabel": "Open the post file",
+ "summary": "Taco 'bout AI Tuesday.\n\nSeven ingredients, one taco.\n\nSeven small bowls on my counter, each one labeled. AI prepped every bowl. I built the taco, and I took the bite.\n\nThat's how a routine should work when your name is on it.\n\nSession 4 of A Ten-Minute Taco 'bout AI is live: One Routine, Seven Patterns. Carla runs a regional manufacturer, and her board told her to \"be more visible\" on LinkedIn. One prompt and a tool that posted for her got her a public reply: \"Did a bot write this?\"\n\nThe fix is seven patterns, strung into one routine:\n1. Onboard, Don't Program - brief the AI once, and have it play the briefing back.\n2. The Chat Is Not Your Memory - keep the routine in a record, not the chat.\n3. Right Tool, Right Job - find the posts with LinkedIn's own search.\n4. Automate the Invisible - let the AI check and draft. The comment stays hers.\n5. Embed the Expert - a bank of her own true stories. The AI never invents one.\n6. Ghost in the Workflow - write the helper's job down so someone else could run it.\n7. The AI Operations Manager - register the helper like a new hire.\n\nOne pattern is a tip. A string of them is a routine.\n\nAI can prep every ingredient. Nobody else gets to take the bite.\n\nSession link in the first comment.\n\nBringing back the past to help our future.\n\n#AI #AISuccessPatterns #TacoTuesday #Leadership\n\n**First comment:**\nSession 4, One Routine, Seven Patterns - ten minutes, with the prompts: aisuccesspatterns.com/sessions\n\n**Notes:**\n- The sessions page needs the Session 4 card live before this posts (staged when you send the video - Do now in chat Tuesday).\n- The verdict line is the one accepted for Episode 4 (Nov 12). Episode 4's close (\"The secret ingredient was you - it's your name on the taco\") is left for the video, so the post doesn't say it twice.\n",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is",
+    "Change - see note",
+    "Rewrite"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Sunday, November 29",
+ "status": "open"
+}

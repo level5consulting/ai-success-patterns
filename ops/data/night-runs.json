@@ -689,10 +689,22 @@
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
   "item": "Sunday run: Greg's answers (Time Saved changes, rename); Plans cleanup; Session 4 final check; Taco 'bout AI Tuesday post; Picture the Idea First starts (with the Design the Visual interview); story card",
+  "status": "Done",
+  "output": "Plans cleanup (P80, P82, P83, P85 archived); Session 4 check (pptx 8 slides = deck 8; 4 script leftovers flagged); Taco post draft 1; Picture the Idea First prep (frame, interviewer, team proposed; no draft); bottom-three question; story card (3 open questions); week-of-2026-11-23 record finalized; 5 form items; no publishes",
+  "needsDecision": "Form: Session 4 script fixes + date; Taco post; Picture the Idea First frame/interviewer/team; bottom three; stories",
+  "notes": "11:21 PM to about 11:50 PM, no stall. Morning review Wed Nov 25: 10:01-10:12 AM CT, 5 items, 35 answers, nothing open.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-29/records/overnight-2026-11-29.md"
+ },
+ {
+  "id": "r57",
+  "night": "2026-11-30",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Monday run: Greg's answers; Picture the Idea First team review only on a draft from the 4 PM interview with a confirmed team; Think Together, Not Alone prep; plain language (The Night Shift) form item; learning prep Wed Dec 2; story card",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",
-  "notes": "No runs Wed Nov 25 / Thu Nov 26 (Thanksgiving).",
+  "notes": "",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  }
 ]

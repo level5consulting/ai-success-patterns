@@ -1,0 +1,38 @@
+{
+ "order": 2026112911,
+ "title": "Session 4 final check - ready to record Tuesday",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-22/sessions/session-04/webinar-session-04.md",
+ "linkLabel": "Open the Session 4 script",
+ "summary": "Final check from the files (changed nothing, as planned):\n\n- **PowerPoint opens:** sessions/session-04/session-04-one-routine-seven-patterns.pptx - 8 slides (title + 7), speaker notes on every slide. Slides 3 and 4 say Embed the Expert (draft 4).\n- **Slides artifact** (https://claude.ai/artifact/JdWfArYazEDefYfAxJVEpn): 8 slides - matches the PowerPoint.\n- **Leftovers in the script file only** (not on the slides): four places still say Own the Thinking - the Act III row of the acts table (\"Carla's own line (Own the Thinking)\"), the slide table rows for slides 3 and 4 (the PowerPoint itself is right), and the session page copy list (\"5. Own the Thinking - rewrite until every sentence is something you'd say\"). The session page copy is also dated **November 17, 2026** - the session is now Tuesday, December 1.\n\nProposed text for the page copy item 5: \"5. Embed the Expert - keep a bank of your own true stories; the AI never invents one.\"",
+ "questions": [
+  {
+   "id": "fix",
+   "text": "Fix the four Own the Thinking leftovers in the script to Embed the Expert (item 5 as written above)?",
+   "choices": [
+    "Yes",
+    "Change - see note",
+    "No"
+   ]
+  },
+  {
+   "id": "date",
+   "text": "Change the session page copy date from November 17 to December 1, 2026?",
+   "choices": [
+    "Yes",
+    "No - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Sunday, November 29",
+ "status": "open"
+}

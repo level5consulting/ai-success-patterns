@@ -1,0 +1,49 @@
+{
+ "order": 2026112914,
+ "title": "Coming soon: do the bottom three stay?",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/coming-soon-ranking-2026-11-20.md",
+ "linkLabel": "Open the ranking record",
+ "summary": "From your Nov 20 pairwise ranking, three patterns won only 1 of 10 matchups. They would start the week of Dec 6 or later. Each its own question - Keep (stays on Coming soon in order), Park (off the site, kept in BACKLOG), or Drop.\n\n- **Serendipity Is Not a Plan**\n- **Speed Is Not a Value Statement** - note: Time Saved Is Not a Measure may already cover some of this.\n- **The Observability Trap**",
+ "questions": [
+  {
+   "id": "s1",
+   "text": "Serendipity Is Not a Plan",
+   "choices": [
+    "Keep",
+    "Park",
+    "Drop"
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "Speed Is Not a Value Statement",
+   "choices": [
+    "Keep",
+    "Park",
+    "Drop",
+    "Fold into Time Saved Is Not a Measure"
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "The Observability Trap",
+   "choices": [
+    "Keep",
+    "Park",
+    "Drop"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Sunday, November 29",
+ "status": "open"
+}
