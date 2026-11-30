@@ -705,3 +705,9 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Open: which patterns it anchors, and what our own version of the picture looks like for Greg's audiences.
 - Greg (Nov 29, 10:16): make it a set by role - "how a finance person sees a task, how a supply chain person sees a task, how a project manager sees a task, how a travel agent sees a trip plan vs how people ask an LLM a single question and expect the same results."
 - Plan: one template, many roles. Claude drafts first bubble lists; each is checked by a real practitioner before use (travel: Jen Vodenlich; PM: Greg).
+
+## Pairwise backlog ranking - pattern or add-on? (Greg, Nov 30, 2026)
+- Greg: "I think this pairwise backlog grooming is something we should add to the library. Is it a pattern or an add on"
+- Used twice: Coming soon ranking (Nov 20, records/coming-soon-ranking-2026-11-20.md) and In Review ranking (Nov 30, records/in-review-ranking-2026-11-30.md). Tool: one-page pairwise picker built in minutes; result pasted into the record and drives the night shift's order.
+- Claude's lean (not decided): add-on to The Night Shift (or The Chat Is Not Your Memory) - pairwise ranking isn't new or AI-specific; the AI part is building the tool fast and feeding the ranked record to unattended work. Could be a pattern if the interview shows an AI-specific problem.
+- Next: LLM interview, then a red team - AFTER the hidden-decisions interview (Wed Dec 2) and its red team (Thu Dec 3). Greg, Nov 30: "after". Put it in next week's plan.

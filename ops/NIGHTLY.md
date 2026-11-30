@@ -387,7 +387,7 @@ No 4 PM on Sunday.
 - **The hidden decisions - red team.** Only if Greg confirmed the team at Thursday 4 PM: run Assemble the Team on the interview draft (each voice, then a numbered list with the persona in brackets, decided one at a time with Greg). Not confirmed: put "Is this the right team?" in Friday's form and wait.
 1. Pattern cadence (as Monday).
 2. Fable Friday clean copy in Friday's form.
-3. Next week's plan and sections (theme from Session 5 if planned). Agent feedback item for Friday.
+3. Next week's plan and sections (theme from Session 5 if planned). Include: **Pairwise backlog ranking - pattern or add-on?** LLM interview in chat, then a red team (BACKLOG.md, Nov 30) - after the hidden-decisions work. Agent feedback item for Friday.
 4. Story-bank card.
 
 ## Sunday, November 8 - Greg's Nov 6 form answers to apply
