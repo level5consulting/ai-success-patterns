@@ -43,7 +43,7 @@ The loop (Greg's version only): the comments point people to the same patterns t
 | Pre-roll | 0:00-0:10 (not counted) | 0 | Greg's line. |
 | I - The Leader's Anxiety | 0:00-1:00 | 1 | "Be more visible on LinkedIn." Carla has no time and no idea what to say. |
 | II - The Operator's Grind | 1:00-2:30 | 2 | One prompt, one tool, one shortcut. An almost-right bot comment under a VP of Operations' tough-quarter post. "Did a bot write this?" |
-| III - The Hero Moment | 2:30-7:30 | 3, screen, 4, 5 | Live: brief the helper (Onboard), then the record (The Chat Is Not Your Memory). Talk track over slide 4: the middle four happened, including Carla's own line (Own the Thinking). Slide 5: the new-hire row (The AI Operations Manager). |
+| III - The Hero Moment | 2:30-7:30 | 3, screen, 4, 5 | Live: brief the helper (Onboard), then the record (The Chat Is Not Your Memory). Talk track over slide 4: the middle four happened, including Carla's story bank (Embed the Expert). Slide 5: the new-hire row (The AI Operations Manager). |
 | IV - The Value Hypothesis | 7:30-9:00 | 6 | Two measures: minutes a day, conversations started. Generic numbers only. |
 | V - The Outcome Realized | 9:00-10:00 | 7 | A reply - a real conversation - is the win. The reveal. The taco callback. One ask. |
 
@@ -179,8 +179,8 @@ Replace your second sentence with this: "When ours retired, we had him quote ten
 | 0 | Title | Series title block, plain light background, small taco mark as in Sessions 2-3. | "A Ten-Minute Taco 'bout AI" / "Session 4: One Routine, Seven Patterns" / "Greg Stellflue - aisuccesspatterns.com" / "Bringing back the past to help our future." | Pre-roll line over this slide. |
 | 1 | I | A plain, invented comment box (not LinkedIn's real design or logo). Small clock: "40 min." | "Be more visible." | Carla, the board chair's ask, forty minutes for one "Great post!" Button. |
 | 2 | II | An invented post card: "VP of Operations - after a tough quarter" / "Tough quarter. We missed our numbers, and that's on us." Under it Carla's almost-right comment and a reply "Did a bot write this?" No real names, faces or companies. | "Did a bot write this?" | One prompt, the extension, the tough-quarter post. LinkedIn's automated-comments line. Button. |
-| 3 | III intro | The string, seven beads: Onboard, Don't Program and The Chat Is Not Your Memory solid at the start, four dashed middle beads (Right Tool, Right Job / Automate the Invisible / Own the Thinking / Ghost in the Workflow) in white on dark red for contrast, The AI Operations Manager solid at the end. | "Here's the list" / "Strings, not singles." / "Solid: we show it. Dashed: it happened every morning - we talk it through." | About 20 seconds, then switch to the screen. |
-| 4 | III, Part C | Four cards (Right Tool, Right Job / Automate the Invisible / Own the Thinking / Ghost in the Workflow) and one before-and-after line labeled "AI's draft" (struck through) and "Carla's line." Own the Thinking's card: "One specific thing from the post, one from her own experience." | "It happened every morning." | Talk track for the middle four; Carla's prepared line. |
+| 3 | III intro | The string, seven beads: Onboard, Don't Program and The Chat Is Not Your Memory solid at the start, four dashed middle beads (Right Tool, Right Job / Automate the Invisible / Embed the Expert / Ghost in the Workflow) in white on dark red for contrast, The AI Operations Manager solid at the end. | "Here's the list" / "Strings, not singles." / "Solid: we show it. Dashed: it happened every morning - we talk it through." | About 20 seconds, then switch to the screen. |
+| 4 | III, Part C | Four cards (Right Tool, Right Job / Automate the Invisible / Embed the Expert / Ghost in the Workflow) and one before-and-after line labeled "AI's draft" (struck through) and "Carla's line." Embed the Expert's card: "Her stories, on file - The helper starts from her own bank of true stories. She still rewrites every word." | "It happened every morning." | Talk track for the middle four; Carla's prepared line. |
 | 5 | III, Part D | One tracker row like a new-hire record: helper, what it does, when it runs, owner, "Useful this week? Very." | "Register it like a new hire." (The AI Operations Manager) | Shown from the slide, not live. "You have a stray." |
 | 6 | IV | Two cards, each with "Your number" in large type. | "Minutes a day." / "Conversations started." (replies and threads) / "Insert your own numbers." | Two-week test. LinkedIn line. Judgment call on the number. Value realized from pattern usage. Generic only. |
 | 7 | V | The invented comment box again: "We've had the same problem with quotes. How did you handle it?" / "A reply. A real conversation." | "Every word under her name is hers." / "Pick one thing you do every day. Add the next pattern." / "The prompts and the list: aisuccesspatterns.com/sessions" / "Bringing back the past to help our future." | The reply is the win. Before-and-after line. Reveal. Taco callback. One ask. Sign-off. |
@@ -190,7 +190,7 @@ Slide notes for the builder:
 - No pattern numbers anywhere. Names only.
 
 ## Session page copy (final - sessions page card)
-**Session 4 - November 17, 2026 - One Routine, Seven Patterns**
+**Session 4 - December 1, 2026 - One Routine, Seven Patterns**
 **One Routine, Seven Patterns**
 Carla's board wants her "more visible" on LinkedIn. One prompt and a tool that posts for her get her a public reply under a tough-quarter post: "Did a bot write this?"
 In this session, Greg Stellflue builds the fix: brief the AI once, keep the routine in a record, rewrite every draft until it's yours, and register the helper like a new hire. Seven patterns, one routine.
@@ -201,7 +201,7 @@ In this session, Greg Stellflue builds the fix: brief the AI once, keep the rout
 2. The Chat Is Not Your Memory - keep the routine in a record, not the chat.
 3. Right Tool, Right Job - find the posts with LinkedIn's own search.
 4. Automate the Invisible - let the AI check and draft; the comment stays yours.
-5. Own the Thinking - rewrite until every sentence is something you'd say.
+5. Embed the Expert - keep a bank of your own true stories; the AI never invents one.
 6. Ghost in the Workflow - write the helper's job down so someone else could run it.
 7. The AI Operations Manager - register the helper like a new hire.
 
