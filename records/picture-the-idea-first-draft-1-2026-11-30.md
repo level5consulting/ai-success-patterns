@@ -30,7 +30,7 @@ It isn't only for PMO leads. A CMO should use it to build out a roadmap of their
 ## Related patterns
 Avoid AI Slop with an LLM Interview; Assemble the Team; Onboard, Don't Program; Test Adversarially; Automate the Invisible [Synthesized - from "the drawing is the invisible part that should be automated"].
 
-## Open for Greg
-- Level and category (not discussed).
-- The Design the Visual interview (Nov 23) - fold any of it in, or keep separate?
-- The PPM story names no company; keep it that way on the public page?
+## Decided (Greg, Nov 30, 5:12 PM)
+- Level: Practice. Category: In the chat.
+- No company named in the PPM story.
+- Design the Visual fold-ins: suggestions given in chat; Greg to pick.
