@@ -84,8 +84,8 @@ The loop (Greg's version only): the comments point people to the same patterns t
 - "This chat won't remember tomorrow. So the routine doesn't live here. It lives in a record."
 - Ask the AI to write the briefing and today's rules into a short record (paste-in 2). It comes back as a page Carla can save.
 - Add one line on camera: "Always get the post's link." "Week one, she lost a post because it came without its link. One line in the record, and the helper has asked for it every day since."
-- Open a fresh chat, paste the record, ask "What's your job today?" It answers from the record. Line to land: "New chat, same helper. The memory is the record, not the chat."
-- **Recording rule - Greg's exact save line** if the fresh chat misses the link rule: "That's why you read the record back. Here's the line - always get the post's link. One line, and it's back on the job." Point at the line and move on.
+- (Greg, Dec 1: no fresh-chat demo on camera - show the record the AI created, and stop there.) Line to land: "Tomorrow's chat starts by reading this. The memory is the record, not the chat."
+- (Fresh-chat save line not needed - no fresh chat on camera.)
 
 **Part C - the middle four, as a talk track (about 1:15, slide 4, prepared - not live)**
 - Back to slides. Slide 4 shows the four middle patterns as cards and one before-and-after line, labeled "AI's draft" and "Carla's line."
