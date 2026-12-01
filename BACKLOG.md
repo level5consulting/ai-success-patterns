@@ -721,3 +721,7 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Greg: "With 20 published patterns they are no longer visible on a single page. I like being able to see the start here and the intro above the fold, but I think seeing all 20 patterns is important."
 - Keep: Start here and the intro above the fold. Want: all published patterns visible on the home page (20 now, growing 2 a week).
 - Next: LLM interview Thu Dec 3 in chat with a web page person (Avoid AI Slop with an LLM Interview; interviewer persona is a web/UX designer - propose at the start). Nothing built before the interview; red team after (Greg's rule).
+
+## Sessions: which LLM was on screen (Greg, Dec 1, 2026)
+- Session 1 (Avoid AI Slop): Claude. Session 2 (The Night Shift): Claude. Session 3 (Assemble the Team): Claude.
+- Greg asked (Dec 1) whether to keep using Claude or switch it up for Session 4 onward.
