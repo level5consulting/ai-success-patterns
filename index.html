@@ -18,14 +18,14 @@
   <a class="brand" href="#top">AI Success Patterns</a>
   <input type="checkbox" id="m" aria-label="Show menu"><label class="mbtn" for="m">Menu</label>
   <div class="navs">
-    <nav aria-label="Main"><a href="index.html#patterns" data-cat="all">All patterns <small>20</small></a></nav>
+    <nav aria-label="Main"><a href="index.html#patterns" data-cat="all">All patterns <small>21</small></a></nav>
     <h4>Start here</h4>
     <nav aria-label="Start here" class="startnav"><a href="patterns/05-avoid-ai-slop.html">Avoid AI Slop</a><a href="patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="patterns/15-the-night-shift.html">The Night Shift</a><a href="patterns/08-assemble-the-team.html">Assemble the Team</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a></nav>
     <h4>Patterns by type</h4>
     <details class="pgroup"><summary>In the chat <small>5</small></summary><nav aria-label="In the chat patterns"><a href="patterns/05-avoid-ai-slop.html">Avoid AI Slop with an LLM Interview</a><a href="patterns/01-begin-with-end-in-mind.html">Begin with the End in Mind</a><a href="patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="patterns/09-compressed-apprenticeship.html">The Compressed Apprenticeship</a><a href="patterns/14-embed-the-expert.html">Embed the Expert</a></nav></details>
     <details class="pgroup"><summary>Runs on its own <small>4</small></summary><nav aria-label="Runs on its own patterns"><a href="patterns/04-ai-operations-manager.html">The AI Operations Manager</a><a href="patterns/08-assemble-the-team.html">Assemble the Team</a><a href="patterns/15-the-night-shift.html">The Night Shift</a><a href="patterns/02-onboard-dont-program.html">Onboard Don't Program</a></nav></details>
     <details class="pgroup"><summary>Accuracy <small>5</small></summary><nav aria-label="Accuracy patterns"><a href="patterns/18-avoid-the-naughty-list.html">Avoid the Naughty List</a><a href="patterns/10-models-are-not-good-at-math.html">Models Are Not Good at Everything</a><a href="patterns/07-own-the-thinking.html">Own the Thinking</a><a href="patterns/17-right-tool-right-job.html">Right Tool, Right Job</a><a href="patterns/03-test-adversarially.html">Test Adversarially</a></nav></details>
-    <details class="pgroup"><summary>Governance <small>6</small></summary><nav aria-label="Governance patterns"><a href="patterns/23-ai-friction.html">AI Friction</a><a href="patterns/13-automate-the-invisible.html">Automate the Invisible</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a><a href="patterns/11-productivity-to-headcount-trap.html">The Productivity-to-Headcount Trap</a><a href="patterns/21-redesign-the-stream-not-the-role.html">Redesign the Stream, Not the Role</a><a href="patterns/22-ten-people-one-idea.html">Ten People, One Idea</a></nav></details>
+    <details class="pgroup"><summary>Governance <small>7</small></summary><nav aria-label="Governance patterns"><a href="patterns/23-ai-friction.html">AI Friction</a><a href="patterns/13-automate-the-invisible.html">Automate the Invisible</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a><a href="patterns/29-give-the-meeting-a-facilitator.html">Give the Meeting a Facilitator</a><a href="patterns/11-productivity-to-headcount-trap.html">The Productivity-to-Headcount Trap</a><a href="patterns/21-redesign-the-stream-not-the-role.html">Redesign the Stream, Not the Role</a><a href="patterns/22-ten-people-one-idea.html">Ten People, One Idea</a></nav></details>
     <h4>More</h4>
     <nav aria-label="More"><a href="index.html#in-review">In review</a><a href="index.html#backlog">Coming soon</a><a href="index.html#about">About</a><a href="sessions/index.html">Sessions</a><a href="results/index.html">Results</a><a href="services/index.html">Services</a></nav>
     <a class="talk" href="#talk">Talk to Greg</a>
@@ -153,15 +153,6 @@
         </div>
         <p class="review-title">Celebrate the Win</p>
         <p class="review-lead">When AI saves you time, nobody notices - including you. Decide up front what a win looks like, so you know when you hit one. Then stop and celebrate it with the people who made it happen.</p>
-        <span class="review-link">Read draft ↗</span>
-      </a>
-      <a href="patterns/29-give-the-meeting-a-facilitator.html" class="review-card">
-        <div class="review-card-top">
-          <span class="review-badge">In Review</span>
-        </div>
-        <p class="review-title">Give the Meeting a Facilitator</p>
-        <div class="review-level"><span class="level-chip"><span class="level-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></span>Practice</span></div>
-        <p class="review-lead">Every meeting carries invisible work - the invite, the agenda, the slides, the clock, the follow-ups - and whoever carries it stops thinking. Note taking is not enough. Onboard an AI facilitator, decide what it does alone and what it brings to you, and keep the calls - and the time for each other - with people.</p>
         <span class="review-link">Read draft ↗</span>
       </a>
     </div>
@@ -567,6 +558,20 @@ const PATTERNS = [
     note: "If it has to survive, it doesn't live in the chat.",
     value: "Every session starts warm; fewer confident mistakes; anyone - a colleague, a new session, an overnight run, even a different model - can pick up the work from the record alone.",
     related: "Part of the Start-here path: Avoid AI Slop fills the backlog, this pattern gives it a home, The Night Shift works from it. Ghost in the Workflow keeps a record for an AI asset."
+  },
+  {
+    num: "29",
+    level: 2,
+    name: "Give the Meeting a Facilitator",
+    cat: "gov",
+    catLabel: "Governance",
+    page: "patterns/29-give-the-meeting-a-facilitator.html",
+    problem: "Every meeting carries invisible work - the invite, the agenda, the slides, the clock, the follow-ups - and whoever carries it stops thinking. An AI notetaker doesn't fix it: note taking is not enough.",
+    context: "Meetings meant to decide or move work forward - status, planning, steering committees, design reviews - especially recurring ones, where one onboarding pays off every week. Not for sensitive conversations, or when anyone in the room says no.",
+    solution: "Onboard an AI facilitator for each meeting like a new coordinator. Pick its jobs, mark each one alone or ask, send one pre-read, introduce it in the room, lead the conversation yourself, and have a person check the decisions before anything goes out.",
+    note: "Note taking is not enough. The facilitator takes the invisible work so people have more time for each other, never less.",
+    value: "Leaders back in the conversation, fewer and better meetings, and one set of checked notes everyone trusts.",
+    related: "Onboard, Don't Program builds its briefing; Judge the Outcome, Not the Craft checks the decisions; The Chat Is Not Your Memory carries them forward."
   }
 ];
 
