@@ -287,7 +287,7 @@ Thinking captured for upcoming patterns, so the reasoning survives until each on
   - Pattern 05, Avoid AI Slop - the inflated-review example is a slop symptom; this idea is about *whether* to use AI at all, not how to keep output genuine.
   - Pattern 01, Begin with the End in Mind - a value statement would expose the zero-impact cases.
   - Right Tool, Right Job (Coming Soon) - that one is about which model; this is about whether AI is the right tool at all. Could be one pattern or two.
-  - Speed Is Not a Value Statement (Coming Soon) - related theme of activity mistaken for value.
+  - Speed Is Not a Value Statement - related theme of activity mistaken for value. (Greg, Nov 30, 2026: folded into Time Saved Is Not a Measure; off Coming soon.)
 - **Possible framing (to confirm with Greg):** Leadership level - leaders set the norm for where AI earns its place, and where it just adds friction.
 - **Name (Greg, October 15, 2026):** AI Friction. Alternative considered: "Don't Ride a Bicycle Across the Street."
 - **Relationship to Right Tool, Right Job (Greg, October 15, 2026):** Different patterns - unless Right Tool, Right Job is expanded so that "no tool" (not using AI at all) is one of the options. Not yet decided whether to expand it.
