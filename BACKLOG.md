@@ -730,4 +730,5 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Greg: "So it seems like CoPilot has become an alternative. I loaded the starter packs. We need to add it to our set of alternatives."
 - Reverses Nov 6 ("Copilot is out of the starter packs entirely") - then Copilot couldn't take skills; Copilot Chat Skills went GA Oct to mid-Nov 2026 (Microsoft MC1493223). Greg loaded the packs into his own Copilot on Dec 1.
 - To do: a copilot/ folder per pack (same SKILL.md files - no rewrite), a README with Greg's exact load steps, the guide PDF, and "Claude, ChatGPT, Gemini and Copilot" wherever the site lists platforms. Zip check (standing rule). Stage on a branch; Greg tests; publish on his word. Do NOT revive the old Copilot pack on overnight-2026-11-05 - it predates skills.
-- Open: Greg's exact steps (which zip, which menu), and the license he used (Microsoft 365 Copilot vs free Copilot Chat).
+- Greg (Dec 1): "I had to load each skill md individually" - no zip upload; each SKILL.md one at a time. So the Copilot download is the loose SKILL.md files (or the per-skill zips unpacked), and the README says load them one by one.
+- Open: which menu in Copilot, and the license (Microsoft 365 Copilot vs free Copilot Chat).
