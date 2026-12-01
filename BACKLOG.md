@@ -711,3 +711,8 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Used twice: Coming soon ranking (Nov 20, records/coming-soon-ranking-2026-11-20.md) and In Review ranking (Nov 30, records/in-review-ranking-2026-11-30.md). Tool: one-page pairwise picker built in minutes; result pasted into the record and drives the night shift's order.
 - Claude's lean (not decided): add-on to The Night Shift (or The Chat Is Not Your Memory) - pairwise ranking isn't new or AI-specific; the AI part is building the tool fast and feeding the ranked record to unattended work. Could be a pattern if the interview shows an AI-specific problem.
 - Next: LLM interview, then a red team - AFTER the hidden-decisions interview (Wed Dec 2) and its red team (Thu Dec 3). Greg, Nov 30: "after". Put it in next week's plan.
+
+## Fable idea: Trust the Detour (Greg, Dec 1, 2026)
+- Source: a graphic Greg saw (records/fable-ideas/trust-the-detour-source-2026-12-01.png) - "There is a Japanese legend that says: If you miss the bus, maybe you avoided the accident... The universe protects you in ways that look like bad luck at first. TRUST THE DETOUR." Author unknown; the "Japanese legend" attribution is unverified - don't call it a legend in our fable, and don't reuse the graphic.
+- Greg: "I like this" / "I like the fable idea" - a future Fable Friday in the wizard series (records/fable-wizards-2026-11-16.md).
+- Open: the AI lesson / moral and which pattern it ties to. Start with a short LLM interview with Greg before drafting (his rule) - not drafted yet.
