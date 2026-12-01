@@ -1,0 +1,29 @@
+{
+ "title": "Coming soon: take Speed Is Not a Value Statement off (folded into Time Saved Is Not a Measure)",
+ "order": 2026113013,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/index.html",
+ "linkLabel": "Open the home page file",
+ "summary": "Your bottom-three answers are recorded (records/coming-soon-ranking-2026-11-20.md on ops): Serendipity Is Not a Plan - Keep; The Observability Trap - Keep; Speed Is Not a Value Statement - fold into Time Saved Is Not a Measure.\n\nStaged on overnight-2026-11-30, commit 0fee501: the Speed Is Not a Value Statement card comes off Coming soon, and BACKLOG.md notes the fold. The fold is noted in Time Saved Is Not a Measure's draft 2 record; nothing was added to that draft's text - where the speed idea lands is your call when draft 3 is written.",
+ "questions": [
+  {
+   "id": "pub",
+   "text": "Take the card off Coming soon",
+   "choices": [
+    "Publish",
+    "Hold"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, November 30",
+ "status": "open"
+}

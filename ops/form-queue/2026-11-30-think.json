@@ -1,0 +1,54 @@
+{
+ "title": "Think Together, Not Alone - frame, interviewer, team and interview day",
+ "order": 2026113015,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/think-together-not-alone-prep-2026-11-30.md",
+ "linkLabel": "Open the prep file",
+ "summary": "Next on Coming soon (9 of 10 wins). Nothing drafted - your interview comes first (Avoid AI Slop with an LLM Interview). Kent Beck's contributor credit applies when it reaches In Review (BACKLOG, Oct 14). The Coming soon card says \"Runs on its own\" - the interview will tell us the right category.\n\n**Frame (Phase 1):** A pattern page for leaders of teams where everyone uses AI on their own - so they walk away with a way for the team to use AI together on the same problem, and the gains from one person's use reach the rest of the team.\n\n**Interviewer (Phase 2):** Marisol Vega - VP of customer operations at a 900-person insurance services company. Rolled out AI licenses to 120 people a year ago; usage is high, everyone says they're faster, and the team still meets, decides and repeats mistakes the same way, in five different chats. She'll push on what changes when people use AI together - not just one more meeting.\n\n**Proposed team (runs only after you confirm, on a draft built from your answers):**\n1. Doug Ferris (adversarial) - owner of a 25-person accounting firm; teams already think together in meetings, \"group AI\" is a meeting with a chatbot in it.\n2. Renee Calloway (standing seat) - who sets up the shared space and keeps it going; what comes off her plate.\n3. Dr. Hana Okafor - organizational psychologist; does AI together widen a team's thinking or pull everyone toward one answer?\n4. Luis Moreno - software team lead whose developers each use AI differently; does \"together\" work across very different skill levels?\n\nTen candidate questions are in the prep file - breadth first, not one process in depth, and not PMO-only (your Nov 30 notes).",
+ "questions": [
+  {
+   "id": "frame",
+   "text": "The frame",
+   "choices": [
+    "Right frame",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "who",
+   "text": "Marisol Vega as the interviewer",
+   "choices": [
+    "Yes",
+    "Adjust - see note"
+   ]
+  },
+  {
+   "id": "team",
+   "text": "The team",
+   "choices": [
+    "Confirm as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "day",
+   "text": "Interview day",
+   "choices": [
+    "Tuesday 4 PM",
+    "Thursday 4 PM",
+    "Other - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, November 30",
+ "status": "open"
+}

@@ -158,12 +158,12 @@
  {
   "id": "CS-01",
   "pattern": "Speed Is Not a Value Statement",
-  "status": "Coming Soon",
+  "status": "Folded",
   "category": "Accuracy",
   "level": "",
   "redTeam": "",
   "record": "",
-  "nextStep": "Bottom three (1 win each) - Keep / Park / Drop on the form (2026-11-29-bottom3)",
+  "nextStep": "Greg, Nov 30: fold into Time Saved Is Not a Measure. Card off Coming soon staged on overnight-2026-11-30 (0fee501) - Publish / Hold (2026-11-30-speed)",
   "queue": "",
   "useThisPattern": ""
  },
@@ -175,7 +175,7 @@
   "level": "",
   "redTeam": "",
   "record": "",
-  "nextStep": "Bottom three (1 win each) - Keep / Park / Drop on the form (2026-11-29-bottom3)",
+  "nextStep": "Greg, Nov 30: Keep - stays on Coming soon in ranking order (after The Commodity Assumption)",
   "queue": "",
   "useThisPattern": ""
  },
@@ -187,7 +187,7 @@
   "level": "",
   "redTeam": "",
   "record": "",
-  "nextStep": "Bottom three (1 win each) - Keep / Park / Drop on the form (2026-11-29-bottom3)",
+  "nextStep": "Greg, Nov 30: Keep - stays on Coming soon in ranking order (after The Commodity Assumption)",
   "queue": "",
   "useThisPattern": ""
  },
@@ -305,9 +305,9 @@
   "status": "Coming Soon",
   "category": "Agentic",
   "level": "",
-  "redTeam": "",
-  "record": "",
-  "nextStep": "Not scheduled",
+  "redTeam": "Proposed: Doug Ferris adv., Renee Calloway, Dr. Hana Okafor, Luis Moreno - not run",
+  "record": "records/think-together-not-alone-prep-2026-11-30.md (ops)",
+  "nextStep": "Started Mon Nov 30: frame, interviewer (Marisol Vega), team proposed (2026-11-30-think). No draft before the interview",
   "queue": "",
   "useThisPattern": ""
  },
@@ -415,7 +415,7 @@
   "level": "Leadership",
   "redTeam": "Oct 27 - 9 findings, calls applied",
   "record": "Yes",
-  "nextStep": "Value realized line LIVE (published Wed Nov 18 night)",
+  "nextStep": "Library move staged Nov 30 (overnight-2026-11-30, 8d17bad) with Greg's bike-to-car analogy - Publish / Hold + image (2026-11-30-library-stream)",
   "queue": "",
   "useThisPattern": "Draft"
  },
@@ -457,10 +457,10 @@
  },
  {
   "status": "Coming Soon",
-  "level": "",
-  "redTeam": "Proposed: Frank Novak adv., Renee Calloway, Dr. Lena Ortiz, Kevin Pham - not run",
-  "record": "records/picture-the-idea-first-prep-2026-11-29.md (ops)",
-  "nextStep": "Started Sun Nov 29: frame, interviewer, team proposed (form 2026-11-29-picture). Interview Mon Nov 30 4 PM - no draft before it",
+  "level": "Practice",
+  "redTeam": "Nov 30 night: Frank Novak adv., Renee Calloway, Dr. Lena Ortiz, Kevin Pham - 16 changes (2026-11-30-picture)",
+  "record": "records/picture-the-idea-first-draft-1-2026-11-30.md, -team-2026-11-30.md (ops)",
+  "nextStep": "Draft 1 from the Nov 30 interview; team review run - Greg decides 16 changes; draft 2 next",
   "queue": "",
   "useThisPattern": "",
   "id": "CS-22",
@@ -499,7 +499,7 @@
   "level": "Practice",
   "redTeam": "Nov 12 (Rachel Kim, Tony Alvarez, Denise Holloway, Victor Lindqvist adversarial) - 19 changes; Greg answered Nov 13 (16 accepted, 3 changed), applied in draft 3",
   "record": "Yes",
-  "nextStep": "In Review page PUBLISHED Wed Nov 18 night (Greg: Publish). No image - In Review pages get no images (Greg, Nov 18).",
+  "nextStep": "Library move staged Nov 30 (overnight-2026-11-30, cb19094) - Publish / Hold + image (2026-11-30-library-facilitator)",
   "queue": "",
   "useThisPattern": "Drafted"
  },

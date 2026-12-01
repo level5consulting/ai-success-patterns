@@ -1,15 +1,15 @@
 {
  "title": "Plain language: The Night Shift - 8 rewrites",
- "night": "(queued - post after Thanksgiving week)",
- "order": 2026111705,
- "status": "queued",
+ "night": "Monday, November 30",
+ "order": 2026113016,
+ "status": "open",
  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-17/records/plain-language-review-2026-11-09.md",
  "linkLabel": "Open the review (section 5)",
- "summary": "Re-checked Tue Nov 17: all 8 findings from the Nov 9 review (section 5) still match the live page word for word. The new Prepare for the Night Shift step reads plainly - nothing to add. Rewrites as written in section 5 (Night 1-8): builds/staging/production -> 'a holding area someone checks in the morning'; sandbox/branch/write access -> 'a drafts folder or a practice copy'; data-not-instructions gets its reason; no pattern numbers; Run 2 shorthand; 'human in the loop' split; morning review card wording in the prompt. Each rewrite is its own question.",
+ "summary": "Plain language, one page at a time - The Night Shift (queued since Nov 17, held through Thanksgiving week). Re-checked against the live page Mon Nov 30 night: all 8 original sentences still there word for word. Each rewrite is written out in its question (old -> new); full reasons in section 5 of the review file. Accepted rewrites get applied on a branch with a Publish / Hold item.",
  "questions": [
   {
    "id": "n1",
-   "text": "Rewrite 1",
+   "text": "1. \"Engineers solved this long ago. Overnight builds and batch jobs run unattended every night...\" -> \"Factories and IT teams solved this long ago. Work runs overnight, but it lands in a holding area someone checks in the morning, never straight into the live system.\"",
    "choices": [
     "Accept",
     "Reject",
@@ -18,7 +18,7 @@
   },
   {
    "id": "n2",
-   "text": "Rewrite 2",
+   "text": "2. \"Unattended work can only reach a sandbox, a branch, or a drafts folder. It has no write access to anything live...\" -> \"Overnight work can only touch a drafts folder or a practice copy - never the real thing. So the speed doesn't cost you control.\"",
    "choices": [
     "Accept",
     "Reject",
@@ -27,7 +27,7 @@
   },
   {
    "id": "n3",
-   "text": "Rewrite 3",
+   "text": "3. (Solution step) \"Give unattended work access only to a sandbox, a branch, or a drafts folder, never write access to live systems...\" -> \"Let overnight work see only what the task needs, and change only a drafts folder or a practice copy - never your live files, systems or customer records.\"",
    "choices": [
     "Accept",
     "Reject",
@@ -36,7 +36,7 @@
   },
   {
    "id": "n4",
-   "text": "Rewrite 4",
+   "text": "4. \"Treat everything the AI reads overnight - emails, web pages, documents - as data, not instructions.\" -> \"Anything the AI reads overnight - emails, web pages, documents - could contain instructions someone planted. It reads them; it never follows them.\"",
    "choices": [
     "Accept",
     "Reject",
@@ -45,7 +45,7 @@
   },
   {
    "id": "n5",
-   "text": "Rewrite 5",
+   "text": "5. \"It is also not the same as The AI Operations Manager: 04 is recurring coordination work...\" -> \"It's also not the same as The AI Operations Manager. That one runs the same coordination jobs every week; this one hands off real work and has you review it later.\"",
    "choices": [
     "Accept",
     "Reject",
@@ -54,7 +54,7 @@
   },
   {
    "id": "n6",
-   "text": "Rewrite 6",
+   "text": "6. (Run 2) \"...red-team findings for 01-08... and speaking-venue research.\" -> \"Run 2: A value report across every pattern, challenge reviews of the first eight patterns, a first draft of Embed the Expert, and research on where to speak.\"",
    "choices": [
     "Accept",
     "Reject",
@@ -63,7 +63,7 @@
   },
   {
    "id": "n7",
-   "text": "Rewrite 7",
+   "text": "7. \"A fair critique of 'human in the loop' designs is that they leave the person at the start and the finish line...\" -> \"A fair criticism: in many AI setups the person only shows up at the start and the end, while the work happens without them. Real teamwork means steering as you go.\"",
    "choices": [
     "Accept",
     "Reject",
@@ -72,7 +72,7 @@
   },
   {
    "id": "n8",
-   "text": "Rewrite 8",
+   "text": "8. (Use this pattern prompt) \"Offer a morning review dashboard... If this AI can build pages or artifacts...\" -> \"Offer a one-page morning review with one card per decision. If you can build a web page, do that; if not, use a numbered list.\"",
    "choices": [
     "Accept",
     "Reject",

@@ -17,6 +17,8 @@ In Review ranking (pairwise, "Which should move into the library first?"):
 ## Decisions
 - 2026-11-30: 2 library moves a week, in this order (Greg). New In Review patterns join after these 10, in the order they enter In Review.
 
+- 2026-11-30: Week of Nov 30 moves staged on overnight-2026-11-30 - Redesign the Stream (8d17bad, with Greg's bike-to-car analogy verbatim in Problem) and Give the Meeting a Facilitator (cb19094); Publish / Hold and image prompts on the form (2026-11-30-library-stream, -library-facilitator).
+
 ## Schedule (2 a week; staged by the night run, Greg says "publish")
 - Week of Nov 30: Redesign the Stream, Not the Role; Give the Meeting a Facilitator
 - Week of Dec 7: The Expertise Bridge; Celebrate the Win
@@ -26,5 +28,5 @@ In Review ranking (pairwise, "Which should move into the library first?"):
 - Then: patterns in In Review order of arrival (Time Saved Is Not a Measure, Picture the Idea First, ...)
 
 ## Notes for the next session
-- Redesign the Stream: Greg's bike-to-car / new-machine image (BACKLOG, Nov 25) is meant to become part of it - ask Greg on the staging card whether to add it before the move, in his exact words.
+- Redesign the Stream: Greg's bike-to-car analogy added Nov 30 night in his exact words (he asked at 4 PM); placement is a question on the staging card.
 - In Review pages have no images; each move needs an image prompt (records/image-style.md) and Greg's approval before publish.

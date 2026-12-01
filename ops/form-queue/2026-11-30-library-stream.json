@@ -1,0 +1,46 @@
+{
+ "title": "Library move: Redesign the Stream, Not the Role - with your bike-to-car analogy",
+ "order": 2026113011,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/records/shots-2026-11-30/redesign-the-stream-analogy.png",
+ "linkLabel": "Open the screenshot (where the analogy sits)",
+ "summary": "First of this week's two library moves (your Nov 30 In Review ranking: 9 of 9 wins). Staged on branch overnight-2026-11-30, commit 8d17bad - In Review tag and home card off, home library entry on, menu rebuilt (20 published).\n\n**Your analogy, exact words, placed in the Problem section** right after \"The analyst writes the report in an hour instead of a day, and it sits in an approval queue for a week like it always did.\" - the paragraph that explains why faster people in the same process isn't enough. Its own paragraph:\n\n> Adopting AI (automation solution) without doing any organizational change is like changing from riding a bike to using a car but not going anywhere new or taking longer trips. It is also like buying a new machine in a manufacturing environment and not changing how you produce product.\n\nOnly change from your words: the first letter is capitalized.\n\n**One other fix on the page:** the Notes line \"Avoid the Naughty List, covers it (coming soon)\" - that pattern is published now, so it reads \"Avoid the Naughty List covers it.\" with a link.\n\nFiles: page https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/patterns/21-redesign-the-stream-not-the-role.html - screenshot of the top: https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/records/shots-2026-11-30/redesign-the-stream-library.png\n\n**Image prompt (records/image-style.md; you approve the image before it goes live - the page can publish without it):**\nPhoto-realistic image, 16:9, warm natural-light office. Three colleagues in their 30s to 50s, business casual, stand at a long wall covered with a hand-drawn process map on brown paper - sticky notes in a line from left to right, with one spot where a thick pile of sticky notes has bunched up. A woman in her 40s points at the pile while a man holding a laptop leans in to look and a third colleague nods. Light wood table in the foreground with coffee mugs and a green plant, brass desk lamp, warm off-white walls, soft window light from the left. No logos, no brand names, no readable text.",
+ "questions": [
+  {
+   "id": "spot",
+   "text": "The analogy's placement (after the approval-queue sentence in Problem)",
+   "choices": [
+    "Right spot",
+    "Move it - see note"
+   ]
+  },
+  {
+   "id": "pub",
+   "text": "Redesign the Stream, Not the Role into the library",
+   "choices": [
+    "Publish",
+    "Hold"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "The image prompt",
+   "choices": [
+    "Use it",
+    "Change - see note",
+    "I'll send my own"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, November 30",
+ "status": "open"
+}

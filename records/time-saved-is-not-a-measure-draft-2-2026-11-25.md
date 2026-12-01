@@ -42,3 +42,5 @@ A first meeting isn't worth the whole deal, though. Finance discounts a meeting 
 
 **When to use it**
 Any time someone reports AI time savings, or asks for budget based on them.
+
+**Folded in (Greg, Nov 30, 2026 - form 2026-11-29-bottom3):** Speed Is Not a Value Statement ("Moving fast and iterating is treated as a strategy rather than a tactic. Deployment speed becomes the measure of success.") folds into this pattern instead of becoming its own. Its Coming soon card comes off the site on overnight-2026-11-30 (0fee501), published only on Greg's "publish". When draft 3 is written, Greg decides where the speed idea lands - nothing added to the draft text tonight.

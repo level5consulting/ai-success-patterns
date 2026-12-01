@@ -1,0 +1,38 @@
+{
+ "title": "Library move: Give the Meeting a Facilitator",
+ "order": 2026113012,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/records/shots-2026-11-30/facilitator-library.png",
+ "linkLabel": "Open the screenshot",
+ "summary": "Second of this week's two library moves (8 of 9 wins). Staged on overnight-2026-11-30, commit cb19094 (on top of Redesign the Stream) - In Review tag and home card off, home library entry on (Governance, Practice), menu rebuilt (21 published, 8 In Review). No text changes on the page.\n\nIf you publish only one of the two, the menu is rebuilt on main after the cherry-pick so the count is right.\n\nPage: https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/patterns/29-give-the-meeting-a-facilitator.html - home: https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/records/shots-2026-11-30/home-library.png\n\n**Image prompt (you approve before it goes live):**\nPhoto-realistic image, 16:9, warm natural-light meeting room. Five colleagues in their 30s to 50s, business casual, around a light wood table. The leader, a woman in her 40s, leans forward listening to a colleague who is mid-sentence, both smiling slightly - nobody is typing. Each person has a single printed page in front of them. At the end of the table an open laptop shows a simple agenda with a small timer, too small to read. Coffee cups, a green plant, brass accents, warm off-white walls, soft window light from the side. No logos, no brand names, no readable text.",
+ "questions": [
+  {
+   "id": "pub",
+   "text": "Give the Meeting a Facilitator into the library",
+   "choices": [
+    "Publish",
+    "Hold"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "The image prompt",
+   "choices": [
+    "Use it",
+    "Change - see note",
+    "I'll send my own"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, November 30",
+ "status": "open"
+}

@@ -53,14 +53,15 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 | Wed Nov 25 | NO RUN |
 | Thu Nov 26 | NO RUN |
 | Sun Nov 29 | Picture the Idea First - STARTED Nov 29: prep only (records/picture-the-idea-first-prep-2026-11-29.md) - frame, interviewer Dana Kowalski, team proposed (form 2026-11-29-picture); interview Mon Nov 30 4 PM; brings in the Design the Visual interview |
-| Mon Nov 30 | Think Together, Not Alone |
+| Mon Nov 30 | Think Together, Not Alone - STARTED Nov 30: prep only (records/think-together-not-alone-prep-2026-11-30.md); interview at 4 PM when Greg picks the day. Picture the Idea First team review run the same night |
 | Tue Dec 1 | Give Back the Good Work |
 | Wed Dec 2 | Build for the Room |
 | Thu Dec 3 | The Intelligence Layer |
-| Sun Dec 6 onward | Signal vs. Noise, The Model Velocity Excuse, The Commodity Assumption, then the bottom three, then Draw the Number / Design the Visual (last) |
+| Sun Dec 6 onward | Signal vs. Noise, The Model Velocity Excuse, The Commodity Assumption, then Serendipity Is Not a Plan and The Observability Trap (Speed Is Not a Value Statement folded into Time Saved Is Not a Measure), then Draw the Number / Design the Visual (last) |
 
 - 2026-11-29: Picture the Idea First started (prep only; no draft before Greg's Monday 4 PM interview). Bottom-three question asked on the form (2026-11-29-bottom3).
-- Open question for Greg (form 2026-11-29-bottom3, before starting any of them): the bottom three (Serendipity Is Not a Plan, Speed Is Not a Value Statement, The Observability Trap - 1 win each) - stay on Coming soon at all?
+- 2026-11-30: Bottom three answered (Greg, form 2026-11-29-bottom3): **Serendipity Is Not a Plan - Keep; Speed Is Not a Value Statement - fold into Time Saved Is Not a Measure** (noted in its draft 2 record; Coming soon card off on overnight-2026-11-30, 0fee501, for Greg's publish); **The Observability Trap - Keep.**
+- 2026-11-30: Picture the Idea First - interview at 4 PM (records/picture-the-idea-first-interview-2026-11-30.md), draft 1 (records/picture-the-idea-first-draft-1-2026-11-30.md); team review run that night (records/picture-the-idea-first-team-2026-11-30.md). Think Together, Not Alone - prep only (records/think-together-not-alone-prep-2026-11-30.md), team proposed for Tuesday 4 PM.
 
 ## Notes for the next session
 - Update this file whenever a pattern starts, moves to In Review, gets published, or the order changes. Mark each row done with the date.

@@ -77,10 +77,10 @@
   "plan": "AI learning - Claude, Copilot, ChatGPT",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "Mon Nov 23 Copilot - Manage meetings and collaboration (prep written, unverified). Thanksgiving week: skipping is fine",
+  "nextStep": "Wed Dec 2 Copilot - Get more done with Copilot Cowork (prep written; unit titles checked on Microsoft Learn)",
   "due": "",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-23/records/certification/2026-11-25.md"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-30/records/certification/2026-12-02.md"
  },
  {
   "id": "P36",
@@ -109,11 +109,12 @@
   "workstream": "Sessions and content",
   "plan": "Session 4 - One Routine, Seven Patterns",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Final check Sun Nov 29: pptx 8 slides = deck 8. Four Own the Thinking leftovers + Nov 17 date in the script - your call on the form. Records Tue Dec 1 with Taco Ep 4",
+  "status": "Done",
+  "nextStep": "Script leftovers fixed and page copy dated Dec 1 (in chat Nov 30). Records Tue Dec 1 with Taco Ep 4",
   "due": "2026-12-01",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-session4"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-22/sessions/session-04/webinar-session-04.md",
+  "doneDate": "2026-11-30"
  },
  {
   "id": "P59",
@@ -121,10 +122,10 @@
   "plan": "Plain-language review of the whole site",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "Ghost in the Workflow rewrites LIVE Tue night. The Night Shift re-checked (all 8 still apply) - queued for after Thanksgiving week",
+  "nextStep": "The Night Shift - 8 rewrites on the form (re-checked Nov 30, all still apply)",
   "due": "",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-17/records/plain-language-review-2026-11-09.md"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-17-plain-night"
  },
  {
   "id": "P66",
@@ -143,8 +144,8 @@
   "plan": "Board bio - Assemble the Team",
   "horizon": "Next week",
   "status": "On track",
-  "nextStep": "Moved to Mon Nov 30 morning in chat (Greg, Nov 23)",
-  "due": "2026-11-30",
+  "nextStep": "Moved to Wed Dec 2 afternoon in chat (Greg, Nov 30)",
+  "due": "2026-12-02",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/P4w31zg95ft2cbSQbWcikm"
  },
@@ -154,8 +155,8 @@
   "plan": "Five questions every board should ask about AI",
   "horizon": "Next week",
   "status": "On track",
-  "nextStep": "Moved to Mon Nov 30 morning in chat (Greg, Nov 23)",
-  "due": "2026-11-30",
+  "nextStep": "Moved to Wed Dec 2 afternoon in chat (Greg, Nov 30)",
+  "due": "2026-12-02",
   "owner": "Greg",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/4pm-checks-2026-11-12.md"
  },
@@ -187,21 +188,22 @@
   "plan": "Pattern cadence: Picture the Idea First (with the Design the Visual interview)",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Confirm frame, interviewer (Dana Kowalski) and team on the form; interview Mon Nov 30 4 PM in chat; team runs only on a draft from your answers",
-  "due": "2026-11-30",
+  "nextStep": "Interview done 4 PM; team review run tonight - 16 changes on the form, one at a time",
+  "due": "2026-12-01",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-picture"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-picture"
  },
  {
   "id": "P87",
   "workstream": "Sessions and content",
   "plan": "Taco 'bout AI Tuesday post (Dec 1) - Session 4 + Taco Ep 4",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Draft 1 on the form - Use as is / Change; posts after the Session 4 card is live",
+  "status": "Done",
+  "nextStep": "Approved as is (Nov 30); Greg posts once the Session 4 card is live",
   "due": "2026-12-01",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-taco"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-29/records/taco-ep4-post-2026-11-29.md",
+  "doneDate": "2026-11-30"
  },
  {
   "id": "P88",
@@ -209,10 +211,10 @@
   "plan": "Coming soon: do the bottom three stay?",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Keep / Park / Drop each - before Dec 6",
+  "nextStep": "Answered: Serendipity Keep, Observability Keep, Speed folds into Time Saved. Card removal staged - Publish / Hold",
   "due": "2026-12-06",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-29-bottom3"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-speed"
  },
  {
   "id": "P89",
@@ -224,5 +226,49 @@
   "due": "2026-12-02",
   "owner": "Both",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/main/BACKLOG.md"
+ },
+ {
+  "id": "P90",
+  "workstream": "Patterns library",
+  "plan": "Library move: Redesign the Stream, Not the Role (with the bike-to-car analogy)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Staged on overnight-2026-11-30 - placement, Publish / Hold, image prompt",
+  "due": "2026-12-04",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-library-stream"
+ },
+ {
+  "id": "P91",
+  "workstream": "Patterns library",
+  "plan": "Library move: Give the Meeting a Facilitator",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Staged on overnight-2026-11-30 - Publish / Hold, image prompt",
+  "due": "2026-12-04",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-library-facilitator"
+ },
+ {
+  "id": "P92",
+  "workstream": "Patterns",
+  "plan": "Pattern cadence: Think Together, Not Alone",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Confirm frame, interviewer (Marisol Vega), team and interview day on the form; nothing drafted before the interview",
+  "due": "2026-12-03",
+  "owner": "Both",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-think"
+ },
+ {
+  "id": "P93",
+  "workstream": "Content",
+  "plan": "Story bank: save \"a team that wasn't ready\"",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Night run could not reach the private customers repo - save it in chat in your exact words",
+  "due": "2026-12-01",
+  "owner": "Both",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-story"
  }
 ]

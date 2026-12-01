@@ -1,0 +1,37 @@
+{
+ "title": "Stories for the bank",
+ "order": 2026113017,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+ "linkLabel": "Open the plan",
+ "summary": "**Your Sunday answer (a team that wasn't ready) is NOT saved yet.** This run can't reach the private customers repo, so it stays in the form only - nothing went into the public repo. Say \"save the story\" in chat and it goes into the story bank in your exact words.\n\nAll unanswered story questions, oldest first (at most 3). Answer any one in the note, or none. Answers go only to the private story bank, never this repo. I won't write it for you.\n\n**1. A steering committee moment:** Think of a steering committee meeting where the room changed its mind. What was on the table, what turned it, and what did you learn about how decisions really get made?\n\n**2. Automation people were proud of doing by hand:** Think of a task people took pride in doing by hand that got automated on your watch. How did the people who did it react, and what did they end up doing instead?\n\n**3. A meeting that didn't need to happen:** Think of a recurring meeting you ended, shrank or turned into a written update. What told you it wasn't working, and what happened to the people and decisions it used to hold?",
+ "questions": [
+  {
+   "id": "save",
+   "text": "Save Sunday's story (a team that wasn't ready) to the private story bank",
+   "choices": [
+    "Save it in chat - Do now",
+    "Leave it"
+   ]
+  },
+  {
+   "id": "story",
+   "text": "Your story",
+   "choices": [
+    "Answered in note",
+    "Skip today"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, November 30",
+ "status": "open"
+}

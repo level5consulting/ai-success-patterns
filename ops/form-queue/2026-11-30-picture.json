@@ -1,0 +1,165 @@
+{
+ "title": "Picture the Idea First - team review (16 changes)",
+ "order": 2026113014,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/picture-the-idea-first-team-2026-11-30.md",
+ "linkLabel": "Open the team review",
+ "summary": "Team you confirmed on the form: Frank Novak (adversarial, plant manager who whiteboards everything), Renee Calloway (who carries this?), Dr. Lena Ortiz (strategy director, planning offsites), Kevin Pham (first-year team lead). They reviewed draft 1, built from your 4 PM interview (records/picture-the-idea-first-draft-1-2026-11-30.md). Each change is its own question; no recommendations. Not reopened: synthesized lines, Practice, In the chat, no company named, the Design the Visual fold-ins. Your stories stay word for word - no change rewrites them.\n\nFrank's objection to the premise, in his words: \"Three days at a wall wasn't three days of drawing - it was three days of people finally arguing about the exceptions... the page has to say the picture replaces the drawing, not the argument.\"\n\nLena on what's strongest: \"The strongest thing in the draft is the CMO example, and it's buried.\"\n\nNothing changes until you answer - the next run writes draft 2 with only what you accept.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Say plainly that the picture replaces the drawing, not the argument - people still have to work through it together (Frank Novak)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Show one before-and-after for \"so much less time,\" or say it's Greg's estimate (Frank Novak)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Add to the Solution: ask the AI to draw the exceptions - the emergency, the fast track - not just the normal path (Frank Novak)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Add: keep the source (the words or the sketch), change that and redraw - don't hand-edit the picture (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Add: say where the current picture lives so there's one version, pointing to The Chat Is Not Your Memory (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Add a \"Who owns the work / What you stop doing\" block, as other drafts have (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Value line: name what to count - hours drawing and redrawing, and meetings spent re-explaining (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Make the CMO and sales roadmaps the worked example: both plans on one timeline, then look for where they don't line up (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Say when the picture is used: before the discussion, in the pre-read - not after, as documentation (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Add the trigger to When to use it: when people agree too quickly, or you can't tell they're agreeing to the same thing (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Add a limit: some arguments are about values, not structure - a picture won't settle those (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Fix step 1: it says \"two ways in\" and lists three (Kevin Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Add a one-line example prompt for each way in (Kevin Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Say who reviews the picture and give three check questions - anything missing, anything in the wrong place, what happens to the exceptions (Kevin Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. In \"Don't use it in a bubble,\" one line each on when to reach for each pattern (Kevin Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c16",
+   "text": "16. Add: use a tool your company approved, especially for whiteboard photos (Kevin Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, November 30",
+ "status": "open"
+}
