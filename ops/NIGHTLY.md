@@ -394,6 +394,7 @@ Done: review time Mon Nov 30 (7:43-9:54 AM CT, 10 items, 32 answers); library mo
 
 ## Thursday, December 3
 0. Greg's answers; apply; review time.
+- **In chat (Greg, Dec 1): home page LLM interview with a web page person** - how to show all published patterns (20 now) while keeping Start here and the intro above the fold (BACKLOG.md, Dec 1). Propose the interviewer (a web/UX designer persona) at the start. No mockup before the interview.
 - **The hidden decisions - red team.** Only if Greg confirmed the team at Thursday 4 PM: run Assemble the Team on the interview draft (each voice, then a numbered list with the persona in brackets, decided one at a time with Greg). Not confirmed: put "Is this the right team?" in Friday's form and wait.
 1. Pattern cadence (as Monday).
 2. Fable Friday clean copy in Friday's form.
