@@ -732,3 +732,9 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - To do: a copilot/ folder per pack (same SKILL.md files - no rewrite), a README with Greg's exact load steps, the guide PDF, and "Claude, ChatGPT, Gemini and Copilot" wherever the site lists platforms. Zip check (standing rule). Stage on a branch; Greg tests; publish on his word. Do NOT revive the old Copilot pack on overnight-2026-11-05 - it predates skills.
 - Greg (Dec 1): "I had to load each skill md individually" - no zip upload; each SKILL.md one at a time. So the Copilot download is the loose SKILL.md files (or the per-skill zips unpacked), and the README says load them one by one.
 - Open: which menu in Copilot, and the license (Microsoft 365 Copilot vs free Copilot Chat).
+
+## Packs: one per LLM, no role-based packs (Greg, Dec 2, 2026)
+- Greg: "I will want to have the email that gets sent have links to all 4 different packs. One for each LLM." and "I don't think the role based starter packs is a good idea. To much up keep."
+- Two packs (Starter, Library) x four tools (Claude, ChatGPT, Gemini, Copilot) = 8 zips, built Dec 2 on branch packs-all-llms (starter-packs/starter/, starter-packs/library/). Greg uploads them to HubSpot and puts all four links in each form's email.
+- Role-based packs retired (PMO / EPMO Lead pack stays where it is, unlinked; no new role packs). The ChatGPT plugin format is not rebuilt.
+- On every library move: rebuild the library pack for all four tools (zip check) and remind Greg to replace the four files in HubSpot.
