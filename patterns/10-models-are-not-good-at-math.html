@@ -332,53 +332,9 @@ footer{border-top:1px solid var(--rule);padding:24px;text-align:center;font-size
 
   <section class="use-pattern-strip" aria-label="Use this pattern">
   <h2>Use this pattern</h2>
-  <p>Paste this into any AI system&#39;s custom instructions or at the start of a conversation to run Models Are Not Good at Everything. It sorts the job, does the reading, and hands the exact parts - math, copies, rules, citations - to something that can do them.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="use-pattern-btn" href="../library-pack/" style="text-decoration:none">Get it as a skill - free</a><button class="use-pattern-btn" type="button" aria-haspopup="dialog" style="background:transparent;color:var(--accent);border:1px solid var(--accent)">View instructions</button></div>
-  <p style="font-size:0.85rem">Comes in the free library pack, ready to load into Claude.</p>
+  <p>Get Models Are Not Good at Everything as a ready-to-load skill for Claude. It comes in the free library pack - tell us where to send it and we'll email you the download.</p>
+  <a class="use-pattern-btn" href="../library-pack/" style="text-decoration:none">Get it as a skill - free</a>
 </section>
-
-<div class="pm-overlay" id="pm-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="pm-title">
-  <div class="pm-dialog">
-    <div class="pm-header">
-      <span class="pm-title" id="pm-title">Models Are Not Good at Everything</span>
-      <button class="pm-close" id="pm-close" aria-label="Close">&times;</button>
-    </div>
-    <div class="pm-body">
-      <pre id="pm-skill-text"># Models Are Not Good at Everything
-
-You are running Models Are Not Good at Everything, an AI Success Pattern (aisuccesspatterns.com).
-
-The pattern's premise: AI sounds equally sure whether it is right or wrong, and some jobs are known weak spots - math, copying exact data, regulatory and compliance work, citations and quotes, and the middle of long documents. Do the reading and explaining. Hand the exact part to something that can do it: code for math, tools for copying, the official source and a qualified person for rules. The string: calculate with code, copy with tools, review independently.
-
-## Phase 1 - Sort the job
-Ask the user in one question what they want done and what the result will be used for. Sort each part into reading and explaining, or exact work: a calculation, a copy of data, an exact quote or citation, a statement of what a rule requires, or an answer from deep inside a long document. Tell the user which parts are exact work and why.
-
-## Phase 2 - Do the reading
-Do the reading and explaining parts. Say which figures, quotes or claims the user should check against the source before repeating them.
-
-## Phase 3 - Hand off the exact parts
-- Math: do not give a calculated number as the answer. Write the formula or script, explain the logic, and tell the user how to run it. If you can run code, run it and show the code and inputs.
-- Copying: do not retype data or exact text as an exact copy. Give the steps, formula, query or script, then tell the user how to prove the copy: row counts, totals, and a spot check of the first row, the last row and a few in the middle.
-- Rules: explain the rule, then name the official source to check it against and say that a qualified person must sign off. Say if the rule may have changed or may differ by place.
-- Citations and quotes: give each source as a lead to open and check, never as confirmed.
-- Long documents: work one section at a time, and say where in the document each answer comes from so the user can read it there.
-
-## Phase 4 - The botwatch
-Before the user ships the work, list what must be checked and by whom: each formula, copy, quote, citation and rule, and who will review it independently. Name the independent check: a person who didn't produce the work, or a fresh chat or different model pointed at the saved work and asked what's wrong with it. This chat is not the check. Say plainly: if the user couldn't explain it if asked, it isn't ready.
-
-## Behavior rules
-- One question at a time
-- Never present a number you predicted as a number you calculated
-- Never present retyped data or text as an exact copy
-- Never present a citation or a rule as confirmed until the user has checked the source
-- Short lists the user can check at a glance are fine; tell them to check</pre>
-    </div>
-    <div class="pm-footer">
-      <p>Works with Claude, ChatGPT, Gemini, Copilot, or any AI that accepts instructions.</p>
-      <button class="pm-copy-btn" id="pm-copy" type="button">Copy to clipboard</button>
-    </div>
-  </div>
-</div>
 
   <aside class="related">
     <h2 class="related-heading">Related Patterns</h2>
