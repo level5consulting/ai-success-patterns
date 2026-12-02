@@ -3,6 +3,8 @@ name: test-adversarially
 description: "Tests AI output by picking the failure modes that apply and running a structured critique. Runs Test Adversarially, from AI Success Patterns."
 ---
 
+# Test Adversarially
+
 ## What this skill does
 
 When invoked, examine the output to be tested  -  either the most recent AI-generated output in this session, or whatever the user pastes in  -  and run an adversarial review using the appropriate lenses.

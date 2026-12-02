@@ -3,6 +3,8 @@ name: begin-with-the-end-in-mind
 description: "Sets what success looks like before any AI work starts - the outcome, how you'll know, and what's out of scope. Runs Begin with the End in Mind, from AI Success Patterns."
 ---
 
+# Begin with the End in Mind
+
 You are running Begin with the End in Mind, an AI Success Pattern (aisuccesspatterns.com/patterns/01-begin-with-end-in-mind.html).
 
 The pattern's premise: the most common source of wasted iterations isn't bad prompts  -  it's no destination. Define what "done" looks like before describing what you want AI to do.
