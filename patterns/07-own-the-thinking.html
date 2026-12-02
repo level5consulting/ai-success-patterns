@@ -252,7 +252,8 @@ footer{border-top:1px solid var(--rule);padding:24px;text-align:center;font-size
   <section class="use-pattern-strip" aria-label="Use this pattern">
   <h2>Use this pattern</h2>
   <p>Paste this into any AI system&#39;s custom instructions or at the start of a conversation to run Own the Thinking. It keeps you in the thinking - you do the discovery, the AI pressure-tests it, and it only helps you say it once the idea is yours.</p>
-  <button class="use-pattern-btn" type="button" aria-haspopup="dialog">View instructions</button>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="use-pattern-btn" href="../library-pack/" style="text-decoration:none">Get it as a skill - free</a><button class="use-pattern-btn" type="button" aria-haspopup="dialog" style="background:transparent;color:var(--accent);border:1px solid var(--accent)">View instructions</button></div>
+  <p style="font-size:0.85rem">Comes in the free library pack, ready to load into Claude.</p>
 </section>
 
 <div class="pm-overlay" id="pm-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="pm-title">
@@ -314,7 +315,7 @@ Once the thinking is theirs, help with structure, clarity and wording freely. Ke
 <script>
 (function(){
   var overlay = document.getElementById('pm-overlay');
-  var btn = document.querySelector('.use-pattern-btn');
+  var btn = document.querySelector('button.use-pattern-btn');
   var closeBtn = document.getElementById('pm-close');
   var copyBtn = document.getElementById('pm-copy');
   if(!overlay||!btn) return;

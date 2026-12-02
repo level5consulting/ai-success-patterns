@@ -336,7 +336,8 @@ This pattern applies when work has a lot of preparation behind a small number of
   <section class="use-pattern-strip" aria-label="Use this pattern">
   <h2>Use this pattern</h2>
   <p>Paste this into any AI system's custom instructions or at the start of a conversation to run The Night Shift. It helps you plan tonight's unattended work - the brief, the limits, and the morning review.</p>
-  <button class="use-pattern-btn" type="button" aria-haspopup="dialog">View instructions</button>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="use-pattern-btn" href="../starter-pack/" style="text-decoration:none">Get it as a skill - free</a><button class="use-pattern-btn" type="button" aria-haspopup="dialog" style="background:transparent;color:var(--accent);border:1px solid var(--accent)">View instructions</button></div>
+  <p style="font-size:0.85rem">Comes in the free starter pack, ready to load into Claude.</p>
   <p class="watch-session"><a href="../sessions/index.html#s2"><span aria-hidden="true">&#9654;</span> Watch it run live - Session 2</a></p>
 </section>
 
@@ -422,7 +423,7 @@ Check whether this AI can schedule tasks: look for a scheduling or scheduled-tas
 <script>
 (function(){
   var overlay = document.getElementById('pm-overlay');
-  var btn = document.querySelector('.use-pattern-btn');
+  var btn = document.querySelector('button.use-pattern-btn');
   var closeBtn = document.getElementById('pm-close');
   var copyBtn = document.getElementById('pm-copy');
   if(!overlay||!btn) return;

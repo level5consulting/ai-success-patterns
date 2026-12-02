@@ -254,7 +254,8 @@ footer{border-top:1px solid var(--rule);padding:24px;text-align:center;font-size
   <section class="use-pattern-strip" aria-label="Use this pattern">
   <h2>Use this pattern</h2>
   <p>Copy this and paste it at the start of a new chat. It sets up an AI operations manager: one page where every recurring AI job reports what it did, an easy way to add new jobs, and the jobs it runs for you.</p>
-  <button class="use-pattern-btn" type="button" aria-haspopup="dialog">View instructions</button>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="use-pattern-btn" href="../library-pack/" style="text-decoration:none">Get it as a skill - free</a><button class="use-pattern-btn" type="button" aria-haspopup="dialog" style="background:transparent;color:var(--accent);border:1px solid var(--accent)">View instructions</button></div>
+  <p style="font-size:0.85rem">Comes in the free library pack, ready to load into Claude.</p>
 </section>
 
 <div class="pm-overlay" id="pm-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="pm-title">
@@ -330,7 +331,7 @@ Ask for the inputs for the first job, produce it, and write its dashboard row. T
 <script>
 (function(){
   var overlay = document.getElementById('pm-overlay');
-  var btn = document.querySelector('.use-pattern-btn');
+  var btn = document.querySelector('button.use-pattern-btn');
   var closeBtn = document.getElementById('pm-close');
   var copyBtn = document.getElementById('pm-copy');
   if(!overlay||!btn) return;
