@@ -121,11 +121,11 @@
   "workstream": "Site",
   "plan": "Plain-language review of the whole site",
   "horizon": "This week",
-  "status": "On track",
-  "nextStep": "The Night Shift - 8 rewrites on the form (re-checked Nov 30, all still apply)",
+  "status": "Needs Greg",
+  "nextStep": "The Night Shift rewrites applied (Publish / Hold); next page PMO starter pack guide - 8 rewrites on the form",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-17-plain-night"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-plain-guide"
  },
  {
   "id": "P66",
@@ -188,10 +188,10 @@
   "plan": "Pattern cadence: Picture the Idea First (with the Design the Visual interview)",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Interview done 4 PM; team review run tonight - 16 changes on the form, one at a time",
+  "nextStep": "Draft 2 written from your Dec 1 answers + two example drawings (Publish / Hold each); next: In Review page on your word",
   "due": "2026-12-01",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-picture"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-picture"
  },
  {
   "id": "P87",
@@ -202,7 +202,7 @@
   "nextStep": "Approved as is (Nov 30); Greg posts once the Session 4 card is live",
   "due": "2026-12-01",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-29/records/taco-ep4-post-2026-11-29.md",
+  "link": "https://aisuccesspatterns.com/sessions/",
   "doneDate": "2026-11-30"
  },
  {
@@ -210,11 +210,12 @@
   "workstream": "Patterns",
   "plan": "Coming soon: do the bottom three stay?",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Answered: Serendipity Keep, Observability Keep, Speed folds into Time Saved. Card removal staged - Publish / Hold",
+  "status": "Done",
+  "nextStep": "Speed Is Not a Value Statement off Coming soon (published Dec 1); Serendipity and Observability kept",
   "due": "2026-12-06",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-speed"
+  "link": "https://aisuccesspatterns.com/",
+  "doneDate": "2026-12-01"
  },
  {
   "id": "P89",
@@ -232,19 +233,20 @@
   "workstream": "Patterns library",
   "plan": "Library move: Redesign the Stream, Not the Role (with the bike-to-car analogy)",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Staged on overnight-2026-11-30 - placement, Publish / Hold, image prompt",
+  "status": "Done",
+  "nextStep": "Published Dec 1 with Greg's image",
   "due": "2026-12-04",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-library-stream"
+  "link": "https://aisuccesspatterns.com/patterns/21-redesign-the-stream-not-the-role.html",
+  "doneDate": "2026-12-01"
  },
  {
   "id": "P91",
   "workstream": "Patterns library",
   "plan": "Library move: Give the Meeting a Facilitator",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Staged on overnight-2026-11-30 - Publish / Hold, image prompt",
+  "status": "Waiting",
+  "nextStep": "HOLD - publish Wed Dec 2 with Greg's own image (library cadence: one Monday, one Wednesday)",
   "due": "2026-12-04",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-library-facilitator"
@@ -255,20 +257,54 @@
   "plan": "Pattern cadence: Think Together, Not Alone",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Confirm frame, interviewer (Marisol Vega), team and interview day on the form; nothing drafted before the interview",
+  "nextStep": "Interview done 4 PM Dec 1 (a vision, not an experience); team review run tonight - 14 changes on the form",
   "due": "2026-12-03",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-think"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-think"
  },
  {
   "id": "P93",
   "workstream": "Content",
   "plan": "Story bank: save \"a team that wasn't ready\"",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Night run could not reach the private customers repo - save it in chat in your exact words",
+  "status": "Done",
+  "nextStep": "Both stories saved to the private bank in chat Dec 1, in Greg's words",
   "due": "2026-12-01",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-story",
+  "doneDate": "2026-12-01"
+ },
+ {
+  "id": "P94",
+  "workstream": "Sessions and content",
+  "plan": "Thirsty Thursday post (Dec 3) - Big Bat Bourbon",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Draft 1 on the form - your blend and label name, image prompt; clean copy Wed night",
+  "due": "2026-12-03",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-thirsty"
+ },
+ {
+  "id": "P95",
+  "workstream": "Patterns",
+  "plan": "Pattern cadence: Give Back the Good Work",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Prep done: confirm frame, interviewer (Tom Reyes), team and interview day; nothing drafted before the interview",
+  "due": "",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-giveback"
+ },
+ {
+  "id": "P96",
+  "workstream": "Site",
+  "plan": "The Night Shift plain-language rewrites (8)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Applied on overnight-2026-12-01 (e35db98) - Publish / Hold",
+  "due": "",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-plain-night"
  }
 ]

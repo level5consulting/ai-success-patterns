@@ -1,0 +1,147 @@
+{
+ "title": "Think Together, Not Alone - team review (14 changes)",
+ "order": 2026120112,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/think-together-team-2026-12-01.md",
+ "linkLabel": "Open the team review",
+ "summary": "Team you confirmed on the Nov 30 form: Doug Ferris (adversarial, owner of a 25-person accounting firm), Renee Calloway (who carries this?), Dr. Hana Okafor (organizational psychologist), Luis Moreno (software team lead). They reviewed draft 1 (records/think-together-draft-1-2026-12-01.md).\n\n**Told first, in your words:** \"I don't have any outside evidence... this one is a vision and not an experience.\" They reviewed it as a vision - no web research, nothing added. Where evidence would help, it's a question (c10).\n\nDoug's objection to the premise, in his words: \"I read this and saw a staff meeting problem, not an AI problem... If the page can't say why a dashboard beats ten minutes on Monday, I don't buy it.\" He also asks whether it's a section of The AI Operations Manager (c4).\n\nNot reopened: synthesized lines, \"a former employer\", the herd of cats off the page, Governance / Leadership. Each change is its own question; no recommendations. Draft 2 uses only what you accept. Housekeeping: draft 1 lost the word \"[Synthesized]\" in its second line - draft 2 fixes it.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Say why a sharing list beats ten minutes of show-and-tell at a team meeting - or make the show-and-tell step one and the list step two (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Make the name and the lead match: the page is about sharing what people built; either rename it or say plainly that sharing is how a team starts thinking together (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Say what the leader does about who is not on the \"who's using it\" list - privately, never posted (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Consider whether this is a section inside The AI Operations Manager rather than its own pattern (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Name who owns the sharing list and how a row gets added - the builder adds their own, or sends it to the owner (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Add a \"Who owns the work / What you stop doing\" block: the hour a week of manual entries and the \"did anyone build something for this?\" emails come off; keeping the list current lands on someone (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Put the builder's name on each row as the contact when a shared helper breaks (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Say on the page that this pattern is a vision still being tested, not yet a lived result (Dr. Hana Okafor)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Point the celebration at the builder and what the helper saved, and keep the list of users as information, not a leaderboard (Dr. Hana Okafor)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Evidence question: should the 4 PM check look for published research on peer recognition and knowledge sharing for step 3 - or leave the page as vision only (Dr. Hana Okafor)",
+   "choices": [
+    "Look it up at 4 PM",
+    "Vision only",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Make step 5 concrete: one other person tests a change before everyone gets it, and users hear about a change before it lands (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Every row on the list gets two lines - how to use it, and what it won't do - for people who didn't build it (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Say each person runs a shared helper on their own access, in a tool the company approved - never on the builder's credentials (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Value line: also count how long a helper takes to reach the people who need it (four months in the story) (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Tuesday, December 1",
+ "status": "open"
+}

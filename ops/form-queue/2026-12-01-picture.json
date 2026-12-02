@@ -1,0 +1,55 @@
+{
+ "title": "Picture the Idea First - draft 2 and two example drawings",
+ "order": 2026120111,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/picture-the-idea-first-draft-2-2026-12-01.md",
+ "linkLabel": "Open draft 2",
+ "summary": "Draft 2 applies only what you accepted on the team review: c1, c3-c8, c10, c13-c16. c9 written your way (\"It is used in all three cases.\" - pre-read, in the room, and as the documentation). c11 your way (\"In some cases words and tables will be needed with the pictures.\" - now a Limits section). c12: \"Three ways in.\" c2 rejected - not applied. Your PPM story, the CMO example and every quote are word for word. Everything the team added is marked [Synthesized - cN].\n\n**Your note: \"Is it a little backwards to have a pattern about drawing with no drawings.\"** Two example drawings, built as diagrams (allowed on In Review pages - only photos wait):\n- **The exceptions, drawn** - normal path through the gates, the emergency path, and the sponsor fast track with its trade-off (\"the sponsor finds something else to cut\"). Picture: https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-01/records/shots-2026-12-01/picture-exceptions.png\n- **Two plans, one timeline** - campaigns on top, sales pipeline underneath, with \"too early\" and \"too late\" marked. Picture: https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-01/records/shots-2026-12-01/picture-timeline.png\n\nBoth are generic (no company, no real data) and labelled \"Example drawing\". Files are on branch overnight-2026-12-01 (commit 420181a). Nothing goes live until you say publish.",
+ "questions": [
+  {
+   "id": "draft",
+   "text": "Draft 2 reads right",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "d1",
+   "text": "Example drawing 1 - The exceptions, drawn (under Solution step 2)",
+   "choices": [
+    "Publish with the page",
+    "Change - see note",
+    "Hold"
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "Example drawing 2 - Two plans, one timeline (under the Worked example)",
+   "choices": [
+    "Publish with the page",
+    "Change - see note",
+    "Hold"
+   ]
+  },
+  {
+   "id": "next",
+   "text": "Next step",
+   "choices": [
+    "Build the In Review page",
+    "Another draft first - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Tuesday, December 1",
+ "status": "open"
+}

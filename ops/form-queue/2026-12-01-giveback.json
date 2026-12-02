@@ -1,0 +1,53 @@
+{
+ "title": "Give Back the Good Work - interview prep (frame, interviewer, team)",
+ "order": 2026120115,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/give-back-the-good-work-prep-2026-12-01.md",
+ "linkLabel": "Open the prep",
+ "summary": "Third on your Coming soon ranking. Prep only - nothing drafted; it starts from your interview (Avoid AI Slop with an LLM Interview). Kent Beck's contributor credit applies when it reaches In Review.\n\n**Frame:** \"A pattern page for leaders deciding what AI takes on - so they walk away with a way to hand AI the drudgery and give people back the work they find meaningful, instead of the other way around.\"\n\n**Interviewer - Tom Reyes:** director of claims operations at a 1,200-person regional insurer (fictional). He automated the claim summaries his adjusters were proud of writing; output went up, and his two best adjusters quit within the year. He's still not sure it was a mistake, and will push on whether \"meaningful work\" is a real business case.\n\n**Team (runs only on a draft from your answers):** Gary Lindqvist (adversarial - COO, \"work is work\"); Renee Calloway (who carries this?); Dr. Amara Bello (job-design psychologist - where it backfires); Jess Whitfield (two-year analyst whose learning work AI takes first).\n\nThe card's category says \"Runs on its own\" - probably wrong; we'll ask at the end of the interview, as with Think Together. 10 candidate questions are in the prep file.",
+ "questions": [
+  {
+   "id": "frame",
+   "text": "The frame",
+   "choices": [
+    "Right frame",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "who",
+   "text": "Tom Reyes as the interviewer",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "team",
+   "text": "The team",
+   "choices": [
+    "Confirm as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "day",
+   "text": "Interview day (Wed 4 PM is The hidden decisions; Thu is the home page interview)",
+   "choices": [
+    "Monday Dec 7, 4 PM",
+    "Another day - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Tuesday, December 1",
+ "status": "open"
+}

@@ -1,0 +1,37 @@
+{
+ "title": "The Night Shift - 8 plain-language rewrites applied (Publish / Hold)",
+ "order": 2026120113,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-01/patterns/15-the-night-shift.html",
+ "linkLabel": "Open the page file",
+ "summary": "All 8 rewrites you accepted on the Dec 1 form are applied on branch overnight-2026-12-01 (commit e35db98), word for word, except n1 - your note \"use both examples with the factory one first.\" n1 now reads:\n\n\"Factories and IT teams solved this long ago. A factory's night shift runs the line, and the morning shift checks the output before it ships. IT teams run builds and batch jobs overnight the same way. Either way, the work lands in a holding area someone checks in the morning, never straight into the live system.\"\n\nNot changed: the \"Use this pattern\" prompt's own safety line (\"it can only reach a sandbox, a branch, or a drafts folder\") - it wasn't one of the 8. Screenshot of the whole page: https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-01/records/shots-2026-12-01/night-shift-plain.png",
+ "questions": [
+  {
+   "id": "n1",
+   "text": "n1 with both examples, factory first (text above)",
+   "choices": [
+    "Right",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "pub",
+   "text": "The Night Shift plain-language rewrites",
+   "choices": [
+    "Publish",
+    "Hold"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Tuesday, December 1",
+ "status": "open"
+}

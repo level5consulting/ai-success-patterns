@@ -54,7 +54,7 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 | Thu Nov 26 | NO RUN |
 | Sun Nov 29 | Picture the Idea First - STARTED Nov 29: prep only (records/picture-the-idea-first-prep-2026-11-29.md) - frame, interviewer Dana Kowalski, team proposed (form 2026-11-29-picture); interview Mon Nov 30 4 PM; brings in the Design the Visual interview |
 | Mon Nov 30 | Think Together, Not Alone - STARTED Nov 30: prep only (records/think-together-not-alone-prep-2026-11-30.md); interview at 4 PM when Greg picks the day. Picture the Idea First team review run the same night |
-| Tue Dec 1 | Give Back the Good Work |
+| Tue Dec 1 | Give Back the Good Work - STARTED Dec 1: prep only (records/give-back-the-good-work-prep-2026-12-01.md) - frame, interviewer Tom Reyes, team proposed (form 2026-12-01-giveback). Same night: Picture the Idea First draft 2, Think Together team review (14 changes) |
 | Wed Dec 2 | Build for the Room |
 | Thu Dec 3 | The Intelligence Layer |
 | Sun Dec 6 onward | Signal vs. Noise, The Model Velocity Excuse, The Commodity Assumption, then Serendipity Is Not a Plan and The Observability Trap (Speed Is Not a Value Statement folded into Time Saved Is Not a Measure), then Draw the Number / Design the Visual (last) |
@@ -65,3 +65,4 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 
 ## Notes for the next session
 - Update this file whenever a pattern starts, moves to In Review, gets published, or the order changes. Mark each row done with the date.
+- 2026-12-01: Give Back the Good Work started (prep only). Picture the Idea First draft 2 + two example drawings; Think Together, Not Alone interviewed at 4 PM (Governance, Leadership - a vision, not an experience) and team-reviewed. Build for the Room is next (prep only) - with three patterns in flight, ask Greg whether to keep one new start per night.

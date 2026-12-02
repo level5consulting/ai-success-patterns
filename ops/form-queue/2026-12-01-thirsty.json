@@ -1,0 +1,56 @@
+{
+ "title": "Thirsty Thursday Dec 3 - Big Bat Bourbon, draft 1",
+ "order": 2026120116,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-01/records/thirsty-thursday-2026-12-03.md",
+ "linkLabel": "Open draft 1",
+ "summary": "Your pick and angle from 4 PM: \"It is on my wish list. and this is how I would build mine.\" The post never says you've done it. Your blend is two [GREG] placeholders - nothing invented. No team (none confirmed).\n\n---\nThirsty Thursday.\n\nThis one is on my wish list.\n\nRight next to the Louisville Slugger Museum & Factory in Louisville, Big Bat Bourbon lets you build your own bourbon. They give you six to work with - three straight bourbons, and three finished in cherry, maple and smoked oak. You work out your own recipe. They bottle it and label it while you wait.\n\nI haven't done it yet. But I know how I'd build mine.\n\n[GREG: your blend - which of the six you'd lead with, and why]\n\n[GREG: the name you'd put on the label]\n\nHere's the part I like. None of the six bourbons is mine. Someone else made every one of them. The recipe is mine, and so is the name on the label.\n\nThat's what Tuesday's session was about. One Routine, Seven Patterns: seven patterns, every one of them ready-made. String them into one routine, put your own stories in it, and it becomes yours.\n\nThe parts can come off the shelf. The recipe is where your name goes.\n\nSession link in the first comment.\n\nBringing back the past to help our future.\n\n#AI #AISuccessPatterns #ThirstyThursday #Bourbon #Leadership\n\nFirst comment: Session 4, One Routine, Seven Patterns - ten minutes, with the prompts: aisuccesspatterns.com/sessions\n---\n\n**Image prompt (photo-realistic, records/image-style.md):** Photo-realistic image, 16:9, warm natural window light from the side. A man in his 50s in a business-casual sweater stands at a light wood tasting bench, leaning in over six small tasting glasses of amber bourbon set in a row, each a slightly different shade from pale gold to deep copper. One hand holds a small glass measuring cylinder half full; the other rests beside a notepad with handwritten notes, out of focus. At the end of the bench, an empty clear glass bottle waits with a blank cream-colored label. A small green plant and brass fittings in the background, warm off-white walls, soft shadows, a calm, focused expression. No logos, no brand names, no readable text.\n\n**Your blend - a question only:** you've named Eagle Rare 10, Angel's Envy Triple Oak and Old Forester 1920 as favorites. Would your blend lean toward any of those - and would you lead with a straight bourbon or a finished one (cherry, maple, smoked oak)? Put your blend and label name in the note; nothing goes in the post until you do.\n\nLeft out: the price (about $55-60 a bottle) and the Big Bat link - say if you want either. Facts are from your 4 PM sources; not re-checked tonight.",
+ "questions": [
+  {
+   "id": "blend",
+   "text": "Your blend and the label name",
+   "choices": [
+    "In the note",
+    "Leave the placeholders - I'll fill them in"
+   ]
+  },
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is (with my blend)",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "The image prompt",
+   "choices": [
+    "Use it",
+    "Change - see note",
+    "I'll send my own"
+   ]
+  },
+  {
+   "id": "extras",
+   "text": "Price and Big Bat link",
+   "choices": [
+    "Leave both out",
+    "Add the price",
+    "Add the link in the first comment",
+    "Add both"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Tuesday, December 1",
+ "status": "open"
+}
