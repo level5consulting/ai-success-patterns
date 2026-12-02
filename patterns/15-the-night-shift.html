@@ -195,7 +195,7 @@ footer{border-top:1px solid var(--rule);padding:24px;text-align:center;font-size
 Most professionals use AI the way they'd use a calculator: open it, ask, wait, read, ask again. The AI is fast, but the work still moves at the speed of the person sitting with it. Every hour they spend in meetings, on calls, or asleep is an hour the AI does nothing. The bottleneck isn't the model. It's the calendar.</p>
       <p>Most people never try handing AI work to run on its own. Partly it feels risky. But more often there's simply nothing ready to hand off: their AI work is ad hoc, started fresh each time, with no list of what's next.</p>
       <p>The few who do try often fail in the other direction. They let AI run unattended with the ability to change real things, and come back to a document rewritten, a message sent, a file overwritten. One bad morning like that and they go back to watching every step.</p>
-      <p>Engineers solved this long ago. Overnight builds and batch jobs run unattended every night, and teams trust them because the work lands in staging behind a review gate, never straight into production. Most knowledge workers have never applied the same discipline to AI.
+      <p>Factories and IT teams solved this long ago. A factory's night shift runs the line, and the morning shift checks the output before it ships. IT teams run builds and batch jobs overnight the same way. Either way, the work lands in a holding area someone checks in the morning, never straight into the live system. Most knowledge workers have never applied the same discipline to AI.
 </p>
     </section>
 
@@ -217,7 +217,7 @@ Most professionals use AI the way they'd use a calculator: open it, ask, wait, r
         </div>
         <div class="value-item">
           <svg class="check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M5 8.5l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span><strong>Nothing changes without your approval - by design.</strong> Unattended work can only reach a sandbox, a branch, or a drafts folder. It has no write access to anything live, so the speed doesn't cost you control.</span>
+          <span><strong>Nothing changes without your approval - by design.</strong> Overnight work can only touch a drafts folder or a practice copy - never the real thing. So the speed doesn't cost you control.</span>
         </div>
         <div class="value-item">
           <svg class="check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M5 8.5l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -244,7 +244,7 @@ Most professionals use AI the way they'd use a calculator: open it, ask, wait, r
 This pattern applies when work has a lot of preparation behind a small number of decisions: research before a recommendation, checking sources before publishing, drafting before review, updating records after a change. It fits individuals with full calendars and teams whose AI use has stalled at "only when someone is watching."</p>
       <p>It needs tools that can work unattended - an AI that can run a scheduled or delegated task and save its results somewhere you'll find them. And it needs a place for results to wait for you: a branch, a draft folder, a review queue.</p>
       <p>Start small. Hand off one task the first night, not a pipeline. Research or source-checking is the best first job: low risk, and easy to judge in the morning.</p>
-      <p>It is not for decisions with real consequence, anything that can't be undone, or anything that goes straight to customers. Those stay with the person. It is also not the same as <a href="04-ai-operations-manager.html">The AI Operations Manager</a>: 04 is recurring coordination work; this pattern is delegating substantive work and reviewing it later.
+      <p>It is not for decisions with real consequence, anything that can't be undone, or anything that goes straight to customers. Those stay with the person. It's also not the same as <a href="04-ai-operations-manager.html">The AI Operations Manager</a>. That one runs the same coordination jobs every week; this one hands off real work and has you review it later.
 </p>
     </section>
 
@@ -284,7 +284,7 @@ This pattern applies when work has a lot of preparation behind a small number of
           <span class="step-num">Step 5</span>
           <div class="step-body">
             <div class="step-title">Nothing goes live while you're away - and make that a control, not a promise.</div>
-            <div class="step-desc">Give unattended work access only to a sandbox, a branch, or a drafts folder, never write access to live systems, and only the minimum access the task needs. Treat everything the AI reads overnight - emails, web pages, documents - as data, not instructions. If a task can't be done without changing something live, it isn't a night-shift task.</div>
+            <div class="step-desc">Let overnight work see only what the task needs, and change only a drafts folder or a practice copy - never your live files, systems or customer records. Anything the AI reads overnight - emails, web pages, documents - could contain instructions someone planted. It reads them; it never follows them. If a task can't be done without changing something live, it isn't a night-shift task.</div>
           </div>
         </div>
         <div class="sequence-step">
@@ -321,11 +321,11 @@ This pattern applies when work has a lot of preparation behind a small number of
       <p>AI Success Patterns launched on Monday, October 12, 2026. By Friday it had run two overnight work cycles:</p>
       <ul class="spec-list">
         <li><strong>Run 1</strong><span>Handoff records for every pattern, a source check that found four errors on the live site, redrafts of the first nine patterns, and a first draft of Automate the Invisible.</span></li>
-        <li><strong>Run 2</strong><span>A value report across every pattern, red-team findings for 01-08, a first draft of Embed the Expert, and speaking-venue research.</span></li>
+        <li><strong>Run 2</strong><span>A value report across every pattern, challenge reviews of the first eight patterns, a first draft of Embed the Expert, and research on where to speak.</span></li>
       </ul>
       <p>Each morning, every piece was reviewed and decided one at a time. Nothing went live without approval. Going forward, the plan is at least five runs a week. On October 21 the morning review moved to a single form: every decision from the night on one page, answered in one sitting.</p>
       <p><strong>I time my own morning review.</strong> Every morning I log when I start and finish answering the form. So far it has run from about 10 to 50 minutes, most mornings under half an hour. The long mornings were the ones with the most questions - the sign to ask less the next night.</p>
-      <p><strong>Isn't this just delegation?</strong> A fair critique of "human in the loop" designs is that they leave the person at the start and the finish line, waiting, while the work happens without them - and that real collaboration means steering the work as it goes. The night shift answers that in two places. Step 4 splits the work by judgment before anything runs, so the steering decisions never leave you. And the morning review is where you steer: you accept, reject, or redirect every finding before it becomes real work. The AI does the legwork overnight; the thinking stays with you.</p>
+      <p><strong>Isn't this just delegation?</strong> A fair criticism: in many AI setups the person only shows up at the start and the end, while the work happens without them. Real teamwork means steering as you go. The night shift answers that in two places. Step 4 splits the work by judgment before anything runs, so the steering decisions never leave you. And the morning review is where you steer: you accept, reject, or redirect every finding before it becomes real work. The AI does the legwork overnight; the thinking stays with you.</p>
       <p><strong>Your attention is the limit.</strong> When Anthropic studied its own workforce, AI agent hours outnumbered employee hours 6 to 1 - and reading everything those agents produced would have taken half the work week, even for non-technical staff (<a href="https://www.anthropic.com/research/employment-at-anthropic" target="_blank" rel="noopener">Wilmers, Catipon, Massenkoff and McCrory, &ldquo;How Employment is Changing at Anthropic,&rdquo; Anthropic, October 16, 2026</a>). Overnight output only pays if the morning review is real. Size the night shift to what you can read before your first meeting, not to what the AI can produce.</p>
       <p><strong>Signs it's going wrong.</strong> You start skipping the morning review. The AI starts changing things instead of proposing them. Briefs get vaguer, and results need more rework.</p>
       <p><strong>Related.</strong> <a href="04-ai-operations-manager.html">The AI Operations Manager</a> is recurring coordination work; this pattern is delegating substantive work. <a href="08-assemble-the-team.html">Assemble the Team</a> red-team findings run overnight; the calls happen live. <a href="12-ghost-in-the-workflow.html">Ghost in the Workflow</a> keeps overnight work from becoming a ghost.</p>
@@ -366,7 +366,7 @@ For each unattended item, confirm in one short list: it can only reach a sandbox
 Turn each item into a brief the AI can run cold. Ask for findings, not changes. End each brief with what the morning summary must include: what's ready, what needs a decision (as a list of questions with quick choices), and what it couldn't do and why. Suggest the user start with one item tonight, not a pipeline.
 
 ## Phase 4b - Build the morning review
-The morning is where the user's judgment comes back in, so make every decision easy to answer. Offer a morning review dashboard: one page with one card per decision. If this AI can build pages or artifacts, build it as a page; if not, use the same structure as a numbered list in the morning summary.
+The morning is where the user's judgment comes back in, so make every decision easy to answer. Offer a one-page morning review with one card per decision. If you can build a web page, do that; if not, use a numbered list.
 
 Every decision card must stand on its own:
 - **What it is** - one plain sentence; no outside context needed
