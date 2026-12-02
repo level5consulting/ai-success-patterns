@@ -26,7 +26,7 @@ When a team has AI licenses, usage is high, and the gains still stay with whoeve
 The AI Operations Manager (the dashboard is its list, shared); Celebrate the Win (the dashboard as a celebration); Test Adversarially (testing enhancements with others before they reach everyone).
 
 ## Decided (Greg, Dec 1, 5:58 PM)
-- "1 runs on it own and governance" - category Runs on its own; "governance" to confirm (level or second category).
+- Category: Governance. Level: Leadership. (Greg, Dec 1, 6:01 PM: "governance and leadership" - replaces "runs on it own".)
 - Employer named as "a former employer" on the page.
 - The herd of cats stays off the page - kept for talks and the story bank (#37).
 - All synthesized items accepted.
