@@ -31,3 +31,9 @@
 - Next week: test the simple path - a HubSpot form (email + LLM) on one pattern page, HubSpot emails the download link, the file lives in HubSpot's file manager, not the public repo. First check whether Greg's HubSpot tier includes the automatic follow-up email; if not, link on the thank-you page.
 - The full reader flow from the ChatGPT interview (one-time links, votes, feedback) is parked as too complicated.
 - Late December: follow-up interview with the consultant who interviewed Greg (reminder set for Mon Dec 28).
+
+## Dec 2, 2026 - HubSpot form test LIVE (Greg: "publish")
+- Greg built the HubSpot form (id ff6b550e-8460-498b-9da6-a6e12c0f1170) and the follow-up email; tested it himself ("The starter pack form works").
+- Live page: aisuccesspatterns.com/starter-pack/ (form embedded); link from the home page's Start here section.
+- Delivers the general starter pack, Claude zip only for now. Page says ChatGPT, Gemini and Copilot versions are coming; Greg adds those to the form after testing. The "Which AI do you use?" answer doubles as the waitlist.
+- Still on GitHub Pages - no hosting move needed.
