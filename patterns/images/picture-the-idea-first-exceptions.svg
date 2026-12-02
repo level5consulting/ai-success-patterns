@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="Atkinson Hyperlegible, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Example drawing: a portfolio intake process with its exceptions drawn</title>
+  <desc id="d">The normal path goes from request through intake review and three gates. Two exceptions are drawn too: the emergency path, and the executive sponsor fast track, which carries a trade-off - the sponsor finds something else to cut.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4A4740"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C5401A"/></marker>
+  </defs>
+  <rect width="960" height="470" fill="#F8F7F4"/>
+  <text x="32" y="42" font-size="22" font-weight="700" fill="#1A1814">The exceptions, drawn</text>
+  <text x="32" y="66" font-size="14" fill="#7A7670">Example drawing - a portfolio intake process. The normal path is the easy part; the picture earns its keep on the exceptions.</text>
+  <!-- lane labels -->
+  <text x="40" y="128" font-size="13" font-weight="700" fill="#1A3A5C">NORMAL PATH</text>
+  <text x="200" y="236" font-size="13" font-weight="700" fill="#C5401A">EMERGENCY</text>
+  <text x="200" y="382" font-size="13" font-weight="700" fill="#C5401A">EXECUTIVE SPONSOR FAST TRACK</text>
+  <line x1="32" y1="215" x2="928" y2="215" stroke="#E0DDD8" stroke-dasharray="4 4"/>
+  <line x1="32" y1="335" x2="928" y2="335" stroke="#E0DDD8" stroke-dasharray="4 4"/>
+  <!-- normal boxes -->
+  <g font-size="14" fill="#1A1814" text-anchor="middle">
+    <rect x="40" y="145" width="120" height="50" rx="8" fill="#FFFFFF" stroke="#1A3A5C" stroke-width="2"/><text x="100" y="175">Request</text>
+    <rect x="200" y="145" width="120" height="50" rx="8" fill="#FFFFFF" stroke="#1A3A5C" stroke-width="2"/><text x="260" y="175">Intake review</text>
+    <rect x="360" y="145" width="120" height="50" rx="8" fill="#FFFFFF" stroke="#1A3A5C" stroke-width="2"/><text x="420" y="168">Gate 1</text><text x="420" y="186" font-size="12" fill="#4A4740">Approve</text>
+    <rect x="520" y="145" width="120" height="50" rx="8" fill="#FFFFFF" stroke="#1A3A5C" stroke-width="2"/><text x="580" y="168">Gate 2</text><text x="580" y="186" font-size="12" fill="#4A4740">Plan</text>
+    <rect x="680" y="145" width="120" height="50" rx="8" fill="#FFFFFF" stroke="#1A3A5C" stroke-width="2"/><text x="740" y="168">Gate 3</text><text x="740" y="186" font-size="12" fill="#4A4740">Build</text>
+    <rect x="840" y="145" width="88" height="50" rx="8" fill="#F0EEE9" stroke="#1A3A5C" stroke-width="2"/><text x="884" y="175">Done</text>
+  </g>
+  <g stroke="#4A4740" stroke-width="2" marker-end="url(#a)">
+    <line x1="160" y1="170" x2="198" y2="170"/><line x1="320" y1="170" x2="358" y2="170"/><line x1="480" y1="170" x2="518" y2="170"/><line x1="640" y1="170" x2="678" y2="170"/><line x1="800" y1="170" x2="838" y2="170"/>
+  </g>
+  <!-- emergency -->
+  <g font-size="14" fill="#1A1814" text-anchor="middle">
+    <rect x="200" y="245" width="260" height="56" rx="8" fill="#FBF0E8" stroke="#C5401A" stroke-width="2"/>
+    <text x="330" y="268">Emergency: skip Gates 1 and 2</text>
+    <text x="330" y="288" font-size="12" fill="#4A4740">Who can call it one? Write it down.</text>
+  </g>
+  <path d="M100,195 L100,273 L198,273" fill="none" stroke="#C5401A" stroke-width="2" marker-end="url(#o)"/>
+  <path d="M460,273 L740,273 L740,199" fill="none" stroke="#C5401A" stroke-width="2" marker-end="url(#o)"/>
+  <!-- fast track -->
+  <g font-size="14" fill="#1A1814" text-anchor="middle">
+    <rect x="200" y="400" width="200" height="50" rx="8" fill="#FBF0E8" stroke="#C5401A" stroke-width="2"/><text x="300" y="430">Sponsor fast track</text>
+    <rect x="440" y="392" width="290" height="66" rx="8" fill="#FFFFFF" stroke="#C5401A" stroke-width="2.5"/>
+    <text x="585" y="418" font-weight="700" fill="#C5401A">Trade-off</text>
+    <text x="585" y="440">The sponsor finds something else to cut</text>
+  </g>
+  <path d="M60,195 L60,425 L198,425" fill="none" stroke="#C5401A" stroke-width="2" marker-end="url(#o)"/>
+  <line x1="400" y1="425" x2="438" y2="425" stroke="#C5401A" stroke-width="2" marker-end="url(#o)"/>
+  <path d="M730,425 L770,425 L770,199" fill="none" stroke="#C5401A" stroke-width="2" marker-end="url(#o)"/>
+</svg>

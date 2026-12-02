@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="Atkinson Hyperlegible, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Example drawing: a campaign roadmap and a sales pipeline on one timeline</title>
+  <desc id="d">Marketing campaigns on top, sales capacity and pipeline needs underneath, January to June. In February leads arrive before sales can qualify them - too early. In April and May sales needs pipeline that no campaign is feeding until June - too late.</desc>
+  <rect width="960" height="440" fill="#F8F7F4"/>
+  <text x="32" y="42" font-size="22" font-weight="700" fill="#1A1814">Two plans, one timeline</text>
+  <text x="32" y="66" font-size="14" fill="#7A7670">Example drawing - put the campaign roadmap and the sales pipeline on the same months, then look for where they don't line up.</text>
+  <!-- months -->
+  <g font-size="13" fill="#4A4740" text-anchor="middle">
+    <text x="245" y="100">Jan</text><text x="365" y="100">Feb</text><text x="485" y="100">Mar</text><text x="605" y="100">Apr</text><text x="725" y="100">May</text><text x="845" y="100">Jun</text>
+  </g>
+  <g stroke="#E0DDD8">
+    <line x1="185" y1="108" x2="185" y2="400"/><line x1="305" y1="108" x2="305" y2="400"/><line x1="425" y1="108" x2="425" y2="400"/><line x1="545" y1="108" x2="545" y2="400"/><line x1="665" y1="108" x2="665" y2="400"/><line x1="785" y1="108" x2="785" y2="400"/><line x1="905" y1="108" x2="905" y2="400"/>
+  </g>
+  <text x="32" y="150" font-size="13" font-weight="700" fill="#1A3A5C">CAMPAIGNS</text>
+  <text x="32" y="168" font-size="12" fill="#7A7670">(marketing)</text>
+  <text x="32" y="290" font-size="13" font-weight="700" fill="#2E6B3E">PIPELINE</text>
+  <text x="32" y="308" font-size="12" fill="#7A7670">(sales)</text>
+  <line x1="32" y1="220" x2="928" y2="220" stroke="#B8B4AE"/>
+  <!-- campaigns -->
+  <g font-size="13" fill="#FFFFFF">
+    <rect x="315" y="128" width="200" height="34" rx="6" fill="#1A3A5C"/><text x="327" y="150">Campaign A - leads arrive</text>
+    <rect x="795" y="128" width="105" height="34" rx="6" fill="#1A3A5C"/><text x="807" y="150">Campaign B</text>
+  </g>
+  <!-- sales -->
+  <g font-size="13" fill="#FFFFFF">
+    <rect x="550" y="258" width="350" height="34" rx="6" fill="#2E6B3E"/><text x="562" y="280">Sales has room to qualify leads</text>
+    <rect x="550" y="304" width="230" height="34" rx="6" fill="#FFFFFF" stroke="#2E6B3E" stroke-width="2" stroke-dasharray="6 4"/><text x="562" y="326" fill="#2E6B3E">Pipeline needed for the quarter</text>
+  </g>
+  <!-- mismatch callouts -->
+  <g font-size="13">
+    <rect x="310" y="176" width="210" height="34" rx="6" fill="#FBF0E8" stroke="#C5401A" stroke-width="2"/>
+    <text x="322" y="198" fill="#1A1814"><tspan fill="#C5401A" font-weight="700">Too early:</tspan> no one to qualify them yet</text>
+    <rect x="560" y="352" width="300" height="40" rx="6" fill="#FBF0E8" stroke="#C5401A" stroke-width="2"/>
+    <text x="572" y="377" fill="#1A1814"><tspan fill="#C5401A" font-weight="700">Too late:</tspan> nothing feeds it until June</text>
+  </g>
+</svg>
