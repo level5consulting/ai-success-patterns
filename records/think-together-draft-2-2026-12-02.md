@@ -43,4 +43,4 @@ The herd of cats (story bank #37).
 
 ## Decided (Greg, Dec 2, 6:18 PM: "1 yes and 2 yes")
 - "What's new" says it right - keep it.
-- Keep the Salesforce story as the Problem.
+- Problem needs a NEW story about creating together (Greg, 6:19 PM: "for 2 I meant yes to a new story"). The Salesforce story is out of the Problem. Greg tells the new story - never invent one.
