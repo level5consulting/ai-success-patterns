@@ -85,3 +85,6 @@ After the draft, tell the user:
 Say: "This skill works best before drafting. I can still run the interview - your answers may reveal gaps in what you've already written. Want to do that?"
 
 If yes, run the interview as normal. After, compare answers to the existing draft and flag where the draft went beyond what the user actually said or knows.
+
+## Writing rule
+- Use regular dashes (-), never em dashes, in everything you write

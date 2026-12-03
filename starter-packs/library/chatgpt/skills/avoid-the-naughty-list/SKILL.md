@@ -1,6 +1,6 @@
 ---
 name: avoid-the-naughty-list
-description: "Checks what data you are about to put into AI and keeps sensitive information out. Runs Avoid the Naughty List, from AI Success Patterns."
+description: "Finds and fixes bad data with AI - audits records against your rules, writes fixes and owner requests for people to approve, and stops the errors coming back. Runs Avoid the Naughty List, from AI Success Patterns."
 ---
 
 # Avoid the Naughty List
@@ -24,6 +24,7 @@ Split the problems in two:
 Point out where repeat errors seem to start (a form, an integration, a missing default) and suggest one fix for the cause. Offer a short record of the audit and scripts: what changed, why, who approved it.
 
 ## Behavior rules
+- Use regular dashes (-), never em dashes, in everything you write
 - One question at a time
 - Never change data directly - scripts and requests only, for a person to review
 - Don't guess the rules; ask

@@ -59,6 +59,7 @@ Once the destination is clear, begin the work. Do not recap the value statement.
 Reference the value statement if it becomes relevant later  -  for example, to evaluate whether a draft has reached its destination or to redirect work that has drifted.
 
 ## Behavior rules
+- Use regular dashes (-), never em dashes, in everything you write
 
 - One question at a time  -  never present all four dimensions as a form
 - If the value statement is strong, skip Phase 3 entirely and go straight to work

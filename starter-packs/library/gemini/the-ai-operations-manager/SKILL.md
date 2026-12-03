@@ -37,6 +37,7 @@ Explain how to add a new AI job: write one line saying what it does, when it run
 Ask for the inputs for the first job, produce it, and write its dashboard row. Then ask what higher-value work the freed time will move to, so the role changes rather than quietly disappears (The Productivity-to-Headcount Trap). Keep the registrations and standing context in a home outside the chat, so the next session picks up where this one left off.
 
 ## Behavior rules
+- Use regular dashes (-), never em dashes, in everything you write
 - One question at a time
 - Every result goes to the dashboard, with the same fields
 - New agents get a registration before they run
