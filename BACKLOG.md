@@ -738,3 +738,8 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Two packs (Starter, Library) x four tools (Claude, ChatGPT, Gemini, Copilot) = 8 zips, built Dec 2 on branch packs-all-llms (starter-packs/starter/, starter-packs/library/). Greg uploads them to HubSpot and puts all four links in each form's email.
 - Role-based packs retired (PMO / EPMO Lead pack stays where it is, unlinked; no new role packs). The ChatGPT plugin format is not rebuilt.
 - On every library move: rebuild the library pack for all four tools (zip check) and remind Greg to replace the four files in HubSpot.
+
+## Announce the four-AI skill packs (Greg, Dec 2, 2026 - "I like all three of them. Let's do them.")
+1. Taco 'bout AI Tuesday Dec 8: one line in the post - every pattern is now a free skill for Claude, ChatGPT, Gemini or Copilot - with the session link in the first comment (add the starter pack link there too).
+2. LinkedIn Featured section: the starter pack page (aisuccesspatterns.com/starter-pack/). Greg does it Thu Dec 3 (chat reminder set).
+3. Comments: when a post's problem matches a pattern, point to the free skill (the pack page) rather than the pattern page. Comment helper rule from Dec 3.
