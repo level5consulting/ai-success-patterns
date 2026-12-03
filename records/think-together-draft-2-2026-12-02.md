@@ -41,6 +41,6 @@ Onboard, Don't Program; Picture the Idea First; Assemble the Team; Give the Meet
 ## Kept for talks, not the page
 The herd of cats (story bank #37).
 
-## Open for Greg
-- Does "What's new" say it right, or should the lead carry it?
-- Keep the Salesforce story as the Problem, or does a creation story fit better now?
+## Decided (Greg, Dec 2, 6:18 PM: "1 yes and 2 yes")
+- "What's new" says it right - keep it.
+- Keep the Salesforce story as the Problem.
