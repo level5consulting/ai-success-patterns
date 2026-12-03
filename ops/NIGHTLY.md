@@ -408,6 +408,8 @@ Done: review time Tue Dec 1 (10:26-10:52 AM CT, 11 items, 56 answers); Picture t
 
 ## Thursday, December 3
 0. Greg's answers; apply; review time.
+- **In chat: board bio changes and the Five board questions interview (moved again from Wed Dec 2 - didn't happen).**
+- **Done Dec 2 evening - don't redo:** Give the Meeting a Facilitator PUBLISHED to the library (Greg's image); library pack rebuilt for all 4 tools (15 skills) - HubSpot file swap waits for Thu Dec 10 (Greg: "Skip tomorrow. Start next week"). Email wall live for all 4 tools. Think Together draft 2 (Problem = story #21; Salesforce story is story bank #38).
 - **In chat: hidden-decisions LLM interview (moved from Wed - Greg, Dec 2).** Red team moves to Fri Dec 4. Greg sends his Bridget Lazlo / Nick Kroll notes today.
 - **In chat (Greg, Dec 1): home page LLM interview with a web page person** - how to show all published patterns (20 now) while keeping Start here and the intro above the fold (BACKLOG.md, Dec 1). Propose the interviewer (a web/UX designer persona) at the start. No mockup before the interview.
 - **The hidden decisions - red team.** Only if Greg confirmed the team at Thursday 4 PM: run Assemble the Team on the interview draft (each voice, then a numbered list with the persona in brackets, decided one at a time with Greg). Not confirmed: put "Is this the right team?" in Friday's form and wait.
