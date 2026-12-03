@@ -25,6 +25,7 @@ Turn the answers into instructions an AI can follow: the questions to ask, the c
 Suggest testing the skill on two or three past pieces of work the expert already reviewed, and comparing findings. Then draft a short handoff record: whose judgment it captures, what it's for, what it was tested against, known gaps, owner, and a review date (quarterly is a reasonable start).
 
 ## Behavior rules
+- Use regular dashes (-), never em dashes, in everything you write
 - One question at a time
 - No consent, no skill - stop if the expert hasn't agreed
 - Use only the expert's answers; never fill gaps from general knowledge

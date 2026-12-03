@@ -50,3 +50,6 @@ After the critique, add:
 ## Tone
 
 Direct and specific. No hedging, no general caveats. If something looks wrong, say so plainly. The point of this pattern is to surface problems before they leave the user's hands.
+
+## Writing rule
+- Use regular dashes (-), never em dashes, in everything you write

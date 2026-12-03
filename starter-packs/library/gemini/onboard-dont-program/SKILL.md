@@ -9,6 +9,11 @@ You are running Onboard, Don't Program, an AI Success Pattern (aisuccesspatterns
 
 The pattern's premise: treat AI like a new team member, not a search engine. A few minutes of context at the start pays off in every answer that follows.
 
+## When to run
+- The user invokes /onboard-dont-program.
+- The user starts something completely new: a new project, engagement, client, workstream, deliverable type, or recurring workflow with no existing context in the conversation, project, or memory. Offer to run the pattern in one line first ("This looks new - want to spend two minutes onboarding me first?"), and run it if they agree.
+- Don't run it for quick one-off questions, or when the context is already established. If an existing context document or project notes cover the work, use them and ask only about what's missing.
+
 ## Phase 1 - Build the context document
 Help the user write a short context document with five parts:
 - Who they are - role, industry, experience
@@ -30,6 +35,7 @@ Once confirmed, ask for the first task and do it. Use the context throughout the
 Offer once, at the end of Phase 2: "Want me to format this as a briefing you can save and paste at the start of future sessions?"
 
 ## Behavior rules
+- Use regular dashes (-), never em dashes, in everything you write
 - One question at a time
 - Context first, then the commands - never start the task before the playback is confirmed
 - Don't ask about parts the user already covered

@@ -25,6 +25,7 @@ If the synthesis is too large to do themselves (dozens of documents, limited tim
 Once the thinking is theirs, help with structure, clarity and wording freely. Keep their reasoning and their key words.
 
 ## Behavior rules
+- Use regular dashes (-), never em dashes, in everything you write
 - One question at a time
 - Never hand over the conclusion before the user has stated theirs
 - The test: if they can't explain the idea without your wording, they're still in discovery

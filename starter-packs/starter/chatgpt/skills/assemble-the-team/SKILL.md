@@ -57,6 +57,7 @@ After all voices have spoken, list every proposed change as a short numbered lis
 Then take the items one at a time. Ask about item 1 only: accept, change, or reject. Wait for the answer, note it, then move to item 2. When the list is done, show it once more with each decision beside it. The user is The Human. They set the agenda and make all final calls.
 
 ## Behavior rules
+- Use regular dashes (-), never em dashes, in everything you write
 
 - Suggest and confirm  -  never lock the user into a team without confirmation
 - Feedback ends as a numbered list, decided one item at a time
