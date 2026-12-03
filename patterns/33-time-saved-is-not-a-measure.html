@@ -1,0 +1,299 @@
+<title>Time Saved Is Not a Measure</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Success Patterns">
+<meta property="og:title" content="Time Saved Is Not a Measure">
+<meta property="og:description" content="The point is collaborating to build AI solutions. The result is you don&#x27;t need a meeting to do that. Onboard an AI facilitator that drafts, asks each person the questions that fit their seat, and gathers what they say - so the finished work carries more people&#x27;s ideas. You would never get rid of meetings that are relationship moments.">
+<meta property="og:url" content="https://aisuccesspatterns.com/patterns/32-think-together-not-alone.html">
+<meta property="og:image" content="https://aisuccesspatterns.com/assets/share/default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://aisuccesspatterns.com/patterns/32-think-together-not-alone.html">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap">
+
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+:root {
+  --bg:#F8F7F4;--bg-card:#FFFFFF;--bg-muted:#F0EEE9;--fg:#1A1814;--fg-mid:#4A4740;--fg-sub:#7A7670;
+  --accent:#1A3A5C;--accent-2:#C5401A;--accent-3:#2E6B3E;--accent-4:#C47A1A;--rule:#E0DDD8;
+  --tag-conv:#EAF0F7;--tag-conv-fg:#1A3A5C;--tag-acc:#FBF0E8;--tag-acc-fg:#C5401A;--tag-agent:#EAF3EC;--tag-agent-fg:#2E6B3E;
+  --tag-gov:#F0EAF7;--tag-gov-fg:#6B3A8C;
+  --font-display:'DM Serif Display',Georgia,serif;--font-body:'DM Sans',system-ui,sans-serif;--font-mono:'DM Mono','Courier New',monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#111210;--bg-card:#1C1C1A;--bg-muted:#242421;--fg:#F0EDE8;--fg-mid:#B8B4AE;--fg-sub:#7A7670;
+  --accent:#7AAFD4;--accent-2:#E8734A;--accent-3:#5EAA74;--accent-4:#D4A048;--rule:#2E2E2A;
+  --tag-conv:#1A2530;--tag-conv-fg:#7AAFD4;--tag-acc:#2A1A12;--tag-acc-fg:#E8734A;--tag-agent:#182418;--tag-agent-fg:#5EAA74;
+  --tag-gov:#1E1228;--tag-gov-fg:#B07AD4;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#111210;--bg-card:#1C1C1A;--bg-muted:#242421;--fg:#F0EDE8;--fg-mid:#B8B4AE;--fg-sub:#7A7670;
+  --accent:#7AAFD4;--accent-2:#E8734A;--accent-3:#5EAA74;--accent-4:#D4A048;--rule:#2E2E2A;
+  --tag-conv:#1A2530;--tag-conv-fg:#7AAFD4;--tag-acc:#2A1A12;--tag-acc-fg:#E8734A;--tag-agent:#182418;--tag-agent-fg:#5EAA74;
+  --tag-gov:#1E1228;--tag-gov-fg:#B07AD4;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:var(--font-body);background:var(--bg);color:var(--fg);font-size:17px;line-height:1.7;}
+.site-nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--rule);z-index:100;}
+.nav-inner{max-width:960px;margin:0 auto;padding:0 24px;height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.nav-brand{font-family:var(--font-display);font-size:1.1rem;color:var(--fg);text-decoration:none;white-space:nowrap;}
+.nav-brand span{color:var(--accent-2);}
+.nav-links{display:flex;align-items:center;gap:24px;}
+.nav-links a{font-size:0.875rem;font-weight:500;color:var(--fg-mid);text-decoration:none;transition:color .15s;}
+.nav-links a:hover{color:var(--fg);}
+.nav-cta{background:var(--accent);color:#fff!important;padding:6px 14px;border-radius:6px;font-size:0.8rem!important;white-space:nowrap;}
+.nav-cta:hover{opacity:.88;}
+.page-wrap{max-width:720px;margin:0 auto;padding:48px 24px 96px;}
+.breadcrumb{display:flex;align-items:center;gap:6px;font-size:0.8rem;color:var(--fg-sub);margin-bottom:36px;flex-wrap:wrap;}
+.breadcrumb a{color:var(--fg-sub);text-decoration:none;}
+.breadcrumb a:hover{color:var(--accent);}
+.breadcrumb .sep{opacity:.5;}
+.pattern-header{margin-bottom:40px;}
+.pattern-meta{display:flex;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;}
+.pattern-num{font-family:var(--font-mono);font-size:0.75rem;color:var(--fg-sub);letter-spacing:.08em;}
+.tag{display:inline-flex;align-items:center;padding:3px 10px;border-radius:100px;font-size:0.72rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;}
+.tag-gov{background:var(--tag-gov);color:var(--tag-gov-fg);}.tag-conv{background:var(--tag-conv);color:var(--tag-conv-fg);}.tag-agent{background:var(--tag-agent);color:var(--tag-agent-fg);}
+.tag-draft{background:var(--bg-muted);color:var(--fg-sub);border:1px solid var(--rule);}
+.pattern-title{font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.15;color:var(--fg);text-wrap:balance;margin-bottom:16px;}
+.pattern-lead{font-size:1.1rem;color:var(--fg-mid);max-width:60ch;line-height:1.65;}
+.graphic-zone{background:var(--bg-muted);border:2px dashed var(--rule);border-radius:12px;margin:40px 0;padding:40px 32px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;min-height:240px;justify-content:center;}
+.graphic-label{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-sub);}
+.graphic-caption{font-size:0.875rem;color:var(--fg-sub);max-width:46ch;}
+.graphic-icon{width:48px;height:48px;color:var(--fg-sub);opacity:.4;}
+.pattern-body{display:flex;flex-direction:column;gap:0;}
+.section{padding:36px 0;border-top:1px solid var(--rule);}
+.section:first-child{border-top:none;padding-top:0;}
+.section-label{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-sub);margin-bottom:12px;}
+.section h2{font-family:var(--font-display);font-size:1.55rem;line-height:1.2;margin-bottom:16px;color:var(--fg);}
+.section p{color:var(--fg-mid);max-width:65ch;margin-bottom:1em;}
+.section p:last-child{margin-bottom:0;}
+.value-box{background:var(--bg-card);border:1px solid var(--rule);border-radius:10px;padding:24px;margin:24px 0;display:flex;flex-direction:column;gap:8px;}
+.value-item{display:flex;gap:10px;align-items:flex-start;font-size:0.925rem;color:var(--fg-mid);}
+.check{flex-shrink:0;color:var(--accent-3);margin-top:2px;}
+.sequence-steps{display:flex;flex-direction:column;gap:0;margin:28px 0;}
+.sequence-step{display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--rule);}
+.sequence-step:first-child{border-top:none;padding-top:0;}
+.step-num{font-family:var(--font-mono);font-size:0.75rem;font-weight:500;color:var(--tag-agent-fg);background:var(--tag-agent);border-radius:100px;padding:2px 10px;white-space:nowrap;flex-shrink:0;margin-top:4px;}
+.step-body{}
+.step-title{font-weight:600;color:var(--fg);margin-bottom:4px;font-size:0.95rem;}
+.step-desc{font-size:0.9rem;color:var(--fg-mid);line-height:1.6;}
+.case-block{background:var(--bg-card);border:1px solid var(--rule);border-left:3px solid var(--tag-agent-fg);border-radius:0 10px 10px 0;padding:18px 20px;margin:16px 0;}
+.case-label{font-family:var(--font-mono);font-size:0.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tag-agent-fg);margin-bottom:6px;}
+.case-body{font-size:0.9rem;color:var(--fg-mid);line-height:1.6;}
+.case-body strong{color:var(--fg);}
+.notes-aside{background:var(--bg-muted);border-radius:10px;padding:20px 22px;margin:16px 0;font-size:0.9rem;color:var(--fg-mid);}
+.notes-aside p{margin-bottom:.75em;}
+.notes-aside p:last-child{margin-bottom:0;}
+.notes-aside strong{color:var(--fg);}
+.contributor{border-top:1px solid var(--rule);padding-top:28px;margin-top:8px;display:flex;flex-direction:column;gap:6px;}
+.contributor-label{font-family:var(--font-mono);font-size:0.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-sub);}
+.contributor-name{font-weight:600;color:var(--fg);font-size:0.95rem;}
+.contributor-desc{font-size:0.875rem;color:var(--fg-mid);max-width:55ch;line-height:1.55;}
+.related{margin-top:64px;padding-top:40px;border-top:2px solid var(--rule);}
+.related-heading{font-family:var(--font-display);font-size:1.3rem;margin-bottom:24px;color:var(--fg);}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;}
+.related-card{background:var(--bg-card);border:1px solid var(--rule);border-radius:10px;padding:18px;text-decoration:none;color:var(--fg);display:flex;flex-direction:column;gap:6px;transition:border-color .15s,box-shadow .15s;}
+.related-card:hover{border-color:var(--accent);box-shadow:0 2px 12px rgba(0,0,0,.06);}
+.related-num{font-family:var(--font-mono);font-size:0.68rem;color:var(--fg-sub);letter-spacing:.08em;}
+.related-title{font-size:0.9rem;font-weight:500;line-height:1.35;}
+.related-rel{font-size:0.75rem;color:var(--fg-sub);margin-top:2px;}
+.talk-strip{background:var(--accent);color:#fff;margin-top:80px;}
+.talk-inner{max-width:960px;margin:0 auto;padding:48px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px;}
+.talk-strip h2{font-family:var(--font-display);font-size:1.8rem;color:#fff;text-wrap:balance;}
+.talk-strip p{font-size:1rem;opacity:.8;max-width:50ch;}
+.talk-ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;}
+.talk-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;font-size:0.9rem;font-weight:500;text-decoration:none;transition:opacity .15s;}
+.talk-btn:hover{opacity:.88;}
+.talk-btn-primary{background:#fff;color:var(--accent);}
+.talk-btn-secondary{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.3);}
+footer{border-top:1px solid var(--rule);padding:24px;text-align:center;font-size:0.8rem;color:var(--fg-sub);}
+@media(max-width:600px){.nav-links{display:none;}.page-wrap{padding:32px 16px 72px;}}
+.prompt-block{background:var(--bg-muted);border-left:3px solid var(--tag-agent-fg);border-radius:0 8px 8px 0;padding:18px 20px;margin:16px 0;font-size:0.9rem;color:var(--fg-mid);font-style:italic;line-height:1.65;}
+.prompt-block strong{display:block;font-family:var(--font-mono);font-size:0.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-sub);font-style:normal;margin-bottom:8px;}
+.spec-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin:16px 0;padding:0;}
+.spec-list li{display:flex;gap:12px;align-items:flex-start;font-size:0.95rem;color:var(--fg-mid);}
+.spec-list li strong{color:var(--fg);min-width:180px;flex-shrink:0;}
+@media(max-width:600px){.spec-list li{flex-direction:column;gap:4px;}.spec-list li strong{min-width:0;}}
+.level-chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:0.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-sub);border:1px solid var(--rule);border-radius:100px;padding:2px 9px 2px 7px;white-space:nowrap;}.level-bars{display:inline-flex;align-items:flex-end;gap:2px;height:10px;}.level-bars i{display:block;width:3px;background:var(--rule);border-radius:1px;}.level-bars i:nth-child(1){height:4px;}.level-bars i:nth-child(2){height:7px;}.level-bars i:nth-child(3){height:10px;}.level-bars i.on{background:var(--fg-mid);}
+.sort-table{width:100%;border-collapse:collapse;margin:4px 0 14px;font-size:0.86rem;}
+.sort-table th{text-align:left;font-family:var(--font-mono);font-size:0.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-sub);border-bottom:1px solid var(--rule);padding:6px 8px;}
+.sort-table td{border-bottom:1px solid var(--rule);padding:8px;vertical-align:top;color:var(--fg-mid);}
+@media(max-width:600px){.sort-table{font-size:0.8rem;}.sort-table td,.sort-table th{padding:6px 4px;}}
+/* Use-this-pattern strip + modal */
+.use-pattern-strip{background:var(--bg-muted);border:1px solid var(--rule);border-radius:12px;padding:28px 28px 24px;margin:48px 0;display:flex;flex-direction:column;gap:16px;}
+.use-pattern-strip h2{font-family:var(--font-display);font-size:1.3rem;color:var(--fg);margin:0;}
+.use-pattern-strip p{font-size:0.9rem;color:var(--fg-mid);margin:0;max-width:60ch;}
+.use-pattern-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border:none;padding:10px 20px;border-radius:8px;font-size:0.875rem;font-weight:500;cursor:pointer;font-family:var(--font-body);transition:opacity .15s;align-self:flex-start;}
+.use-pattern-btn:hover{opacity:.88;}
+/* Modal overlay */
+.pm-overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:500;display:flex;align-items:center;justify-content:center;padding:16px;}
+.pm-overlay[hidden]{display:none!important;}
+.pm-dialog{background:var(--bg-card);border:1px solid var(--rule);border-radius:14px;width:100%;max-width:680px;max-height:90vh;display:flex;flex-direction:column;overflow:hidden;}
+.pm-header{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid var(--rule);gap:12px;flex-shrink:0;}
+.pm-title{font-family:var(--font-display);font-size:1.15rem;color:var(--fg);}
+.pm-close{background:none;border:none;cursor:pointer;color:var(--fg-sub);font-size:1.4rem;line-height:1;padding:4px 6px;border-radius:6px;transition:color .15s;}
+.pm-close:hover{color:var(--fg);}
+.pm-body{overflow-y:auto;padding:24px;flex:1;}
+.pm-body pre{background:var(--bg-muted);border:1px solid var(--rule);border-radius:8px;padding:18px;font-family:var(--font-mono);font-size:0.78rem;line-height:1.65;white-space:pre-wrap;word-break:break-word;color:var(--fg-mid);margin:0;}
+.pm-footer{padding:16px 24px;border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-shrink:0;flex-wrap:wrap;}
+.pm-footer p{font-size:0.8rem;color:var(--fg-sub);margin:0;}
+.pm-copy-btn{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;border:none;padding:9px 18px;border-radius:8px;font-size:0.85rem;font-weight:500;cursor:pointer;font-family:var(--font-body);transition:opacity .15s;white-space:nowrap;}
+.pm-copy-btn:hover{opacity:.88;}
+
+.tight-list{margin:8px 0 0 1.2em;display:grid;gap:4px}
+</style>
+<link rel="stylesheet" href="../assets/pattern.css">
+
+<div class="app">
+<aside class="rail">
+  <a class="brand" href="../index.html">AI Success Patterns</a>
+  <input type="checkbox" id="m" aria-label="Show menu"><label class="mbtn" for="m">Menu</label>
+  <div class="navs">
+    <nav aria-label="Main"><a href="../index.html#patterns">All patterns <small>20</small></a></nav>
+    <h4>Start here</h4>
+    <nav aria-label="Start here" class="startnav"><a href="../patterns/05-avoid-ai-slop.html">Avoid AI Slop</a><a href="../patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="../patterns/15-the-night-shift.html">The Night Shift</a><a href="../patterns/08-assemble-the-team.html">Assemble the Team</a><a href="../patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a></nav>
+    <h4>Patterns by type</h4>
+    <details class="pgroup" open><summary>In the chat <small>5</small></summary><nav aria-label="In the chat patterns"><a href="../patterns/05-avoid-ai-slop.html">Avoid AI Slop with an LLM Interview</a><a href="../patterns/01-begin-with-end-in-mind.html">Begin with the End in Mind</a><a href="../patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="../patterns/09-compressed-apprenticeship.html">The Compressed Apprenticeship</a><a href="../patterns/14-embed-the-expert.html">Embed the Expert</a></nav></details>
+    <details class="pgroup"><summary>Runs on its own <small>4</small></summary><nav aria-label="Runs on its own patterns"><a href="../patterns/04-ai-operations-manager.html">The AI Operations Manager</a><a href="../patterns/08-assemble-the-team.html">Assemble the Team</a><a href="../patterns/15-the-night-shift.html">The Night Shift</a><a href="../patterns/02-onboard-dont-program.html">Onboard Don't Program</a></nav></details>
+    <details class="pgroup"><summary>Accuracy <small>5</small></summary><nav aria-label="Accuracy patterns"><a href="../patterns/18-avoid-the-naughty-list.html">Avoid the Naughty List</a><a href="../patterns/10-models-are-not-good-at-math.html">Models Are Not Good at Everything</a><a href="../patterns/07-own-the-thinking.html">Own the Thinking</a><a href="../patterns/17-right-tool-right-job.html">Right Tool, Right Job</a><a href="../patterns/03-test-adversarially.html">Test Adversarially</a></nav></details>
+    <details class="pgroup"><summary>Governance <small>6</small></summary><nav aria-label="Governance patterns"><a href="../patterns/23-ai-friction.html">AI Friction</a><a href="../patterns/13-automate-the-invisible.html">Automate the Invisible</a><a href="../patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a><a href="../patterns/11-productivity-to-headcount-trap.html">The Productivity-to-Headcount Trap</a><a href="../patterns/21-redesign-the-stream-not-the-role.html">Redesign the Stream, Not the Role</a><a href="../patterns/22-ten-people-one-idea.html">Ten People, One Idea</a></nav></details>
+    <h4>More</h4>
+    <nav aria-label="More"><a href="../index.html#in-review">In review</a><a href="../index.html#backlog">Coming soon</a><a href="../index.html#about">About</a><a href="../sessions/index.html">Sessions</a><a href="../results/index.html">Results</a><a href="../services/index.html">Services</a></nav>
+    <a class="talk" href="https://www.linkedin.com/in/gtstellf" target="_blank" rel="noopener">Talk to Greg</a>
+  </div>
+</aside>
+<div class="col">
+
+<main class="page-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Library</a>
+    <span class="sep">›</span>
+    <span>Time Saved Is Not a Measure</span>
+  </nav>
+
+  <header class="pattern-header">
+    <div class="pattern-meta">
+      <span class="tag tag-gov">Governance</span>
+      <span class="tag tag-draft">In Review</span>
+    </div>
+    <h1 class="pattern-title">Time Saved Is Not a Measure</h1>
+    <p class="pattern-lead">Time saved is never time earned when left unclaimed. Measure what the saved time produced - more output, faster to market, happier customers - and make sure there&#x27;s valuable work waiting to fill it.</p>
+  </header>
+
+  <article class="pattern-body">
+    <section class="section">
+      <p class="section-label">Problem</p>
+      <h2>Catching smoke with your hands</h2>
+      <p>Left unclaimed, saved time becomes a boat anchor that&#x27;s too big for your boat, on a rope too short for the water you&#x27;re in.</p>
+      <p>People use cost savings in the traditional sense. In the new AI world, cost savings is like catching smoke with your hands, at best. You&#x27;ll see posts claiming AI saved someone 60 hours a week. The problem isn&#x27;t whether that&#x27;s possible - it&#x27;s that hours saved measures what went in, not what came out. AI is saving people lots of time. What&#x27;s hard to quantify and understand is what they&#x27;re doing with that time.</p>
+      <p>There&#x27;s an Agile principle that work always fills the vacuum - usually with work the person finds enriching or enjoyable. If they&#x27;re saving time and there&#x27;s no productive backlog behind them, they&#x27;ll find ways to use it that might not be valuable and will cause friction elsewhere. Imagine the emails a person can generate with 10 saved hours, working on something nobody needs. Those emails cause other emails.</p>
+      <p><strong>One exception: overtime saved is a real measure.</strong> If saved time means you stop paying overtime - two people no longer working Saturdays - that&#x27;s a number on your P&amp;L, in any business. Call it out specifically as overtime saved. Hours &quot;saved&quot; during the normal workweek are still smoke.</p>
+      <p>And time is still a valid measure when it&#x27;s time to market. It&#x27;s time saved that isn&#x27;t. Shipping AI fast isn&#x27;t a measure either. Speed is a tactic, not a strategy - measure what it produces once it&#x27;s out.</p>
+    </section>
+    <section class="section">
+      <p class="section-label">Value</p>
+      <h2>The bars finance should use</h2>
+      <div class="value-box">
+        <div class="value-item"><svg class="check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M5 8.5l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Time to market, revenue and customer satisfaction</strong> - faster answers for customers, better upsell from knowing how your products fit their needs and what similar customers bought. These are benefits to fish for, not proven ones.</span></div>
+        <div class="value-item"><svg class="check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M5 8.5l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Overtime saved</strong> - the one time number that lands on the P&amp;L.</span></div>
+        <div class="value-item"><svg class="check" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M5 8.5l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Value realized from pattern usage</strong> - Insert your own savings numbers here.</span></div>
+      </div>
+    </section>
+    <section class="section">
+      <p class="section-label">When to use it</p>
+      <p>Any time someone reports AI time savings, or asks for budget based on them.</p>
+    </section>
+    <section class="section">
+      <p class="section-label">Solution</p>
+      <h2>Measure the output, and fill the time</h2>
+      <p>The pattern teaches people how to fish; it doesn&#x27;t hand them a fish.</p>
+      <ol class="tight-list">
+        <li><strong>Pick the first output measure on Monday.</strong> Build real metrics, and real work to fill the time saved. For each team, choose the output that matters - calls handled, quotes sent, invoices processed.</li>
+        <li><strong>Get a &quot;before&quot; number.</strong> You need a baseline. If you don&#x27;t have one, start counting now.</li>
+        <li><strong>Compare fairly.</strong> Check output against the same period last year, or against a team not using AI yet, so a busy season or a price change doesn&#x27;t get credited to AI.</li>
+        <li><strong>Pair every output measure with a guard measure:</strong> calls per week with customer satisfaction; quotes per week with win rate.</li>
+        <li><strong>If someone claims 10 hours saved, ask &quot;where did the 10 hours go?&quot;</strong> Saved time rarely turns into output one-for-one. Customer service saving 10 hours on replies might take more calls - or might not, because calls depend on demand they don&#x27;t control. So start upstream: look at the whole value stream with <a href="21-redesign-the-stream-not-the-role.html">Redesign the Stream, Not the Role</a>. If quotes haven&#x27;t grown, find more quoting opportunities upstream. If accounts payable saved a person&#x27;s worth of time, look for more production or more suppliers. If marketing makes four times the content, ask whether you need it - is it improving customer satisfaction, or making the site harder to search?</li>
+        <li><strong>The manager finds the value.</strong> When someone claims 10 hours saved, the manager finds 10 hours of organizational value for that role. Keep a ready list of valuable work, so the 10 hours aren&#x27;t invented on the spot.</li>
+        <li><strong>Ask about time saved in a way that keeps people honest.</strong> Reward the output, don&#x27;t punish the honesty, so people keep reporting.</li>
+        <li><strong>Set the bars finance should use from now on:</strong> time to market, revenue and customer satisfaction.</li>
+      </ol>
+    </section>
+    <section class="section">
+      <p class="section-label">An example - my own</p>
+      <p>I used to publish about one pattern a week. With AI I publish five, so twenty patterns shipped in four weeks instead of twenty weeks. That isn&#x27;t a time saving; it&#x27;s a go-to-market advantage.</p>
+      <p>How do I know it mattered? I can point to meetings by date that wouldn&#x27;t have happened yet: one with Jen in early November, captured on my <a href="../results/index.html">Results</a> page, and one with a partner prospect in late November. That&#x27;s the test for any revenue or time-to-market claim - tie it to something that wouldn&#x27;t have happened otherwise.</p>
+      <p>A first meeting isn&#x27;t worth the whole deal, though. Finance discounts a meeting by how often meetings become deals, so don&#x27;t put a deal value on a first meeting. Getting something to market, to a customer, to someone faster is still worth money, and finance people love to build cash flow models that support it. Most people can&#x27;t think in those terms yet. That&#x27;s the new thinking we have to use.</p>
+    </section>
+    <section class="section">
+      <p class="section-label">Who carries this?</p>
+      <ul class="tight-list">
+        <li><strong>Owns it:</strong> the manager owns the output measure and the backlog of valuable work.</li>
+        <li><strong>Stop doing:</strong> the &quot;how many hours did AI save you?&quot; survey.</li>
+      </ul>
+    </section>
+  </article>
+
+  <section class="use-pattern-strip" aria-label="Use this pattern">
+  <h2>Use this pattern</h2>
+  <p>Time Saved Is Not a Measure is in review. When it&#x27;s published, it joins the free library pack as a ready-to-load skill for Claude, ChatGPT, Gemini or Copilot. Get the library pack now and the patterns already published come with it.</p>
+  <a class="use-pattern-btn" href="../library-pack/" style="text-decoration:none">Get the library pack - free</a>
+</section>
+
+  <aside class="related">
+    <h2 class="related-heading">Related Patterns</h2>
+    <div class="related-grid">
+      <a href="21-redesign-the-stream-not-the-role.html" class="related-card"><span class="related-title">Redesign the Stream, Not the Role</span><span class="related-rel">Find where the saved time can go</span></a>
+      <a href="11-productivity-to-headcount-trap.html" class="related-card"><span class="related-title">The Productivity-to-Headcount Trap</span><span class="related-rel">What happens when nobody claims the time</span></a>
+      <a href="23-ai-friction.html" class="related-card"><span class="related-title">AI Friction</span><span class="related-rel">Impact measures, not usage counts</span></a>
+      <a href="32-think-together-not-alone.html" class="related-card"><span class="related-title">Think Together, Not Alone</span><span class="related-rel">Value is never hours saved</span></a>
+    </div>
+  </aside>
+</main>
+
+<script>
+(function(){
+  var overlay = document.getElementById('pm-overlay');
+  var btn = document.querySelector('.use-pattern-btn');
+  var closeBtn = document.getElementById('pm-close');
+  var copyBtn = document.getElementById('pm-copy');
+  if(!overlay||!btn) return;
+  btn.addEventListener('click',function(){overlay.hidden=false;});
+  if(closeBtn) closeBtn.addEventListener('click',function(){overlay.hidden=true;});
+  overlay.addEventListener('click',function(e){if(e.target===overlay)overlay.hidden=true;});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')overlay.hidden=true;});
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var text = document.getElementById('pm-skill-text').textContent;
+      navigator.clipboard.writeText(text).then(function(){
+        copyBtn.textContent='Copied!';
+        setTimeout(function(){copyBtn.textContent='Copy to clipboard';},2000);
+      }).catch(function(){
+        var ta=document.createElement('textarea');
+        ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');copyBtn.textContent='Copied!';}catch(e){}
+        document.body.removeChild(ta);
+        setTimeout(function(){copyBtn.textContent='Copy to clipboard';},2000);
+      });
+    });
+  }
+})();
+</script>
+
+
+
+<section class="talk-strip">
+  <div class="talk-inner">
+    <h2>Put this pattern to work</h2>
+    <p>Greg works with teams building AI into their practice. If you want to go deeper on any pattern, start a conversation.</p>
+    <div class="talk-ctas">
+      <a href="https://bookings.cloud.microsoft/bookwithme/user/dcceec89368b4eaaa3b2558d75329dc2@level5iveconsulting.com/meetingtype/hzNu5frW6k2PQLa9IJ8LXQ2?anonymous&ismsaljsauthenabled&ep=mcard" target="_blank" rel="noopener" class="talk-btn talk-btn-primary">Book a meeting</a>
+      <a href="https://www.linkedin.com/in/gtstellf" target="_blank" rel="noopener" class="talk-btn talk-btn-secondary">Connect on LinkedIn</a>
+    </div>
+  </div>
+</section>
+<footer><p>© 2026 Level 5ive Consulting · <a href="../index.html" style="color:inherit">AI Success Patterns</a></p></footer>
+</div>
+</div>
