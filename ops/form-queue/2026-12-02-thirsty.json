@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-02-thirsty",
+ "title": "Thirsty Thursday Dec 3 - clean copy (posts today)",
+ "order": 2026120212,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-02/records/thirsty-thursday-2026-12-03-clean.md",
+ "linkLabel": "Open the clean copy",
+ "summary": "Your answers applied: post as is with your blend (your words, word for word), image prompt as approved, Big Bat link in the first comment. **You didn't give a label name** - that line is still a placeholder: fill it in or delete it before you post. The night run didn't add the exact Big Bat page address (no web at night) - paste it into the first comment.\n\n---\nThirsty Thursday.\n\nThis one is on my wish list.\n\nRight next to the Louisville Slugger Museum & Factory in Louisville, Big Bat Bourbon lets you build your own bourbon. They give you six to work with - three straight bourbons, and three finished in cherry, maple and smoked oak. You work out your own recipe. They bottle it and label it while you wait.\n\nI haven't done it yet. But I know how I'd build mine.\n\nI would use one of the three straights with the biggest bite and the cherry and maple wood. I am not a fan of smoky.\n\n[GREG: the name you'd put on the label - or delete this line]\n\nHere's the part I like. None of the six bourbons is mine. Someone else made every one of them. The recipe is mine, and so is the name on the label.\n\nThat's what Tuesday's session was about. One Routine, Seven Patterns: seven patterns, every one of them ready-made. String them into one routine, put your own stories in it, and it becomes yours.\n\nThe parts can come off the shelf. The recipe is where your name goes.\n\nLinks in the first comment.\n\nBringing back the past to help our future.\n\n#AI #AISuccessPatterns #ThirstyThursday #Bourbon #Leadership\n\n## First comment\nSession 4, One Routine, Seven Patterns - ten minutes, with the prompts: aisuccesspatterns.com/sessions\n\nBig Bat Bourbon's create-your-own blending class: sluggermuseum.com [GREG: paste the exact class page - the night run doesn't add a page address it hasn't checked]\n---\n\n**Image prompt (approved):** Photo-realistic image, 16:9, warm natural window light from the side. A man in his 50s in a business-casual sweater stands at a light wood tasting bench, leaning in over six small tasting glasses of amber bourbon set in a row, each a slightly different shade from pale gold to deep copper. One hand holds a small glass measuring cylinder half full; the other rests beside a notepad with handwritten notes, out of focus. At the end of the bench, an empty clear glass bottle waits with a blank cream-colored label. A small green plant and brass fittings in the background, warm off-white walls, soft shadows, a calm, focused expression. No logos, no brand names, no readable text.",
+ "questions": [
+  {
+   "id": "label",
+   "text": "The label name",
+   "choices": [
+    "In the note",
+    "Delete the line"
+   ]
+  },
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Ready to post",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Wednesday, December 2",
+ "status": "open"
+}

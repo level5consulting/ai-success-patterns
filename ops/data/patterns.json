@@ -305,9 +305,9 @@
   "status": "Coming Soon",
   "category": "Governance",
   "level": "Leadership",
-  "redTeam": "Dec 1 night: Doug Ferris adv., Renee Calloway, Dr. Hana Okafor, Luis Moreno - 14 changes (2026-12-01-think); reviewed as a vision",
-  "record": "records/think-together-draft-1-2026-12-01.md, -team-2026-12-01.md (ops)",
-  "nextStep": "Interview Dec 1 4 PM; draft 1; team review run - Greg decides 14 changes; draft 2 next. Card category changes when it moves to In Review",
+  "redTeam": "Dec 1 night (draft 1, 14 changes - all rejected but the collaboration rewrite); Dec 2 night (draft 2, same team - 14 changes, 2026-12-02-think)",
+  "record": "records/think-together-draft-2-2026-12-02.md, -team-2-2026-12-02.md (ops)",
+  "nextStep": "Greg decides 14 changes + 5 [Synthesized] lines; draft 3 next. Card category changes when it moves to In Review",
   "queue": "",
   "useThisPattern": ""
  },
@@ -456,11 +456,11 @@
   "category": "Accuracy"
  },
  {
-  "status": "Coming Soon",
+  "status": "In Review (live)",
   "level": "Practice",
   "redTeam": "Nov 30 night: Frank Novak adv., Renee Calloway, Dr. Lena Ortiz, Kevin Pham - 16 changes (2026-11-30-picture)",
-  "record": "records/picture-the-idea-first-draft-2-2026-12-01.md (ops); drawings on overnight-2026-12-01",
-  "nextStep": "Draft 2 from Greg's Dec 1 answers + two example drawings (2026-12-01-picture); In Review page on his word",
+  "record": "records/picture-the-idea-first-draft-2-2026-12-01.md (ops); page patterns/31-picture-the-idea-first.html",
+  "nextStep": "In Review page published Dec 2 with both example drawings; joins the library queue after the ranked 10",
   "queue": "",
   "useThisPattern": "",
   "id": "CS-22",
@@ -494,14 +494,14 @@
  {
   "id": "29",
   "pattern": "Give the Meeting a Facilitator",
-  "status": "In Review (live)",
+  "status": "Published",
   "category": "Governance",
   "level": "Practice",
   "redTeam": "Nov 12 (Rachel Kim, Tony Alvarez, Denise Holloway, Victor Lindqvist adversarial) - 19 changes; Greg answered Nov 13 (16 accepted, 3 changed), applied in draft 3",
   "record": "Yes",
-  "nextStep": "HOLD - library move publishes Wed Dec 2 with Greg's own image (cb19094 on overnight-2026-11-30)",
+  "nextStep": "Published into the library Dec 2 with Greg's image; in the library pack",
   "queue": "",
-  "useThisPattern": "Drafted"
+  "useThisPattern": "Live"
  },
  {
   "id": "28",

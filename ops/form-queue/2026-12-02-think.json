@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-02-think",
+ "title": "Think Together, Not Alone - team review of draft 2 (14 changes)",
+ "order": 2026120211,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/think-together-team-2-2026-12-02.md",
+ "linkLabel": "Open the team review",
+ "summary": "Same team you confirmed: Doug Ferris (adversarial), Renee Calloway (who carries this?), Dr. Hana Okafor, Luis Moreno. They reviewed draft 2 (records/think-together-draft-2-2026-12-02.md - https://github.com/level5consulting/ai-success-patterns/blob/ops/records/think-together-draft-2-2026-12-02.md).\n\n**Told first, in your words:** \"this one is a vision and not an experience\" and \"the point is collaborating to build AI solutions. The result is you don't need a meeting to do that.\" No web research, nothing added. They were told which draft 1 changes you rejected, so none came back.\n\nDoug's objection to the new premise, in his words: \"We didn't have a meeting problem. We had a rules problem... The page has to show the facilitator holding that rule, or the story doesn't prove the pattern.\" And: \"A risk with no move is a worry, not a pattern.\"\n\nNot reopened: \"What's new\" kept, Problem = story #21 as written, \"a former employer\", Governance / Leadership. Each change is its own question; no recommendations. Then one question per [Synthesized] line. Draft 3 uses only what you accept; your words stay word for word. No In Review page, no image.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Tie the Problem to the steps: the facilitator holds the team's rules - for example, change a number at the source, never in the copy (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Add one line on how this differs from Give the Meeting a Facilitator - a facilitator inside the meeting vs. a facilitator instead of the meeting (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Move \"Where the line is\" (never get rid of relationship meetings) up next to the lead (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Give \"The risk\" a move - say what the facilitator does about first answers getting piled on (Doug Ferris)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Say who sets the deadline for a round and who chases people who don't answer - the facilitator reminds, the owner closes the round (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Add a \"Who owns the work / What you stop doing\" block: booking the review meeting, taking notes and chasing comments come off; onboarding the facilitator and keeping it current land on someone named (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Add a closing step: the owner tells the team what went into the result and what didn't (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. The facilitator collects everyone's first answer separately before anyone sees the others' (Dr. Hana Okafor)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. \"Call on the quiet ones\": the facilitator asks privately, and the owner decides whether to follow up (Dr. Hana Okafor)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Adoption check also looks at whose ideas made it into the result, not just who answered (Dr. Hana Okafor)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Step 4: name the channel (email, Teams, a shared document) as a choice the owner makes at onboarding, with examples (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Say the facilitator runs in a tool the company approved, and people see only what they'd see in the shared file anyway (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Add one line on how to check \"who uses the result\" - e.g. whether people work the new way a month later (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Where it calls this \"the in-real-life version of Assemble the Team\", add that Assemble the Team uses invented voices and this uses real people (Luis Moreno)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "s1",
+   "text": "S1. \"What's new\" (synthesized from Q1 and Q5): \"We have built lots of suggestions, but people need the chance to onboard an AI facilitator and have the end work product be more inclusive of a wide variety of ideas. The piece AI can help with is getting rid of the meeting.\" - your words as written?",
+   "choices": [
+    "Confirm",
+    "Fix - see note"
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "S2. Step 3, \"Picture it first\": \"The facilitator starts with Picture the Idea First, so the team knows what they should be addressing.\" - right?",
+   "choices": [
+    "Confirm",
+    "Fix - see note"
+   ]
+  },
+  {
+   "id": "s3",
+   "text": "S3. Shared piece of work examples (Doug's): \"a plan, a checklist, a client email\" - keep?",
+   "choices": [
+    "Confirm",
+    "Fix - see note"
+   ]
+  },
+  {
+   "id": "s4",
+   "text": "S4. \"Value is never hours saved. Use Time Saved Is Not a Measure once it's published.\" - right?",
+   "choices": [
+    "Confirm",
+    "Fix - see note"
+   ]
+  },
+  {
+   "id": "s5",
+   "text": "S5. Related patterns: Onboard, Don't Program; Picture the Idea First; Assemble the Team; Give the Meeting a Facilitator; Redesign the Stream, Not the Role; Automate the Invisible; Time Saved Is Not a Measure (coming) - right?",
+   "choices": [
+    "Confirm",
+    "Fix - see note"
+   ]
+  },
+  {
+   "id": "next",
+   "text": "After your answers",
+   "choices": [
+    "Write draft 3",
+    "Draft 3, then build the In Review page",
+    "Hold - talk in chat first"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Wednesday, December 2",
+ "status": "open"
+}

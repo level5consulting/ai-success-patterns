@@ -187,11 +187,12 @@
   "workstream": "Patterns",
   "plan": "Pattern cadence: Picture the Idea First (with the Design the Visual interview)",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Draft 2 written from your Dec 1 answers + two example drawings (Publish / Hold each); next: In Review page on your word",
+  "status": "Done",
+  "nextStep": "In Review page published Dec 2 with both example drawings",
   "due": "2026-12-01",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-picture"
+  "link": "https://aisuccesspatterns.com/patterns/31-picture-the-idea-first.html",
+  "doneDate": "2026-12-02"
  },
  {
   "id": "P87",
@@ -223,8 +224,8 @@
   "plan": "The hidden decisions - core idea for every talk, by role",
   "horizon": "This week",
   "status": "Planned",
-  "nextStep": "LLM interview Wed Dec 2 4 PM; red team Thu Dec 3 only with a confirmed team",
-  "due": "2026-12-02",
+  "nextStep": "LLM interview moved to Thu Dec 3 (chat); red team Fri Dec 4 only with a confirmed team",
+  "due": "2026-12-03",
   "owner": "Both",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/main/BACKLOG.md"
  },
@@ -245,11 +246,12 @@
   "workstream": "Patterns library",
   "plan": "Library move: Give the Meeting a Facilitator",
   "horizon": "This week",
-  "status": "Waiting",
-  "nextStep": "HOLD - publish Wed Dec 2 with Greg's own image (library cadence: one Monday, one Wednesday)",
+  "status": "Done",
+  "nextStep": "Published into the library Dec 2 with Greg's image; library pack rebuilt (15 skills)",
   "due": "2026-12-04",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-11-30-library-facilitator"
+  "link": "https://aisuccesspatterns.com/patterns/29-give-the-meeting-a-facilitator.html",
+  "doneDate": "2026-12-02"
  },
  {
   "id": "P92",
@@ -257,10 +259,10 @@
   "plan": "Pattern cadence: Think Together, Not Alone",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Interview done 4 PM Dec 1 (a vision, not an experience); team review run tonight - 14 changes on the form",
+  "nextStep": "Re-interview with Doug Dec 2 4 PM; draft 2; team review of draft 2 run tonight - 14 changes + 5 [Synthesized] lines on the form",
   "due": "2026-12-03",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-think"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-think"
  },
  {
   "id": "P93",
@@ -280,10 +282,10 @@
   "plan": "Thirsty Thursday post (Dec 3) - Big Bat Bourbon",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Draft 1 on the form - your blend and label name, image prompt; clean copy Wed night",
+  "nextStep": "Clean copy on the form with your blend - fill or delete the label-name line and paste the Big Bat page into the first comment; you post",
   "due": "2026-12-03",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-thirsty"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-thirsty"
  },
  {
   "id": "P95",
@@ -291,20 +293,43 @@
   "plan": "Pattern cadence: Give Back the Good Work",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Prep done: confirm frame, interviewer (Tom Reyes), team and interview day; nothing drafted before the interview",
-  "due": "",
+  "nextStep": "Interview moved back a day: Fri Dec 4 with Tom Reyes (team confirmed). Schedule card on the form",
+  "due": "2026-12-04",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-giveback"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-schedule"
  },
  {
   "id": "P96",
   "workstream": "Site",
   "plan": "The Night Shift plain-language rewrites (8)",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Applied on overnight-2026-12-01 (e35db98) - Publish / Hold",
+  "status": "Done",
+  "nextStep": "Published Dec 2",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-01-plain-night"
+  "link": "https://aisuccesspatterns.com/patterns/15-the-night-shift.html",
+  "doneDate": "2026-12-02"
+ },
+ {
+  "id": "P97",
+  "workstream": "Sessions and content",
+  "plan": "Fable Friday (Dec 4) - The Wizard Who Asked First (first Fable Friday)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Clean copy + photo-realistic image prompt on the form; you approve the image and post",
+  "due": "2026-12-04",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-fable"
+ },
+ {
+  "id": "P98",
+  "workstream": "Content",
+  "plan": "Story bank: three open questions",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Answer one in the note, or none; saves happen in chat",
+  "due": "",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-story"
  }
 ]

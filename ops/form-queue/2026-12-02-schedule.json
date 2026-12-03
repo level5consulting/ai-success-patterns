@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-02-schedule",
+ "title": "Where everything falls now (your Give Back note)",
+ "order": 2026120214,
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+ "linkLabel": "Open the plan",
+ "summary": "You asked on the Give Back card: \"show me where everything falls now that we pushed back today pattern\". Here it is, from the plan as of tonight.\n\n**Thu Dec 3 (chat):** board bio changes + Five board questions interview; The hidden decisions - LLM interview; home page LLM interview (web page person); Thirsty Thursday posts. **Night:** Fable Friday clean copy check, next week's plan.\n**Fri Dec 4 (chat):** The hidden decisions - red team (only with a team you confirm); Give Back the Good Work - LLM interview with Tom Reyes (moved back a day; team confirmed); Fable Friday posts.\n**Week of Dec 7:** Think Together, Not Alone draft 3 (from tonight's team review); Pairwise backlog ranking - pattern or add-on? interview; Trust the Detour fable interview; library moves The Expertise Bridge (Mon) and Celebrate the Win (Wed); Taco 'bout AI Tuesday Dec 8 with the four-AI packs line; first weekly HubSpot pack update Thu Dec 10; Fable Friday Dec 11 The Endless Scroll.\n**Pattern line after Give Back:** Build for the Room, then The Intelligence Layer. With Picture the Idea First now In Review, Think Together and Give Back are in flight - one new start a night, or wait until one of them reaches In Review?",
+ "questions": [
+  {
+   "id": "ok",
+   "text": "Does this look right?",
+   "choices": [
+    "Right",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "pace",
+   "text": "Next new pattern start (Build for the Room)",
+   "choices": [
+    "When Think Together reaches In Review",
+    "Week of Dec 7 regardless",
+    "Later - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Wednesday, December 2",
+ "status": "open"
+}
