@@ -5,9 +5,9 @@ Category: Governance. Level: Leadership. Employer: "a former employer". This pat
 **Lead:** The point is collaborating to build AI solutions. The result is you don't need a meeting to do that.
 
 ## Problem
-One of our solution consultants built an agent to read our inboxes, look for customer meetings and create the events in Salesforce automatically. In my six years at a former employer this was the most painful process we had to do. I had been using it for about four months when at least two other people on the team just found out it existed. They were a little annoyed that it was only shared in Slack.
+We built a CFO deck from Excel, then let the team edit numbers right in the slides. Later pages stopped matching, and the CFO sent us away to do better. We collaborated on Excel files and PowerPoints built from the Excel files with no facilitator and no rules to keep us safe.
 
-[Synthesized] One person built it alone, and the team found out by accident. Nobody else helped shape it, and most of the team never used it.
+(Story bank #21, "No time for second grade math" - keep it generic, "a CFO." Greg, Dec 2: "21 is exactly the story.")
 
 ## What's new [Synthesized - from Q1 and Q5]
 We have built lots of suggestions, but people need the chance to onboard an AI facilitator and have the end work product be more inclusive of a wide variety of ideas. The piece AI can help with is getting rid of the meeting.
@@ -43,4 +43,4 @@ The herd of cats (story bank #37).
 
 ## Decided (Greg, Dec 2, 6:18 PM: "1 yes and 2 yes")
 - "What's new" says it right - keep it.
-- Problem needs a NEW story about creating together (Greg, 6:19 PM: "for 2 I meant yes to a new story"). The Salesforce story is out of the Problem. Greg tells the new story - never invent one.
+- Problem: new story - story bank #21 (Greg, 6:22 PM: "21 is exactly the story. We collaborated on excel fiels and powerpoints built from the excel files with no facilitator and no rules to keep us safe."). The Salesforce story is out.
