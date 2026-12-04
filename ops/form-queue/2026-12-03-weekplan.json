@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-03-weekplan",
+ "order": 2026120315,
+ "title": "Next week's plan (Dec 7-11)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-07.md",
+ "linkLabel": "Open the week plan",
+ "summary": "**Theme (proposed - no Session 5 is planned):** \"Every pattern is a free skill\" - Tuesday's post announces the packs (your Dec 2 note).\n\n**Fri Dec 4:** Fable Friday posts; Give Back the Good Work interview (Tom Reyes); hidden decisions red team (see that card).\n**Mon Dec 7:** The Expertise Bridge into the library (staged Sun); pairwise \"pattern or add-on?\" interview in chat.\n**Tue Dec 8:** Taco 'bout AI Tuesday (packs line, starter pack in the first comment); Trust the Detour fable interview in chat.\n**Wed Dec 9:** Celebrate the Win into the library (staged Tue); Build for the Room interview 4 PM (proposed); night builds the HubSpot pack card.\n**Thu Dec 10:** first weekly HubSpot pack file update; Thirsty Thursday (you pick the bourbon at 4 PM Mon or Tue).\n**Fri Dec 11:** Fable Friday - The Endless Scroll.\n**Week of Dec 14:** board bio changes and Five board questions interview (your \"mid december\").\n\nAll posts in your new posting format. Fables after Dec 18 wait for the New Year - Trust the Detour Fri Jan 8.",
+ "questions": [
+  {
+   "id": "theme",
+   "text": "Theme for the week",
+   "choices": [
+    "\"Every pattern is a free skill\"",
+    "Something else - see note"
+   ]
+  },
+  {
+   "id": "taco",
+   "text": "Taco 'bout AI Tuesday Dec 8 - is there a Session 5?",
+   "choices": [
+    "No session - packs post only",
+    "Yes - see note"
+   ]
+  },
+  {
+   "id": "plan",
+   "text": "Does the week look right?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "fable",
+   "text": "Fable Friday Dec 11 image (The Endless Scroll)",
+   "choices": [
+    "I'll send my own",
+    "Write a storybook prompt"
+   ]
+  },
+  {
+   "id": "jan8",
+   "text": "Trust the Detour as the first fable of 2027, Fri Jan 8",
+   "choices": [
+    "Yes",
+    "Another date - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 3",
+ "status": "open"
+}

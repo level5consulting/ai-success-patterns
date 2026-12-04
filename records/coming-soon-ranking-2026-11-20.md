@@ -45,6 +45,9 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 
 - 2026-11-25: Time Saved Is Not a Measure - team changes decided (all 18 accepted, c1 and c4 with Greg's notes); draft 2 written in chat (records/time-saved-is-not-a-measure-draft-2-2026-11-25.md). Leadership, Governance. Coming soon rename published (main 01dbfd2, category d9b77bc).
 
+- 2026-12-03: Pace rule (Greg, Dec 3 form 2026-12-02-schedule): the next new pattern starts "When Think Together reaches In Review". Think Together, Not Alone and Time Saved Is Not a Measure both reached In Review Dec 3 (published in chat). Build for the Room started Dec 3 night (prep only).
+- 2026-12-03: Picture the Idea First In Review Dec 2; Think Together, Not Alone In Review Dec 3 (draft 3, all 14 changes accepted, S1-S5 confirmed); Time Saved Is Not a Measure In Review Dec 3 (draft 3).
+
 ## Next (start one new pattern per run night, in order)
 | Night | Starts |
 |---|---|
@@ -55,8 +58,9 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 | Sun Nov 29 | Picture the Idea First - STARTED Nov 29: prep only (records/picture-the-idea-first-prep-2026-11-29.md) - frame, interviewer Dana Kowalski, team proposed (form 2026-11-29-picture); interview Mon Nov 30 4 PM; brings in the Design the Visual interview |
 | Mon Nov 30 | Think Together, Not Alone - STARTED Nov 30: prep only (records/think-together-not-alone-prep-2026-11-30.md); interview at 4 PM when Greg picks the day. Picture the Idea First team review run the same night |
 | Tue Dec 1 | Give Back the Good Work - STARTED Dec 1: prep only (records/give-back-the-good-work-prep-2026-12-01.md) - frame, interviewer Tom Reyes, team proposed (form 2026-12-01-giveback). Same night: Picture the Idea First draft 2, Think Together team review (14 changes) |
-| Wed Dec 2 | Build for the Room |
-| Thu Dec 3 | The Intelligence Layer |
+| Wed Dec 2 | (no start - Greg, Dec 2 schedule card: next start waits until Think Together reaches In Review) |
+| Thu Dec 3 | Build for the Room - STARTED Dec 3: prep only (records/build-for-the-room-prep-2026-12-03.md) - frame, interviewer Carla Mendes, team proposed (form 2026-12-03-room); interview day for Greg to pick (proposed Wed Dec 9, 4 PM). First question: its own pattern or fold into Ghost in the Workflow |
+| Next | The Intelligence Layer - starts when the next pattern in flight reaches In Review (same pace rule, unless Greg changes it) |
 | Sun Dec 6 onward | Signal vs. Noise, The Model Velocity Excuse, The Commodity Assumption, then Serendipity Is Not a Plan and The Observability Trap (Speed Is Not a Value Statement folded into Time Saved Is Not a Measure), then Draw the Number / Design the Visual (last) |
 
 - 2026-11-29: Picture the Idea First started (prep only; no draft before Greg's Monday 4 PM interview). Bottom-three question asked on the form (2026-11-29-bottom3).

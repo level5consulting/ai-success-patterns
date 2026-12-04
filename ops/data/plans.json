@@ -132,20 +132,21 @@
   "workstream": "Content",
   "plan": "Fable test + fable talk idea",
   "horizon": "This week",
-  "status": "On track",
-  "nextStep": "Greg picked The Wizard Who Asked First (Avoid AI Slop) for the first Fable Friday, Fri Dec 4",
+  "status": "Done",
+  "nextStep": "First Fable Friday posts Dec 4 (see P97); The Endless Scroll Dec 11",
   "due": "2026-12-04",
   "owner": "Claude",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-16/records/fable-wizards-2026-11-16.md"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-11-16/records/fable-wizards-2026-11-16.md",
+  "doneDate": "2026-12-03"
  },
  {
   "id": "P70",
   "workstream": "Board",
   "plan": "Board bio - Assemble the Team",
-  "horizon": "Next week",
-  "status": "On track",
-  "nextStep": "Moved to Wed Dec 2 afternoon in chat (Greg, Nov 30)",
-  "due": "2026-12-02",
+  "horizon": "Later",
+  "status": "Planned",
+  "nextStep": "Delayed to the week of Dec 14 (Greg, Dec 3: \"delay the board until mid december\")",
+  "due": "2026-12-14",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/P4w31zg95ft2cbSQbWcikm"
  },
@@ -153,10 +154,10 @@
   "id": "P71",
   "workstream": "Board",
   "plan": "Five questions every board should ask about AI",
-  "horizon": "Next week",
-  "status": "On track",
-  "nextStep": "Moved to Wed Dec 2 afternoon in chat (Greg, Nov 30)",
-  "due": "2026-12-02",
+  "horizon": "Later",
+  "status": "Planned",
+  "nextStep": "Delayed to the week of Dec 14 with the board bio",
+  "due": "2026-12-14",
   "owner": "Greg",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/4pm-checks-2026-11-12.md"
  },
@@ -223,11 +224,11 @@
   "workstream": "Patterns",
   "plan": "The hidden decisions - core idea for every talk, by role",
   "horizon": "This week",
-  "status": "Planned",
-  "nextStep": "LLM interview moved to Thu Dec 3 (chat); red team Fri Dec 4 only with a confirmed team",
+  "status": "Needs Greg",
+  "nextStep": "Interview done Dec 3 (draft 1 private). Red team did NOT run tonight - the night run can't reach the private repo; pick: in chat Fri Dec 4, or add the repo to the nightly task",
   "due": "2026-12-03",
   "owner": "Both",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/main/BACKLOG.md"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-hidden"
  },
  {
   "id": "P90",
@@ -258,11 +259,12 @@
   "workstream": "Patterns",
   "plan": "Pattern cadence: Think Together, Not Alone",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Re-interview with Doug Dec 2 4 PM; draft 2; team review of draft 2 run tonight - 14 changes + 5 [Synthesized] lines on the form",
+  "status": "Done",
+  "nextStep": "Draft 3 (all 14 changes, S1-S5 confirmed) published as In Review Dec 3 in chat; joins the library queue after Picture the Idea First",
   "due": "2026-12-03",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-think"
+  "link": "https://aisuccesspatterns.com/patterns/32-think-together-not-alone.html",
+  "doneDate": "2026-12-03"
  },
  {
   "id": "P93",
@@ -281,22 +283,23 @@
   "workstream": "Sessions and content",
   "plan": "Thirsty Thursday post (Dec 3) - Big Bat Bourbon",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Clean copy on the form with your blend - fill or delete the label-name line and paste the Big Bat page into the first comment; you post",
+  "status": "Done",
+  "nextStep": "Posted by Greg Thu Dec 3 (label line deleted)",
   "due": "2026-12-03",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-thirsty"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-thirsty",
+  "doneDate": "2026-12-03"
  },
  {
   "id": "P95",
   "workstream": "Patterns",
   "plan": "Pattern cadence: Give Back the Good Work",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Interview moved back a day: Fri Dec 4 with Tom Reyes (team confirmed). Schedule card on the form",
+  "status": "On track",
+  "nextStep": "Interview Fri Dec 4 in chat with Tom Reyes (team confirmed); team review Sun Dec 6 night if a draft exists",
   "due": "2026-12-04",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-schedule"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/give-back-the-good-work-prep-2026-12-01.md"
  },
  {
   "id": "P96",
@@ -316,10 +319,10 @@
   "plan": "Fable Friday (Dec 4) - The Wizard Who Asked First (first Fable Friday)",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Clean copy + photo-realistic image prompt on the form; you approve the image and post",
+  "nextStep": "Your storybook image approved; post redone tonight in your new posting format (fable word for word, one [GREG] spot for your take) - posts Fri Dec 4",
   "due": "2026-12-04",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-fable"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-fable"
  },
  {
   "id": "P98",
@@ -327,9 +330,75 @@
   "plan": "Story bank: three open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Answer one in the note, or none; saves happen in chat",
+  "nextStep": "Wednesday's answer waits to be saved in chat (night run can't reach the private bank); two questions still open",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-02-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-story"
+ },
+ {
+  "id": "P99",
+  "workstream": "Site",
+  "plan": "Home page: library off the home page (draft 1 team review)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "15 team items + team swap on the form; no mockup until you say",
+  "due": "2026-12-04",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-home"
+ },
+ {
+  "id": "P100",
+  "workstream": "Patterns",
+  "plan": "Pattern cadence: Build for the Room",
+  "horizon": "Next week",
+  "status": "Needs Greg",
+  "nextStep": "Prep done (frame, Carla Mendes, team); confirm and pick the interview day (proposed Wed Dec 9, 4 PM)",
+  "due": "2026-12-09",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-room"
+ },
+ {
+  "id": "P101",
+  "workstream": "Sessions and content",
+  "plan": "Week of Dec 7 plan - theme \"Every pattern is a free skill\" (proposed)",
+  "horizon": "Next week",
+  "status": "Needs Greg",
+  "nextStep": "Confirm theme, Session 5 or not, Dec 11 fable image, Trust the Detour Jan 8",
+  "due": "2026-12-04",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-weekplan"
+ },
+ {
+  "id": "P102",
+  "workstream": "Agents",
+  "plan": "Agent feedback - useful this week?",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "One question per helper; answers go to the registry",
+  "due": "2026-12-04",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-agents"
+ },
+ {
+  "id": "P103",
+  "workstream": "Sessions and content",
+  "plan": "Taco 'bout AI Tuesday (Dec 8) - every pattern is a free skill",
+  "horizon": "Next week",
+  "status": "Planned",
+  "nextStep": "Draft 1 Sun Dec 6 night (packs line, starter pack in the first comment)",
+  "due": "2026-12-08",
+  "owner": "Both",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-07.md"
+ },
+ {
+  "id": "P104",
+  "workstream": "Patterns library",
+  "plan": "Library moves: The Expertise Bridge (Mon) and Celebrate the Win (Wed)",
+  "horizon": "Next week",
+  "status": "Planned",
+  "nextStep": "Staged Sun and Tue nights with image prompts; publish on your word",
+  "due": "2026-12-09",
+  "owner": "Both",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/in-review-ranking-2026-11-30.md"
  }
 ]

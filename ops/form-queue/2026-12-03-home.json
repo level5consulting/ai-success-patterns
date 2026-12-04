@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-03-home",
+ "order": 2026120311,
+ "title": "Home page draft 1 - team review (15 items)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/home-page-team-2026-12-03.md",
+ "linkLabel": "Open the team review (all five voices)",
+ "summary": "You said run it tonight without confirming the team in chat, so I invented it - swap anyone below. They reviewed your confirmed draft 1 ([interview and draft](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/home-page-interview-2026-12-03.md)): home keeps the intro and Start here five; library, In Review and Coming soon move to one new page; one way in to \"the remaining patterns\".\n\nFacts they had: 39 pages link to the home page's #patterns, #in-review and #backlog anchors (the top nav too); the side menu already lists every published pattern; the home page also holds \"Why this library exists\" and \"This is what I do for organizations\".\n\nVictor's objection to the premise, in his words: \"the library IS the proof... Take that off the home page and a skeptic sees five cards and a sign-up for a starter pack - which looks like every lead magnet on LinkedIn.\" Renee: \"every Monday and Wednesday library move is a chance for the two pages to disagree.\" Andrea: \"'The remaining patterns' is accurate, but it's an inside-baseball phrase.\"\n\nEach item is its own question, persona in brackets, no recommendations. Item 2 pulls against draft 1 - listed so you can reject it in one click. Nothing built, no mockup, nothing published.",
+ "questions": [
+  {
+   "id": "team",
+   "text": "The team (invented tonight with your OK): Victor Hale (adversarial, VP digital marketing), Andrea Kim (director of finance operations, phone visitor), Renee Calloway (who carries this?), Sam Okoro (front-end and accessibility lead), Diane Rourke (SVP and CIO) - swap anyone?",
+   "choices": [
+    "Keep",
+    "Swap - see note"
+   ]
+  },
+  {
+   "id": "c1",
+   "text": "1. Before changing the page, check whether the site has any visitor data (scroll depth, clicks, phone exits); if not, say what will be measured before and after (Victor Hale)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Consider keeping all pattern names on the home page as a short names-only list, instead of moving them to a new page - Greg's \"I want the description available but not as much as I want all the patterns\" (Victor Hale)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Name what the slim home page shows as proof that this is a real body of work, so it doesn't read like a lead magnet (Victor Hale)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Say the exact button text for the way in to the rest - a plain phrase with the count (e.g. \"Browse the library (21)\") rather than \"the remaining patterns\" (Andrea Kim)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Add one line under the Start here five on why a visitor would go further (Andrea Kim)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Keep the starter pack ask obvious right after the five, not only in the small sub line (Andrea Kim)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Decide where the PATTERNS list lives once the cards move (home page or new page) and update build_menu.py and the page builder in the same change (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Fix the 39 pages' links to #patterns, #in-review and #backlog (including the top nav) in the same change (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Name who owns the new library page and update the night run's library-move steps the same day (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Leave a short \"The library has moved\" note or redirect at the old home-page anchors so shared links still land (Sam Okoro)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. On the new page, add a compact names-and-category list at the top with the full cards below, for phones (Sam Okoro)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Make the way-in a real text link that says the count, so a screen reader announces it (Sam Okoro)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Say where \"Why this library exists\" and \"This is what I do for organizations\" go - stay on the home page below the five, or move (Diane Rourke)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Add one proof line near the top: how many patterns are published, that they're free, that they come from real work (Diane Rourke)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. Keep \"This is what I do for organizations\" from being the first thing after the five (Diane Rourke)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "next",
+   "text": "After your answers",
+   "choices": [
+    "Draft 2 of the plan (words only)",
+    "Draft 2 + a mockup on a branch",
+    "Hold"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 3",
+ "status": "open"
+}

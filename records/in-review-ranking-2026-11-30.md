@@ -25,8 +25,10 @@ In Review ranking (pairwise, "Which should move into the library first?"):
 - Week of Dec 14: Dashboards That Answer a Question; Judge the Outcome, Not the Craft
 - Week of Dec 21: Research Partner, Not All-Knowing Oracle; The Staged Journey
 - Week of Dec 28: Iterate to the Destination; AI as Amplifier, Not Foundation
-- Then: patterns in In Review order of arrival (Time Saved Is Not a Measure, Picture the Idea First, ...)
+- Then: patterns in In Review order of arrival - Picture the Idea First (Dec 2), then Think Together, Not Alone and Time Saved Is Not a Measure (both Dec 3; Think Together's page was built first)
 
 ## Notes for the next session
 - Redesign the Stream: Greg's bike-to-car analogy added Nov 30 night in his exact words (he asked at 4 PM); placement is a question on the staging card.
 - In Review pages have no images; each move needs an image prompt (records/image-style.md) and Greg's approval before publish.
+
+- 2026-12-03: Queue after the ranked 10 corrected to arrival order: Picture the Idea First (In Review Dec 2), Think Together, Not Alone (Dec 3), Time Saved Is Not a Measure (Dec 3). Week of Dec 7 stays The Expertise Bridge (Mon) and Celebrate the Win (Wed) - staged Sun and Tue nights.

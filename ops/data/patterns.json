@@ -230,12 +230,12 @@
  {
   "id": "CS-07",
   "pattern": "Build for the Room",
-  "status": "Coming Soon",
+  "status": "Started",
   "category": "Agentic",
   "level": "",
   "redTeam": "",
-  "record": "",
-  "nextStep": "Decide: merge into 12, drop, or narrow",
+  "record": "records/build-for-the-room-prep-2026-12-03.md (ops)",
+  "nextStep": "Prep Dec 3 night: frame, interviewer Carla Mendes, team proposed (2026-12-03-room); interview day TBD (proposed Wed Dec 9); first question - own pattern or fold into Ghost in the Workflow",
   "queue": "",
   "useThisPattern": ""
  },
@@ -278,13 +278,13 @@
  {
   "id": "CS-11",
   "pattern": "Time Saved Is Not a Measure",
-  "status": "Coming Soon",
+  "status": "In Review (live)",
   "category": "Governance",
   "level": "Leadership",
   "redTeam": "Ran Nov 24 night on Greg's interview draft (Gloria Fenwick adv., Renee Calloway, Dr. Priya Raman, Tom Becker) - 18 changes to Greg",
-  "record": "records/time-saved-is-not-a-measure-draft-2-2026-11-25.md (ops)",
-  "nextStep": "Draft 2 written in chat Nov 25 (all 18 changes decided); Coming soon rename live (main 01dbfd2). In Review page only when Greg says",
-  "queue": "",
+  "record": "records/time-saved-is-not-a-measure-draft-2-2026-11-25.md (ops); page patterns/33 (In Review)",
+  "nextStep": "Draft 3 published as In Review Dec 3 (Speed folded in); library queue after Think Together",
+  "queue": "After Think Together, Not Alone",
   "useThisPattern": ""
  },
  {
@@ -302,13 +302,13 @@
  {
   "id": "CS-13",
   "pattern": "Think Together, Not Alone",
-  "status": "Coming Soon",
+  "status": "In Review (live)",
   "category": "Governance",
   "level": "Leadership",
   "redTeam": "Dec 1 night (draft 1, 14 changes - all rejected but the collaboration rewrite); Dec 2 night (draft 2, same team - 14 changes, 2026-12-02-think)",
-  "record": "records/think-together-draft-2-2026-12-02.md, -team-2-2026-12-02.md (ops)",
-  "nextStep": "Greg decides 14 changes + 5 [Synthesized] lines; draft 3 next. Card category changes when it moves to In Review",
-  "queue": "",
+  "record": "records/think-together-draft-2-2026-12-02.md, -team-2-2026-12-02.md (ops); page patterns/32-think-together-not-alone.html",
+  "nextStep": "Draft 3 published as In Review Dec 3; library queue after Picture the Idea First",
+  "queue": "After Picture the Idea First",
   "useThisPattern": ""
  },
  {

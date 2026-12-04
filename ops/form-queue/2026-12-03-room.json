@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-room",
+ "order": 2026120314,
+ "title": "Build for the Room - starts now (prep: frame, interviewer, team)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/build-for-the-room-prep-2026-12-03.md",
+ "linkLabel": "Open the prep",
+ "summary": "Your Dec 3 answer: the next pattern starts when Think Together reaches In Review - it did today. Prep only; nothing drafted before your interview. Pattern: Avoid AI Slop with an LLM Interview (Phases 1-2 for you to confirm).\n\n**Frame:** \"A pattern page for leaders whose AI work runs through one person - so they walk away with a way to build AI workflows the whole team can run, change and trust, instead of one 'AI expert' everyone waits on.\"\n\n**Interviewer: Carla Mendes** - VP of customer operations at a 1,500-person home-services company. Her best analyst built the AI routines that run quoting and scheduling; nobody else can change them, every request queues behind that one person, who just turned down a promotion because \"nobody else can run this.\" She'll push on whether building for the room means slowing down the person getting results.\n\n**Open since Oct 15 (BACKLOG):** it overlaps Ghost in the Workflow - merge, drop, or narrow to the bottleneck-while-they're-still-here angle. The interview asks that first.\n\n**Team (runs only on a draft from your answers):** Brian Kessler (adversarial, CTO - \"this is just documentation\"), Renee Calloway (who carries this?), Nadia Farouk (the AI expert who is the bottleneck), Tom Albright (plant manager who runs it when the expert is away).\n\nAlso: your Dec 3 story-card answer may belong here or with Think Together - your call in the interview.",
+ "questions": [
+  {
+   "id": "frame",
+   "text": "The frame",
+   "choices": [
+    "Confirm",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "who",
+   "text": "Interviewer Carla Mendes",
+   "choices": [
+    "Confirm",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "team",
+   "text": "The team",
+   "choices": [
+    "Confirm",
+    "Swap - see note"
+   ]
+  },
+  {
+   "id": "day",
+   "text": "Interview day",
+   "choices": [
+    "Wed Dec 9, 4 PM",
+    "Another day - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 3",
+ "status": "open"
+}

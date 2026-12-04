@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-03-hidden",
+ "order": 2026120312,
+ "title": "The hidden decisions - red team did NOT run tonight",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+ "linkLabel": "Open the plan",
+ "summary": "Draft 1 lives in the private repo (customers, patterns-drafts/hidden-decisions-interview-2026-12-03.md). The nightly task can only reach the public repo - GitHub refused the private one (403), and a scheduled run can't add a repository. So no voices ran. Nothing was guessed from memory.\n\nTwo ways to run it:\n**A. In chat, Fri Dec 4** - Assemble the Team on draft 1 with the team below, decisions one at a time (your Friday slot was replaced by tonight's run, so the slot is free again).\n**B. Add the private repo to the nightly task** - in a new chat on claude.ai, ask Claude to add both repos (ai-success-patterns and customers) and replace the nightly scheduled task with one created in that chat. Then the night run can read drafts and save stories itself. Note: the night run would then see employer names - the public-repo rules still apply.\n\nProposed team (your OK, or swap): **Carmen Ruiz (adversarial)** - COO of a 700-person regional distributor; thinks \"there are hidden decisions\" is obvious to anyone who has run anything, and wants to know what a leader does differently on Monday. **Renee Calloway (who carries this?)** - who ends up listing and owning the decisions nobody saw. **Marcus Bell** - finance director who asks AI one-line questions and expects a model; the person the picture is aimed at. **Priya Raman** - supply chain manager; checks whether the role-by-role version holds outside software.",
+ "questions": [
+  {
+   "id": "how",
+   "text": "How should the red team run?",
+   "choices": [
+    "A - in chat Fri Dec 4",
+    "B - I'll add the private repo to the nightly task",
+    "Hold"
+   ]
+  },
+  {
+   "id": "team",
+   "text": "The proposed team",
+   "choices": [
+    "Keep",
+    "Swap - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 3",
+ "status": "open"
+}

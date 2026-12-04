@@ -20,7 +20,7 @@ The nightly scheduled task opens this file, finds tonight's section by date (Ame
 - **ANNOUNCE THE PACKS (Greg, Dec 2):** next Taco 'bout AI Tuesday (Dec 8) post gets one line - every pattern is now a free skill for Claude, ChatGPT, Gemini or Copilot - plus the starter pack link in the first comment. Comment drafts point to the free skill (pack page) when a pattern fits. See BACKLOG.md, Dec 2.
 - **READ FIRST - done in chat Thu Dec 3, don't redo:** Time Saved Is Not a Measure PUBLISHED as In Review (patterns/33; draft 3 = draft 2 + Greg's 4 answers: Speed line added after the time-to-market line, value realization story NOT used, "twenty patterns in four weeks instead of twenty weeks", dates "early November" / "late November"); off Coming soon; Think Together links to it. PMO/EPMO removed from pages, Services, role pack (PUBLISHED). Packs: dash rule in every skill, When to run in Onboard, Facilitator double dash fixed, Naughty List description fixed (PUBLISHED; 8 zips rebuilt - HubSpot swap Thu Dec 10). Greg's own Claude skills now match the packs (21 + Start Here; PMO Start Here deleted). Starter pack LinkedIn Featured card image made. Story bank #40. Posting format rule (below). NOT done today: hidden-decisions interview, home page interview.
 - **Hidden decisions interview DONE Dec 3 4 PM** (Rick Delgado persona); draft 1 confirmed - private record customers patterns-drafts/hidden-decisions-interview-2026-12-03.md (names a former employer; public text says "a former employer"). Red team Fri Dec 4 in chat. **Fable Friday image: storybook illustration, NOT photo-realistic** (records/image-style.md fable exception) - prompt given in chat Dec 3: queen holding one plain ink-smudged scroll, eight gold-sealed scrolls ignored at her feet, Wren in muddy green cloak, river with beaver dam on the east fork through the window, glowing mirror; watercolor and ink.
-- **TONIGHT - two red teams (Greg, Dec 3 4:22 PM: "run it tonight too. I am done for today"):** run Assemble the Team on (1) the hidden decisions draft 1 (customers patterns-drafts/hidden-decisions-interview-2026-12-03.md - keep employer names private) and (2) the home page draft 1 (records/home-page-interview-2026-12-03.md). Greg approved running both without confirming the teams in chat: invent each team (3-5 named personas, adversarial voice mandatory, directors-and-above lens, never PMO), run each voice, then the numbered decision list with the persona in brackets, no recommendations. Put on the morning form: each team (swap anyone?) and each decision item as its own one-at-a-time question. Nothing built, no mockup, nothing published. Friday's in-chat hidden-decisions red team is replaced by the morning decisions.
+- **[Dec 3 night: home page red team DONE - records/home-page-team-2026-12-03.md, 15 items on form 2026-12-03-home. Hidden decisions red team NOT RUN - draft 1 is in level5consulting/customers, which the nightly task can't reach (403); form 2026-12-03-hidden asks Greg how to run it.]** TONIGHT - two red teams (Greg, Dec 3 4:22 PM: "run it tonight too. I am done for today"): run Assemble the Team on (1) the hidden decisions draft 1 (customers patterns-drafts/hidden-decisions-interview-2026-12-03.md - keep employer names private) and (2) the home page draft 1 (records/home-page-interview-2026-12-03.md). Greg approved running both without confirming the teams in chat: invent each team (3-5 named personas, adversarial voice mandatory, directors-and-above lens, never PMO), run each voice, then the numbered decision list with the persona in brackets, no recommendations. Put on the morning form: each team (swap anyone?) and each decision item as its own one-at-a-time question. Nothing built, no mockup, nothing published. Friday's in-chat hidden-decisions red team is replaced by the morning decisions.
 - **Fable Friday Dec 4 image APPROVED** - Greg's own storybook image: records/fable-2026-12-04/wizard-who-asked-first.png ("illustration is fine as is"). Redo the post copy in the new POSTING FORMAT (no tagline, no hashtag block).
 - **NAME KEPT (Greg, Dec 3): "Avoid AI Slop with an LLM Interview" stays.** "I think it is fine with the name with an LLM Interview in it." Rename interview + team saved privately (customers patterns-drafts/avoid-ai-slop-rename-2026-12-03.md). Do not re-propose a rename; if Greg raises it again, start from that record at team item 1.
 - **POSTING FORMAT (Greg, Dec 3 interview with Renee Kowalczyk - replaces the old post shape; no red team, Greg: "Go with it"; keep it ALL, examples included - Greg: "won't the output be better if we keep it all?"):**
@@ -426,7 +426,8 @@ Done: review time Wed Dec 2 (11:13-11:26 AM CT, 14 items, 68 answers, nothing op
 3. **Fable Friday Dec 4** - **The Wizard Who Asked First** (Avoid AI Slop moral; Greg picked it Nov 20); light polish only, moral line ends it, no explaining the joke; image prompt (photo-realistic, wizard world as real people/props - Greg approves); Thursday's form.
 4. Story-bank card.
 
-## Thursday, December 3
+## Thursday, December 3 - DONE (records/overnight-2026-12-03.md on overnight-2026-12-03; 11:21 PM to about midnight, no stall, no web)
+Done: review time Thu Dec 3 (8:27-9:09 AM CT, 13 items, 65 answers, nothing open); Think Together draft 3 / In Review and Thirsty were done in chat; home page team review (records/home-page-team-2026-12-03.md on ops, 5 voices, 15 items); Fable Friday Dec 4 redone in the new posting format (733470a on overnight-2026-12-03; fable word for word, Greg's storybook image); Build for the Room prep (records/build-for-the-room-prep-2026-12-03.md on ops); rankings updated; next week's plan (records/week-plan-2026-12-07.md on ops) and sections below; agent feedback item; story card. **NOT DONE: hidden decisions red team** - private repo out of reach; form item asks. Form items 2026-12-03-home, -hidden, -fable, -room, -weekplan, -agents, -story (orders 2026120311-17). Nothing published.
 0. Greg's answers; apply; review time.
 - **From Wednesday night (read Greg's answers on 2026-12-02-* first):** think: Think Together **draft 3** from only the accepted changes (14) and confirmed [Synthesized] lines (S1-S5); his notes win; words verbatim; new records/ file name; In Review page only if he picked "Draft 3, then build the In Review page" (buildpage.py, new cfg, email-wall box to the library pack, no photo; Category Governance, Level Leadership). thirsty: posted Thu by Greg - mark P94 Done if he says so. fable: apply his changes to records/fable-friday-2026-12-04.md (on overnight-2026-12-02); clean copy only if changed (step 2). schedule: if he changed anything or answered the pace question, update this plan and records/coming-soon-ranking-2026-11-20.md. Branch overnight-2026-12-03 from main plus c3bffda (and the run record) if not merged.
 - **Board bio changes and the Five board questions interview: DELAYED to mid-December (Greg, Dec 3 form: "delay the board until mid december. I don't have time for that.") - put them in the week of Dec 14 plan, not before.**
@@ -440,6 +441,49 @@ Done: review time Wed Dec 2 (11:13-11:26 AM CT, 14 items, 68 answers, nothing op
 2. Fable Friday clean copy in Friday's form.
 3. Next week's plan and sections (theme from Session 5 if planned). Include: **Trust the Detour fable - short LLM interview with Greg in chat next week (Greg, Dec 1)** to find the AI lesson (BACKLOG.md). Fable order: Dec 4 The Wizard Who Asked First, Dec 11 The Endless Scroll, Dec 18 The Friendly Crystal, then NO Fable Friday on Dec 25 - all later fables move to the New Year (Greg, Dec 1): Trust the Detour is the first fable of 2027, Fri Jan 8 (Jan 1 is New Year's Day; confirm with Greg). Include: **Pairwise backlog ranking - pattern or add-on?** LLM interview in chat, then a red team (BACKLOG.md, Nov 30) - after the hidden-decisions work. Agent feedback item for Friday.
 4. Story-bank card.
+
+## Week of Dec 7 - theme (proposed): "Every pattern is a free skill" - plan records/week-plan-2026-12-07.md (Greg confirms on 2026-12-03-weekplan)
+Posts: Taco 'bout AI Tuesday Dec 8 (packs announcement), Thirsty Thursday Dec 10, Fable Friday Dec 11 (The Endless Scroll). All posts in the POSTING FORMAT. Library moves: The Expertise Bridge (Mon), Celebrate the Win (Wed). First weekly HubSpot pack update Thu Dec 10.
+**Carried from Thu Dec 3:** the hidden decisions red team (Greg answers 2026-12-03-hidden: run it in chat with the draft, or add level5consulting/customers to the nightly task - a run cannot add it). Home page: 15 team items on 2026-12-03-home - apply only what he accepts; no mockup or build until he says so.
+
+## Sunday, December 6
+0. Greg's answers (2026-12-03-*); apply; review time (Fri Dec 4 morning if he answered then). Plans in Motion weekly cleanup (Done before Mon Dec 7 -> archive).
+1. **Stage library move: The Expertise Bridge** on overnight-2026-12-06 (In Review tag and card off, home library entry on, build_menu.py, email-wall box to the library pack, skill added to the library pack for all four tools, zip check, screenshots) + photo-realistic image prompt (read records/image-style.md first). Publish / Hold card. Mind the home page plan: if Greg accepted moving the library off the home page, stage the move on today's home page anyway - the home redesign is separate.
+2. Pattern cadence: **Give Back the Good Work** - team review on draft 1 only if the Fri Dec 4 interview ran and a draft exists in the repo (team confirmed: Gary Lindqvist adversarial, Renee Calloway, Dr. Amara Bello, Jess Whitfield). Kent Beck credit at In Review. Not interviewed: nothing drafted. **Build for the Room:** apply 2026-12-03-room answers (frame / interviewer / team / day).
+3. **Taco 'bout AI Tuesday Dec 8 post draft 1** - the packs line (Greg, Dec 2): every pattern is now a free skill for Claude, ChatGPT, Gemini or Copilot; starter pack link in the first comment. POSTING FORMAT. No Session 5 unless Greg named one. Image prompt only if he wants one.
+4. Story-bank card.
+
+## Monday, December 7
+0. Greg's answers; apply; review time. The Expertise Bridge: publish only on "publish" (in chat).
+- **In chat: Pairwise backlog ranking - pattern or add-on?** LLM interview (BACKLOG.md, Nov 30), after the hidden-decisions work. Red team only with a confirmed team.
+1. Taco post clean copy (his changes only) on Tuesday's form.
+2. Give Back the Good Work draft 2 from accepted changes only, if decided.
+3. Story-bank card.
+
+## Tuesday, December 8
+0. Greg's answers; apply; review time.
+- **In chat: Trust the Detour fable - short LLM interview** to find the AI lesson (BACKLOG.md). First fable of 2027, Fri Jan 8 (confirm).
+1. **Stage library move: Celebrate the Win** (same steps as Sunday's; image prompt; Publish / Hold).
+2. **Thirsty Thursday Dec 10 draft 1** - Greg picks the bourbon at 4 PM; his words, his tasting notes as [GREG] spots; never write as if he did something he hasn't. POSTING FORMAT. Photo-realistic image prompt (no logos).
+3. Pairwise ranking red team if the interview ran and the team is confirmed.
+4. Story-bank card.
+
+## Wednesday, December 9
+0. Greg's answers; apply; review time. Celebrate the Win: publish only on "publish".
+- **In chat 4 PM (proposed): Build for the Room interview** (Carla Mendes; records/build-for-the-room-prep-2026-12-03.md). Start with question 2 - its own pattern or fold into Ghost in the Workflow.
+1. **HubSpot pack card for Thu Dec 10** (standing Wednesday rule): rebuild any pack that changed this week; list which of the 8 zips to replace with a direct download link to each; nothing changed = say so.
+2. Thirsty Thursday clean copy.
+3. **Fable Friday Dec 11 - The Endless Scroll** clean copy, POSTING FORMAT (fable words kept; [GREG] spot for his take); storybook image - ask Greg: his own image or a storybook prompt (records/image-style.md fable exception).
+4. Build for the Room team review only on a draft from his answers with a confirmed team.
+5. Story-bank card.
+
+## Thursday, December 10
+0. Greg's answers; apply; review time.
+- **In chat: first weekly HubSpot pack file update** (Greg swaps the zips from the card).
+1. Pattern cadence (as Monday).
+2. Fable Friday clean copy in Friday's form if he changed it.
+3. **Next week's plan and sections (week of Dec 14):** board bio changes + Five board questions interview go here (Greg, Dec 3: "delay the board until mid december"), then the 9 board leads. Library: Dashboards That Answer a Question, Judge the Outcome, Not the Craft. Fable Dec 18 The Friendly Crystal; no Fable Friday Dec 25.
+4. Agent feedback item for Friday. Story-bank card.
 
 ## Sunday, November 8 - Greg's Nov 6 form answers to apply
 - **Week plan changes (Greg, Nov 6):** Wednesday publishes **AI Friction** (not AI as Amplifier). **Services post Thursday** - a 2-post day, services and the rant. Soft-open the Services page with hints earlier in the week. New patterns / red teams next week: the 2 planned plus **Give the Meeting a Facilitator** (must say note taking is not enough) and **The Expertise Bridge** as the 5th (Greg wrote "expertise bride" - confirm the name in the form). Monday's two (Own the Thinking, Ten People, One Idea) yes; Session 4 Nov 17 yes.

@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-03-fable",
+ "order": 2026120313,
+ "title": "Fable Friday Dec 4 - redone in the new posting format (posts today)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-03/records/fable-friday-2026-12-04-new-format.md",
+ "linkLabel": "Open the new-format copy",
+ "summary": "Your Dec 3 posting format applied to the copy you approved. **The fable is word for word.** What changed: no \"Fable Friday.\" hook on top, no tagline, no hashtag block (hashtags sit in sentences), the ending points to the site, no question. One [GREG] spot for your own take - I didn't write it; delete the line if the fable stands alone. Image: your storybook illustration ([wizard-who-asked-first.png](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/fable-2026-12-04/wizard-who-asked-first.png)).\n\n---\nOh I almost forgot to tell you. Fridays get a fable now. Here is the first one. #FableFriday\n\nThe queen of a small river kingdom asked her nine wizards how to stop the spring floods.\n\nThe night before, eight of them asked the Mirror of Answers. Eight scrolls arrived sealed in gold, and every one recommended \"a harmonized enchantment of proactive flood resilience.\"\n\nThe ninth, young Wren, didn't start with the Mirror. She climbed to the hut of old Maud, who had watched that river for sixty springs, and asked her questions until the candle burned out. Where does the water rise first? What changed the year it got worse? Who saw it happen?\n\nThen Wren wrote it all down and asked the Mirror to help her say it plainly.\n\nHers was the only scroll that mentioned the beaver dam on the east fork.\n\nThe queen read nine scrolls. She remembered one.\n\nAnd that's why we say: Avoid AI Slop - start with the interview.\n\n[GREG: one or two lines in your own words - what made you think of this one, or where you've seen the eight gold scrolls - or delete this line]\n\nThe interview is a free skill now for Claude, ChatGPT, Gemini or Copilot. Check out aisuccesspatterns.com #AI #AISuccessPatterns\n\n**First comment (kept):** The pattern behind the fable, free as a skill for Claude, ChatGPT, Gemini or Copilot: aisuccesspatterns.com/starter-pack/\n---",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "open",
+   "text": "The opening line (\"Oh I almost forgot to tell you...\")",
+   "choices": [
+    "Keep",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "take",
+   "text": "Your take - the [GREG] line",
+   "choices": [
+    "Written in note",
+    "Delete the line"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 3",
+ "status": "open"
+}
