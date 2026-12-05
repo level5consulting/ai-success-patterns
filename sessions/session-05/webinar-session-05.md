@@ -10,7 +10,7 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 
 ## The cast
 - **The leader: Carla Brennan** (fictional), CEO of a regional manufacturer - custom and standard machined parts. Sessions 1-4: the board AI plan (Avoid AI Slop), the night shift (The Night Shift), the second-plant proposal (Assemble the Team), the LinkedIn routine (One Routine, Seven Patterns).
-- **The promotion:** the global manufacturer her company supplies has named her its next CEO. They noticed her on LinkedIn - the routine from Session 4 got her seen. Everyone celebrates. [GREG: the name of the global company - invented, or leave unnamed.]
+- **The promotion:** the global manufacturer her company supplies has named her its next CEO. They noticed her on LinkedIn - the routine from Session 4 got her seen. Everyone celebrates. The company stays unnamed (Greg, Dec 5).
 - **The successor: Dan Okafor**, her COO, named interim CEO. Twenty years on the plant side. Has never opened one of Carla's AI chats.
 
 ## The 5 acts (target 10:00)
@@ -134,7 +134,7 @@ Owner from Monday: Dan Okafor, then our quoting lead.
 | 6 | V | A phone text: "Found your note. Found the site. Congratulations." | "Run it before anyone has to ask." / "aisuccesspatterns.com/starter-pack/" |
 
 ## Open for Greg
-1. The global company - name it (invented) or leave unnamed?
+1. The global company - unnamed (decided).
 2. Successor Dan Okafor - keep? Carla's note - approved.
 3. Team names in Record 2 - keep or swap?
 4. What stays / what goes with her - agree with the split?
