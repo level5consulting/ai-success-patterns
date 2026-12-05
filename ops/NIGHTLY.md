@@ -426,6 +426,16 @@ Done: review time Wed Dec 2 (11:13-11:26 AM CT, 14 items, 68 answers, nothing op
 3. **Fable Friday Dec 4** - **The Wizard Who Asked First** (Avoid AI Slop moral; Greg picked it Nov 20); light polish only, moral line ends it, no explaining the joke; image prompt (photo-realistic, wizard world as real people/props - Greg approves); Thursday's form.
 4. Story-bank card.
 
+## Saturday, December 5 - Greg's answers to the Dec 3 night forms (applied in chat Sat 9:33 AM; Greg was out Fri)
+- **Done in chat Dec 5 - don't redo:** HubSpot h1-h4 applied: Leads Ken Ahler (Lee Mechanical), Benjamin Mansalis (Children's Wisconsin), Jim Schwalen (West Bend Insurance); Other: Brent Pitcher + Pat Kressin (GRAEF), Greg Wolterstorff (V3), Andy Halik + Jerry Ball (Skender), Toye Folarin (Versiti) - each with a source note. No HubSpot company records exist, so company is the text field only. Derek Tyus -> former CFO + note. **Bridget Lazlo: retired - skip her for the Brian Baker intro** (Greg) - note added; Dec 8 task renamed to Nick Kroll only. Matt Laakso: Greg commented on his post, no reply - note added.
+- Company search rows for the 11 AM helper: both approved. 2nd-degree at GRAEF/V3/Skender/prospects: "Don't know yet".
+- **Home page: DROP THE IDEA** (Greg rejected all 15 team items; "Drop the idea"). No home page change. Mark the BACKLOG item closed.
+- **Build for the Room: interview Monday Dec 7**; team and interviewer confirmed. Greg's question to answer first: "How is this different than the collaboration pattern we did this week?" (Think Together, Not Alone).
+- **Hidden decisions red team:** team kept (Carmen Ruiz adversarial, Renee Calloway, Marcus Bell, Priya Raman); Greg wants it "In a night shift" - needs the private repo on the nightly task (see chat Dec 5).
+- **Week plan Dec 7-11: approved.** Theme "Every pattern is a free skill." Trust the Detour Jan 8: Yes. Fable Dec 11 (The Endless Scroll): write a storybook prompt (records/image-style.md fable exception). **Taco Tuesday Dec 8: "We need a starter pack session we haven't done"** - plan a session on a Start here pattern not yet covered in Sessions 1-4.
+- Agent feedback (registry): nightly Very; learning reminder **Not really**; preview email Very; comment helper Somewhat; marketing helper Somewhat.
+- Story bank: skipped this week.
+
 ## Thursday, December 3 - DONE (records/overnight-2026-12-03.md on overnight-2026-12-03; 11:21 PM to about midnight, no stall, no web)
 Done: review time Thu Dec 3 (8:27-9:09 AM CT, 13 items, 65 answers, nothing open); Think Together draft 3 / In Review and Thirsty were done in chat; home page team review (records/home-page-team-2026-12-03.md on ops, 5 voices, 15 items); Fable Friday Dec 4 redone in the new posting format (733470a on overnight-2026-12-03; fable word for word, Greg's storybook image); Build for the Room prep (records/build-for-the-room-prep-2026-12-03.md on ops); rankings updated; next week's plan (records/week-plan-2026-12-07.md on ops) and sections below; agent feedback item; story card. **NOT DONE: hidden decisions red team** - private repo out of reach; form item asks. Form items 2026-12-03-home, -hidden, -fable, -room, -weekplan, -agents, -story (orders 2026120311-17). Nothing published.
 0. Greg's answers; apply; review time.
