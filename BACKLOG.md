@@ -743,3 +743,9 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 1. Taco 'bout AI Tuesday Dec 8: one line in the post - every pattern is now a free skill for Claude, ChatGPT, Gemini or Copilot - with the session link in the first comment (add the starter pack link there too).
 2. LinkedIn Featured section: the starter pack page (aisuccesspatterns.com/starter-pack/). Greg does it Thu Dec 3 (chat reminder set).
 3. Comments: when a post's problem matches a pattern, point to the free skill (the pack page) rather than the pattern page. Comment helper rule from Dec 3.
+
+## Kent Beck's lens - human needs first (Greg, Sat Dec 5, 2026)
+- Source: Kent Beck LinkedIn post (Dec 5): 18 months adapting to AI coding tools, "I'm done adapting"; "we adapt so they can work"; December experiment - one human need a week (productivity, flow, trust, dignity, the satisfaction of actually doing the work): "What would a genie look like that was designed to meet this need first?" First up: Flow. Greg doesn't want to comment; wants to look at the patterns through this lens. Greg confirmed the first-look mapping matches ("Yes").
+- First look (in chat): satisfaction - Own the Thinking, Compressed Apprenticeship, Celebrate the Win; dignity - Ten People One Idea, Avoid AI Slop, Embed the Expert; trust - Test Adversarially, Models Are Not Good at Everything, Avoid the Naughty List, Ghost in the Workflow; flow - The Night Shift, Give the Meeting a Facilitator; "five minutes with my own hands" - AI Friction, Right Tool Right Job. People adapting to the AI: Onboard Don't Program, The Chat Is Not Your Memory, The AI Operations Manager.
+- Gaps: FLOW is thinnest (no pattern asks "is this AI breaking my attention / when to stop coaxing and do it yourself"); satisfaction shows up as protection, not designed for.
+- Next: Greg decides - talk thread, post, or a flow pattern (LLM interview first, then Assemble the Team).
