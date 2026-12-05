@@ -74,7 +74,7 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 - **Her going-away present:** "She didn't leave a binder. She left records, and a note that pointed to the patterns. That's the best thing a leader can leave behind."
 - **The reveal:** "Carla's fictional. Ghost in the Workflow isn't - every AI routine I run has a record like this one." [GREG: confirm the line.]
 - **Taco callback:** [GREG: e.g. "She took the recipe card with her - and left a copy taped inside the cupboard."]
-- One ask: "Ask the person who built your AI tools how they work - before the going-away party. Ghost in the Workflow is a free skill in the starter pack - aisuccesspatterns.com/starter-pack/."
+- One ask: "Pick the AI tool your team couldn't run without the person who built it. Run Ghost in the Workflow on it this week - then nobody has to ask. It's a free skill in the starter pack - aisuccesspatterns.com/starter-pack/."
 - [GREG: Merry Christmas, Carla.]
 
 ## Records (prepared - shown on screen in Act III, all fictional)
@@ -131,7 +131,7 @@ Owner from Monday: Dan Okafor, then our quoting lead.
 | 3 | III | Three record cards: interview, team, routines. | "Every pattern left a record behind." |
 | 4 | III | Two columns: Stays (quoting assistant, night run) / Goes with her (comment helper, story bank). | "Her voice is hers. The company's tools are the company's." |
 | 5 | IV | Two cards with "Your number". | "Days until they run it alone." / "Questions they had to ask." / "Insert your own numbers." |
-| 6 | V | A phone text: "Found your note. Found the site. Congratulations." | "Ask before the going-away party." / "aisuccesspatterns.com/starter-pack/" |
+| 6 | V | A phone text: "Found your note. Found the site. Congratulations." | "Run it before anyone has to ask." / "aisuccesspatterns.com/starter-pack/" |
 
 ## Open for Greg
 1. The global company - name it (invented) or leave unnamed?
