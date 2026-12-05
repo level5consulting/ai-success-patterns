@@ -15,3 +15,6 @@ Team: Janet Okoro (VP HR), Mike Daniels (self-taught learner), Dr. Lisa Chen (be
 
 ## Next
 Draft 2 of the Celebrate the Win In Review page with these changes; Greg's story on the page (his wife, not by name unless he says).
+
+## Idea to fold in later (Greg, Dec 5): "Compliment them by complaining" - Tricia Brouk
+Greg: "Not my story but a great idea." Source: Tricia Brouk's LinkedIn post "Compliment them by complaining. Most toasts..." (link Greg shared Dec 5; LinkedIn wouldn't open for us). Her example: Steve Martin's opening of the 2002 AFI Life Achievement Award tribute to Tom Hanks (YouTube X3KiSJqK2VA; transcript not retrievable). Fit: Celebrate the Win - the thank-you has to come from you and name what the person actually did; a toast that "complains" about how good someone is can be more specific than generic praise. Credit Tricia Brouk. Don't quote Martin's lines from memory - need Greg's paste of her text or the lines first.
