@@ -20,7 +20,7 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 | Pre-roll | 0:00-0:10 | 0 | Greg's line. |
 | I - The Leader's Anxiety | 0:00-1:00 | 1 | The big news, the party, the cake. Carla's gone. |
 | II - The Operator's Grind | 1:00-2:30 | 2 | The day after: the quoting assistant, the night run, the comment helper - and Dan realizes nobody asked her about any of it. All he has is her note. |
-| III - The Hero Moment | 2:30-7:30 | 3, screen, 4 | Dan searches the site in her note, finds the starter pack, learns what Ghost in the Workflow is - and finds that Carla kept the records. Live: he loads the skill and runs it on the quoting assistant with her records as the input. Slide 4: what stays, what went with her. |
+| III - The Hero Moment | 2:30-7:30 | 3, screen, 4 | Dan searches the site in her note, finds the starter pack, learns what Ghost in the Workflow is - and finds that Carla kept the records. Live: he loads the skill and runs it on the quoting assistant with her records as the input. Slide 4: Dan wants his own story bank. |
 | IV - The Value Hypothesis | 7:30-9:00 | 5 | Two measures: days until he runs it alone; questions he had to ask Carla. |
 | V - The Outcome Realized | 9:00-10:00 | 6 | Dan's first Monday works. One text to Carla. Her present was the records. Taco callback. One ask. |
 
@@ -57,7 +57,7 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 - **Phase 2 - scale to risk.** It feeds decisions customers rely on and touches past jobs and prices. "Full record."
 - **Phase 3 - the record.** The AI drafts from Carla's records and asks only for what's missing. Read three fields aloud: **Owner** (Dan, then the quoting lead), **Can reach** (past jobs and the price list - never customer files outside our systems), **Known limits** (it priced steel from last year twice; a person signs every quote).
 - Zoom in on one [Inferred - confirm] flag. "That's the one question Dan still needs Carla for. One text, not ten calls."
-- Slide 4: **What stays, what went with her.** The quoting assistant and the night run stay - they're the company's. The comment helper and her story bank went with her - they're her voice. "Her voice is hers. The company's tools are the company's."
+- Slide 4: **Dan's own story bank.** In Carla's comment-helper record he finds her story bank - the true stories she used so every comment sounded like her. "Dan doesn't want her stories. He wants his own." He makes a note to sit for his own LLM interview next week. (No talk of who owns what - Greg, Dec 5: stay away from company-property questions.)
 - Line to land: "Carla didn't hand Dan her chats. She left records. The pattern turned them into something he can run."
 - Editing: record twice; cut the AI's typing waits.
 
@@ -129,13 +129,13 @@ Owner from Monday: Dan Okafor, then our quoting lead.
 | 1 | I | Party banner "Congratulations, Carla!" and a cake. | "Nobody asked about the AI." |
 | 2 | II | A sticky note on an empty desk: Carla's note about AI Success Patterns. | "The understanding left on a plane." |
 | 3 | III | Three record cards: interview, team, routines. | "Every pattern left a record behind." |
-| 4 | III | Two columns: Stays (quoting assistant, night run) / Goes with her (comment helper, story bank). | "Her voice is hers. The company's tools are the company's." |
+| 4 | III | An index card box labeled "Dan's stories" with one blank card. | "Great idea. He wants his own." |
 | 5 | IV | Two cards with "Your number". | "Days until they run it alone." / "Questions they had to ask." / "Insert your own numbers." |
 | 6 | V | A phone text: "Found your note. Found the site. Congratulations." | "Run it before anyone has to ask." / "aisuccesspatterns.com/starter-pack/" |
 
 ## Open for Greg
 1. The global company - unnamed (decided).
-2. Successor Dan Okafor - keep? Carla's note - approved.
-3. Team names in Record 2 - keep or swap?
-4. What stays / what goes with her - agree with the split?
+2. Successor Dan Okafor - kept. Carla's note - approved.
+3. Team names in Record 2 - kept.
+4. What stays / what goes - DROPPED (Greg, Dec 5: legal gray area). Replaced with Dan wanting his own story bank.
 5. Red team before recording (Assemble the Team)?
