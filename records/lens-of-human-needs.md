@@ -10,8 +10,10 @@
 - 2026-12-05 - Next is an LLM interview (Avoid AI Slop with an LLM Interview) on the lens; this record kept with The Chat Is Not Your Memory. Reason: Greg's instruction.
 
 ## Next
-- LLM interview on the lens of human needs (in chat).
+- LLM interview on the lens of human needs - frame and interviewer (Hal Brennan) confirmed Dec 5; questions go on the morning forms from Tuesday Dec 8 (2-3 a day), per Greg.
 - Then: decide what it becomes (talk thread, post, pattern, or a review of every pattern) - Assemble the Team after the interview per Greg's rule.
+
+- 2026-12-05 - Interview runs on the night shift's morning forms, not live. Reason: Greg, "put this in the night shift".
 
 ## Notes for the next session
 - Read this record first. Beck's words are in the private source file - don't quote from memory.
