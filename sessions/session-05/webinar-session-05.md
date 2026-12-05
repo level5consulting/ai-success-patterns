@@ -40,7 +40,7 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 - The night run's summary lands in an inbox nobody reads. The CRM - is it allowed to change that? Nobody knows.
 - Dan realizes nobody asked Carla about any of the AI work. Not him, not the board, not IT.
 - She's in a new office on another continent, in her first week. He's not calling her on day one.
-- On her desk, one note: "My AI success came from AI Success Patterns. You'll be fine." [GREG: the exact wording of Carla's note - cryptic is the point.]
+- On her desk, one note: "My AI success came from AI Success Patterns. You'll be fine." (Greg approved the wording, Dec 5.)
 - [GREG: your "I wrote this. I have no idea what it does." line - the Halloween Ghost bit, saved for this session.]
 - **Button:** "The work outlasted the person. The understanding left on a plane."
 
@@ -135,7 +135,7 @@ Owner from Monday: Dan Okafor, then our quoting lead.
 
 ## Open for Greg
 1. The global company - name it (invented) or leave unnamed?
-2. Successor Dan Okafor - keep? Carla's note - exact wording?
+2. Successor Dan Okafor - keep? Carla's note - approved.
 3. Team names in Record 2 - keep or swap?
 4. What stays / what goes with her - agree with the split?
 5. Red team before recording (Assemble the Team)?
