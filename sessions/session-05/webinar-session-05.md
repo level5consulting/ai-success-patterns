@@ -1,4 +1,6 @@
-# A Ten-Minute Taco 'bout AI - Session 5: Carla's Going-Away Present (draft 1, December 5, 2026)
+# A Ten-Minute Taco 'bout AI - Session 5: Carla's Going-Away Present (draft 2, December 5, 2026)
+
+**Draft 2 (Greg, Dec 5):** nobody asked Carla about her AI work before she left - Dan realizes it the day after she's gone. All he has is a cryptic note: her AI success came from a site called AI Success Patterns. He searches, finds the starter pack, learns Carla used Ghost in the Workflow, finds her records, and is off and running.
 
 Publishes Tuesday, December 8, 2026. Template: sessions/session-04/webinar-session-04.md - the 5-act arc, about 10 minutes, Act III about half and live. Star pattern: **Ghost in the Workflow** (a Start here pattern without its own session). Greg's idea (Dec 5): "Let's have Carla get a new job and do ghost in the workflow... give Carla a Christmas present for all the work she did for us. Make her new move a huge promotion that everyone celebrates." The new job (Greg): CEO of a national/global manufacturer her company supplies, who recruited her after seeing her on LinkedIn.
 
@@ -16,11 +18,11 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 | Act | Time | Slide | What happens |
 |---|---|---|---|
 | Pre-roll | 0:00-0:10 | 0 | Greg's line. |
-| I - The Leader's Anxiety | 0:00-1:00 | 1 | The big news, the party, the cake. Then Dan: "So how does all your AI stuff actually work?" |
-| II - The Operator's Grind | 1:00-2:30 | 2 | Dan opens Carla's chats. Months of history. Which one drafts quotes? What does the night run touch? Why does the comment helper skip some posts? |
-| III - The Hero Moment | 2:30-7:30 | 3, screen, 4 | Rewind two weeks. Carla runs Ghost in the Workflow. Her old records become the inputs. Live: one handoff record for the quote-drafting assistant. Slide 4: what stays, what goes with her. |
-| IV - The Value Hypothesis | 7:30-9:00 | 5 | Two measures: days until Dan runs it alone; questions he had to ask Carla. |
-| V - The Outcome Realized | 9:00-10:00 | 6 | Dan's first Monday: the quotes go out, the night run lands, and he never calls her. Carla's present. Taco callback. One ask. |
+| I - The Leader's Anxiety | 0:00-1:00 | 1 | The big news, the party, the cake. Carla's gone. |
+| II - The Operator's Grind | 1:00-2:30 | 2 | The day after: the quoting assistant, the night run, the comment helper - and Dan realizes nobody asked her about any of it. All he has is her note. |
+| III - The Hero Moment | 2:30-7:30 | 3, screen, 4 | Dan searches the site in her note, finds the starter pack, learns what Ghost in the Workflow is - and finds that Carla kept the records. Live: he loads the skill and runs it on the quoting assistant with her records as the input. Slide 4: what stays, what went with her. |
+| IV - The Value Hypothesis | 7:30-9:00 | 5 | Two measures: days until he runs it alone; questions he had to ask Carla. |
+| V - The Outcome Realized | 9:00-10:00 | 6 | Dan's first Monday works. One text to Carla. Her present was the records. Taco callback. One ask. |
 
 ## Talking points
 
@@ -30,32 +32,33 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 **Act I - The Leader's Anxiety (0:00-1:00)**
 - You've met Carla Brennan four times. She made AI interview her before her board deck. She gave it a night shift. She let a room of skeptics tear up her plan. She built a LinkedIn routine that never posts for her.
 - Somebody was watching. The global manufacturer her company supplies just named her its next CEO. A huge promotion. The plant throws a party. [GREG: a line about the cake - or what the shop floor says when the boss becomes everybody's boss.]
-- Her COO, Dan Okafor, is named interim CEO. Two weeks to hand over.
-- At the party Dan raises a glass, then leans in: "So... how does all your AI stuff actually work?"
-- **Button:** "Two weeks. Four months of AI work. And it's all in her head."
+- Her COO, Dan Okafor, is named interim CEO. Handshakes, a toast, a send-off. Carla flies out Friday.
+- **Button:** "Everybody asked about the new job. Nobody asked about the AI."
 
 **Act II - The Operator's Grind (1:00-2:30)**
-- Dan opens Carla's AI tool. Hundreds of chats. Titles like "quote thing v3" and "night run - fixed?"
-- The estimators use an assistant that drafts every custom quote. Who owns it? What does it read? Why does a person sign every quote? Nobody wrote that down.
-- The night run (Session 2) touches the CRM. What is it allowed to change?
-- The comment helper (Session 4) skips some posts. Is that a bug?
-- Dan calls Carla three times the first day. She's in a new office on another continent. [GREG: your "I wrote this. I have no idea what it does." line - the Halloween Ghost bit, saved for this session.]
-- **Button:** "The work outlasted the person. The understanding didn't."
+- Monday, the day after she's gone. The estimators ask Dan who owns the assistant that drafts every custom quote. He doesn't know.
+- The night run's summary lands in an inbox nobody reads. The CRM - is it allowed to change that? Nobody knows.
+- Dan realizes nobody asked Carla about any of the AI work. Not him, not the board, not IT.
+- She's in a new office on another continent, in her first week. He's not calling her on day one.
+- On her desk, one note: "My AI success came from AI Success Patterns. You'll be fine." [GREG: the exact wording of Carla's note - cryptic is the point.]
+- [GREG: your "I wrote this. I have no idea what it does." line - the Halloween Ghost bit, saved for this session.]
+- **Button:** "The work outlasted the person. The understanding left on a plane."
 
 **Act III - The Hero Moment (2:30-7:30) - live, on screen**
-- "Rewind two weeks, to the day she got the call. Here's what Carla should have done - and the good news: she'd already done half of it."
-- Slide 3: her records. "Every pattern she used left a record behind." Show them on screen (prepared - see Records below):
-  - Her **LLM interview record** (Avoid AI Slop, Session 1): her own answers - why AI, the 20 percent, the rule that a person signs every quote.
+- "So Dan does what any of us would do. He searches the note."
+- On screen: aisuccesspatterns.com. He finds the free starter pack, five patterns as skills. One of them is called Ghost in the Workflow: "document the AI prompts, assistants and automations you depend on so they outlast the person who built them."
+- "That's when it clicks. Carla used this." In her shared folder: records she kept as she went (slide 3, prepared - see Records below):
+  - Her **LLM interview record** (Avoid AI Slop, Session 1): why AI, the 20 percent, the rule that a person signs every quote.
   - Her **Assemble the Team record** (Session 3): who was in the room, the skeptic's objection, her calls and why.
-  - Her **briefings and routine records** (Sessions 2 and 4): the night run's limits, the comment helper's rules.
-- **Say it plainly first:** "Records of decisions are not a handoff. Dan doesn't need to know what she decided in October. He needs to know how to run it Monday."
-- Paste the Ghost in the Workflow "Use this pattern" text into a fresh AI session. Then Carla's answers (paste-ins).
+  - Her **routine records** (Sessions 2 and 4): the night run's limits, the comment helper's rules.
+- **Say it plainly first:** "She left the records. What Dan needs is one page that says how to run it Monday - owner, what it can touch, what it gets wrong."
+- Load the Ghost in the Workflow skill from the starter pack into a fresh AI session. Paste Dan's answers and Carla's records (paste-ins).
 - **Phase 1 - which asset?** "The quote-drafting assistant." The one the business can't run without.
-- **Phase 2 - scale to risk.** It feeds decisions customers rely on and touches customer drawings. "Full record."
-- **Phase 3 - the record.** The AI drafts from the records Carla already has and asks only for what's missing. Read three fields aloud: **Owner** (Dan, then the quoting lead), **Can reach** (past jobs and the price list - never customer files outside our systems), **Known limits** (it priced steel from last year twice; a person signs every quote).
-- Zoom in on one [Inferred - confirm] flag. "That's where Dan would have called her. Now Carla answers it before she leaves."
-- Slide 4: **What stays, what goes with her.** The quoting assistant and the night run stay - they're the company's. The comment helper and her story bank go with her - they're her voice. "Her voice is hers. The company's tools are the company's."
-- Line to land: "She didn't hand Dan her chats. She handed him a record he can run."
+- **Phase 2 - scale to risk.** It feeds decisions customers rely on and touches past jobs and prices. "Full record."
+- **Phase 3 - the record.** The AI drafts from Carla's records and asks only for what's missing. Read three fields aloud: **Owner** (Dan, then the quoting lead), **Can reach** (past jobs and the price list - never customer files outside our systems), **Known limits** (it priced steel from last year twice; a person signs every quote).
+- Zoom in on one [Inferred - confirm] flag. "That's the one question Dan still needs Carla for. One text, not ten calls."
+- Slide 4: **What stays, what went with her.** The quoting assistant and the night run stay - they're the company's. The comment helper and her story bank went with her - they're her voice. "Her voice is hers. The company's tools are the company's."
+- Line to land: "Carla didn't hand Dan her chats. She left records. The pattern turned them into something he can run."
 - Editing: record twice; cut the AI's typing waits.
 
 **Act IV - The Value Hypothesis (7:30-9:00)**
@@ -66,12 +69,12 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 - Generic only. [GREG: any evidence line you want checked at the 4 PM - none included yet.]
 
 **Act V - The Outcome Realized (9:00-10:00)**
-- Slide 6. Dan's first Monday. The quotes go out. The night run's summary is waiting. A person signs every quote. Dan doesn't call Carla.
-- Carla, in her new office, gets one text from Dan: "Didn't need you today. Congratulations." [GREG: your version of that text.]
-- **Her going-away present:** "Everything she built keeps working without her. That's the best thing a leader can leave behind."
+- Slide 6. Dan's second Monday. The quotes go out. The night run's summary is read. A person signs every quote.
+- He sends Carla one text with the one flagged question - and a second line: "Found your note. Found the site. Congratulations." [GREG: your version of that text.]
+- **Her going-away present:** "She didn't leave a binder. She left records, and a note that pointed to the patterns. That's the best thing a leader can leave behind."
 - **The reveal:** "Carla's fictional. Ghost in the Workflow isn't - every AI routine I run has a record like this one." [GREG: confirm the line.]
 - **Taco callback:** [GREG: e.g. "She took the recipe card with her - and left a copy taped inside the cupboard."]
-- One ask: "Pick the one AI tool your team couldn't run without its builder. Write its record this week. It's a free skill in the starter pack - aisuccesspatterns.com/starter-pack/."
+- One ask: "Ask the person who built your AI tools how they work - before the going-away party. Ghost in the Workflow is a free skill in the starter pack - aisuccesspatterns.com/starter-pack/."
 - [GREG: Merry Christmas, Carla.]
 
 ## Records (prepared - shown on screen in Act III, all fictional)
@@ -105,16 +108,16 @@ LinkedIn comment helper: drafts three comments a day; never posts; Carla finds t
 
 ## Act III paste-ins
 
-**Paste-in 1 - Carla's answers (after the Ghost in the Workflow prompt)**
+**Paste-in 1 - Dan's answers (after loading the Ghost in the Workflow skill)**
 ```
 The asset is our quote-drafting assistant. The estimators use it on every custom quote. It feeds decisions customers rely on and it can see past jobs and our price list, so give me the full record.
-Here are my records - use them, and ask me only for what's missing:
+Carla Brennan built it and has left the company. Here are her records - use them, and ask me only for what's missing:
 [paste Records 1-3]
 Owner from Monday: Dan Okafor, then our quoting lead.
 ```
 
-**Carla's answers if the AI asks:**
-- Where does the price list come from? "Purchasing updates it on the first of the month."
+**Dan's answers if the AI asks:**
+- Where does the price list come from? "I don't know - flag it." (This becomes the one text to Carla.)
 - Review trigger? "A new owner, a price-list change, or the June board check-in."
 - Secrets? "The login lives in IT's password manager - don't put it in the record."
 
@@ -123,16 +126,16 @@ Owner from Monday: Dan Okafor, then our quoting lead.
 | # | Act | Visual | On-screen text |
 |---|---|---|---|
 | 0 | Title | Series title block, taco mark. | "A Ten-Minute Taco 'bout AI" / "Session 5: Carla's Going-Away Present" / "Greg Stellflue - aisuccesspatterns.com" |
-| 1 | I | Party banner "Congratulations, Carla!" and a cake. | "So how does all your AI stuff actually work?" |
-| 2 | II | A chat list: "quote thing v3", "night run - fixed?", "comments - new rule". | "The work outlasted the person. The understanding didn't." |
+| 1 | I | Party banner "Congratulations, Carla!" and a cake. | "Nobody asked about the AI." |
+| 2 | II | A sticky note on an empty desk: Carla's note about AI Success Patterns. | "The understanding left on a plane." |
 | 3 | III | Three record cards: interview, team, routines. | "Every pattern left a record behind." |
 | 4 | III | Two columns: Stays (quoting assistant, night run) / Goes with her (comment helper, story bank). | "Her voice is hers. The company's tools are the company's." |
 | 5 | IV | Two cards with "Your number". | "Days until they run it alone." / "Questions they had to ask." / "Insert your own numbers." |
-| 6 | V | A phone text: "Didn't need you today. Congratulations." | "Write the record before you need it." / "aisuccesspatterns.com/starter-pack/" |
+| 6 | V | A phone text: "Found your note. Found the site. Congratulations." | "Ask before the going-away party." / "aisuccesspatterns.com/starter-pack/" |
 
 ## Open for Greg
 1. The global company - name it (invented) or leave unnamed?
-2. Successor Dan Okafor - keep?
+2. Successor Dan Okafor - keep? Carla's note - exact wording?
 3. Team names in Record 2 - keep or swap?
 4. What stays / what goes with her - agree with the split?
 5. Red team before recording (Assemble the Team)?
