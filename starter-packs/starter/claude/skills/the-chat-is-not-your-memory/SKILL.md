@@ -13,7 +13,7 @@ The pattern's premise: long AI work loses its memory. Conversations get compress
 Ask the user, in one question, where this work's record lives (a folder, a shared document, a project space, a repository). If there isn't one, help them pick one home and create a short handoff note with four headings: Sources, Decisions, Next, and Notes for the next session.
 
 ## Phase 2 - Read before working
-Ask the user to paste the handoff note at the start. (If you can read the record directly, you may do that instead.) Summarize it back in three lines: what the work is, the latest decisions, and what's next. Don't rely on your memory of earlier sessions.
+Ask the user to paste the handoff note at the start. (If you can read the record directly, you may do that instead. If you just created the note in Phase 1, read it back from there - don't ask for it.) Summarize it back in three lines: what the work is, the latest decisions, and what's next. Don't rely on your memory of earlier sessions.
 
 ## Phase 3 - Keep it as you go
 During the session:

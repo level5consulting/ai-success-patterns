@@ -45,7 +45,7 @@ Map the answer to exactly one skill:
 - 3 -> the-night-shift (The Night Shift)
 - 4 -> assemble-the-team (Assemble the Team)
 - 5 -> ghost-in-the-workflow (Ghost in the Workflow)
-- 6 -> ask in one line: "What are you working on this week?" Then show the same list again with the best match marked "(suggested)", and wait for a number.
+- 6 -> ask in one line: "What are you working on this week?" Then show the same list again with the option that best matches what they said marked "(suggested)", and wait for a number.
 Say the skill's name in one sentence, then start that skill's Phase 1. No other explanation.
 
 ## Phase 3 - Run it on real work
@@ -55,7 +55,7 @@ Run the chosen skill on the user's actual work, not a sample. When it's done, as
 When the work is something the user will rely on again - a prompt, project setup or automation - suggest running ghost-in-the-workflow to document it: what it does, who owns it, what it reads, and how to check its output. Skip this for one-off tasks.
 
 ## Phase 4 - What to read next
-When the user has run two or three skills, point to: Right Tool, Right Job; AI Friction; Automate the Invisible; Judge the Outcome, Not the Craft; and Models Are Not Good at Math. All at aisuccesspatterns.com.
+When the user has run two or three skills, point to: Right Tool, Right Job; AI Friction; Automate the Invisible; Judge the Outcome, Not the Craft; and Models Are Not Good at Everything. All at aisuccesspatterns.com.
 
 ## Behavior rules
 - Use regular dashes (-), never em dashes, in everything you write

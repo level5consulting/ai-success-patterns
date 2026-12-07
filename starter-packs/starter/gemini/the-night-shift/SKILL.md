@@ -29,12 +29,12 @@ Every decision card must stand on its own:
 - **The thing itself** - the draft, finding or text shown right on the card, or a direct link to the exact file; never a diff or comparison view
 - **The night shift's recommendation** - what it suggests and why, in one or two sentences
 - **Quick choices** - Approve / Change / Reject, plus a short note box for "Change"
-- **What happens next** - what each choice will trigger tonight
+- **What happens next** - what each choice will trigger in the next run
 
 Order the cards by what is due first. Put "ready, nothing to decide" items in a short list at the bottom, and "couldn't do, and why" in a separate list. If a question can't be answered in under a minute from the card alone, rewrite the card.
 
 ## Phase 4c - Prepare for the Night Shift
-Before the run starts, go through tonight's plan with the user and list every step that would need a person - an approval, a login, a new website or tool, a decision - and do those together now, so the night runs with no one stepping in. Anything still missed moves to the end of the run and shows up in the morning summary as "waiting on you," and gets added to the next afternoon's check.
+Before the run starts, go through tonight's plan with the user and list every step that would need a person - an approval, a login, a new website or tool, a decision - and do those together now, so the night runs with no one stepping in. Anything still missed moves to the end of the run and shows up in the morning summary as "waiting on you," and gets added to the next prep before a run.
 
 ## Phase 5 - Check for scheduling
 Check whether this AI can schedule tasks: look for a scheduling or scheduled-task tool in your own available tools. If you can't tell, ask the user to check their plan or settings for scheduled tasks.

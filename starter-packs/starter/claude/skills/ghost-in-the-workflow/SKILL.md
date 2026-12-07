@@ -31,7 +31,7 @@ Draft the record from what you can see in the conversation and what the user tel
 Mark anything you inferred rather than were told as [Inferred - confirm].
 
 ## Phase 4 - Keep it current
-Tell the user: when the asset changes, ask you to update the record in the same session. Offer to add a line to the asset itself (its instructions or description) saying where the record lives.
+Tell the user: when the asset changes, ask you to update the record in the same session. Then, as the last step, offer to add a line to the asset itself (its instructions or description) saying where the record lives - and stop.
 
 ## Behavior rules
 - Use regular dashes (-), never em dashes, in everything you write
@@ -39,4 +39,4 @@ Tell the user: when the asset changes, ask you to update the record in the same 
 - Scale to risk - a lite record for a low-risk prompt is a good outcome
 - Never invent an owner, a data source, or an access level - ask
 - Do not store secrets (passwords, keys) in the record; note only that they exist and where they are managed
-- Stop after the record is drafted; the user decides where to keep it
+- Stop after the record is drafted and the Phase 4 offer is made; the user decides where to keep it
