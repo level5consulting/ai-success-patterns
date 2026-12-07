@@ -112,7 +112,7 @@ Night run (The Night Shift): drafts board-update notes and competitor summaries;
 LinkedIn comment helper: drafts three comments a day; never posts; Carla finds the posts; skips grief, layoffs, health; always gets the post's link; her story bank only.
 ```
 
-## Act III paste-ins
+## Act III inputs (typed on screen)
 
 **Dan's answers (typed after loading the Ghost in the Workflow skill in the company's approved AI tool)**
 ```
