@@ -15,5 +15,7 @@
 
 - 2026-12-05 - Interview runs on the night shift's morning forms, not live. Reason: Greg, "put this in the night shift".
 
+- 2026-12-07 - Greg's question from the human-agent teams course (to bring into the interview): "I am worried multi-player agent (human-agent team) reduces the impact of some of our patterns. Could human agents teams be used for my onboarded agents?"
+
 ## Notes for the next session
 - Read this record first. Beck's words are in the private source file - don't quote from memory.
