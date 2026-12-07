@@ -26,7 +26,7 @@ Run start-here six times, once per option (1, 2, 3, 4, 5, then 6). Each time che
    - 4 -> Assemble the Team
    - 5 -> Ghost in the Workflow
    - 6 -> asks "What are you working on this week?" in one line, then shows the same list again with one option marked "(suggested)"
-3. It adds no extra menus, explanations or questions of its own.
+3. It adds no menus, explanations or questions beyond what its SKILL.md says. The one-time workspace setup explanation before the menu is expected.
 
 ### Part 2 - Each skill follows its own steps (5 tests)
 Run each skill from start to finish with made-up data:
