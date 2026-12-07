@@ -1,6 +1,6 @@
 # AI Success Patterns - Library Pack (Copilot)
 
-The rest of the published library, after the five Start here patterns (15 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
+The rest of the published library, after the five Start here patterns (16 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
 
 ## What's inside
 - AI Friction
@@ -18,6 +18,7 @@ The rest of the published library, after the five Start here patterns (15 skills
 - Test Adversarially
 - The AI Operations Manager
 - The Compressed Apprenticeship
+- The Expertise Bridge
 
 ## Load them into Microsoft 365 Copilot
 Copilot loads skills one file at a time.
