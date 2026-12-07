@@ -471,12 +471,13 @@ Posts: Taco 'bout AI Tuesday Dec 8 (packs announcement), Thirsty Thursday Dec 10
 ## Sunday, December 6
 0. Greg's answers (2026-12-03-*); apply; review time (Fri Dec 4 morning if he answered then). Plans in Motion weekly cleanup (Done before Mon Dec 7 -> archive).
 1. **Stage library move: The Expertise Bridge** on overnight-2026-12-06 (In Review tag and card off, home library entry on, build_menu.py, email-wall box to the library pack, skill added to the library pack for all four tools, zip check, screenshots) + photo-realistic image prompt (read records/image-style.md first). Publish / Hold card. Mind the home page plan: if Greg accepted moving the library off the home page, stage the move on today's home page anyway - the home redesign is separate.
-2. Pattern cadence: **Give Back the Good Work** - team review on draft 1 only if the Fri Dec 4 interview ran and a draft exists in the repo (team confirmed: Gary Lindqvist adversarial, Renee Calloway, Dr. Amara Bello, Jess Whitfield). Kent Beck credit at In Review. Not interviewed: nothing drafted. **Build for the Room:** apply 2026-12-03-room answers (frame / interviewer / team / day).
+2. Pattern cadence: **Give Back the Good Work** - the Fri Dec 4 interview did NOT run (Greg was out). **Interview moves to Mon Dec 7, in chat** (Greg, Dec 6). No team review tonight. Team stays confirmed for after the draft (team confirmed: Gary Lindqvist adversarial, Renee Calloway, Dr. Amara Bello, Jess Whitfield). Kent Beck credit at In Review. Not interviewed: nothing drafted. **Build for the Room:** apply 2026-12-03-room answers (frame / interviewer / team / day).
 3. **Taco 'bout AI Tuesday Dec 8 post draft 1 = SESSION 5 post (Greg, Dec 6 4 PM: "Yes")** - Carla's Going-Away Present (Ghost in the Workflow; script branch session-05). Include the packs line: every pattern is now a free skill for Claude, ChatGPT, Gemini or Copilot; starter pack link (aisuccesspatterns.com/starter-pack/) in the first comment. No role-based packs - they went away with the HubSpot email gate (Greg). POSTING FORMAT, techniques file first.
 4. Story-bank card.
 
 ## Monday, December 7
 0. Greg's answers; apply; review time. The Expertise Bridge: publish only on "publish" (in chat).
+- **In chat Monday (Greg, Dec 6):** Build for the Room interview; Give Back the Good Work interview (Tom Reyes); Session 5 red team decisions + slides (publishes Tue).
 - **In chat: Pairwise backlog ranking - pattern or add-on?** LLM interview (BACKLOG.md, Nov 30), after the hidden-decisions work. Red team only with a confirmed team.
 1. Taco post clean copy (his changes only) on Tuesday's form.
 2. Give Back the Good Work draft 2 from accepted changes only, if decided.
@@ -492,7 +493,7 @@ Posts: Taco 'bout AI Tuesday Dec 8 (packs announcement), Thirsty Thursday Dec 10
 
 ## Wednesday, December 9
 0. Greg's answers; apply; review time. Celebrate the Win: publish only on "publish".
-- **In chat 4 PM (proposed): Build for the Room interview** (Carla Mendes; records/build-for-the-room-prep-2026-12-03.md). Start with question 2 - its own pattern or fold into Ghost in the Workflow.
+- **Build for the Room interview is MONDAY Dec 7 in chat (Greg's form answer) - not Wednesday.** (Carla Mendes; records/build-for-the-room-prep-2026-12-03.md). Start with question 2 - its own pattern or fold into Ghost in the Workflow.
 1. **HubSpot pack card for Thu Dec 10** (standing Wednesday rule): rebuild any pack that changed this week; list which of the 8 zips to replace with a direct download link to each; nothing changed = say so.
 2. Thirsty Thursday clean copy.
 3. **Fable Friday Dec 11 - The Endless Scroll** clean copy, POSTING FORMAT (fable words kept; [GREG] spot for his take); storybook image - ask Greg: his own image or a storybook prompt (records/image-style.md fable exception).
