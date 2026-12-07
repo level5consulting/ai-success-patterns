@@ -223,7 +223,7 @@
   "level": "",
   "redTeam": "",
   "record": "",
-  "nextStep": "Not scheduled",
+  "nextStep": "Duplicate of 28 (now staged for the library) - kept for history",
   "queue": "",
   "useThisPattern": ""
  },
@@ -233,9 +233,9 @@
   "status": "Started",
   "category": "Agentic",
   "level": "",
-  "redTeam": "",
+  "redTeam": "Confirmed Dec 5: Brian Kessler adv., Renee Calloway, Nadia Farouk, Tom Albright - runs on a draft only",
   "record": "records/build-for-the-room-prep-2026-12-03.md (ops)",
-  "nextStep": "Prep Dec 3 night: frame, interviewer Carla Mendes, team proposed (2026-12-03-room); interview day TBD (proposed Wed Dec 9); first question - own pattern or fold into Ghost in the Workflow",
+  "nextStep": "Frame, Carla Mendes and team (Brian Kessler adv., Renee Calloway, Nadia Farouk, Tom Albright) confirmed Dec 5; interview Mon Dec 7 in chat - first question: how is it different from Think Together, Not Alone?",
   "queue": "",
   "useThisPattern": ""
  },
@@ -314,12 +314,12 @@
  {
   "id": "CS-14",
   "pattern": "Give Back the Good Work",
-  "status": "Coming Soon",
+  "status": "Started",
   "category": "Agentic",
   "level": "",
-  "redTeam": "Proposed: Gary Lindqvist adv., Renee Calloway, Dr. Amara Bello, Jess Whitfield - not run",
+  "redTeam": "Confirmed: Gary Lindqvist adv., Renee Calloway, Dr. Amara Bello, Jess Whitfield - runs on a draft only",
   "record": "records/give-back-the-good-work-prep-2026-12-01.md (ops)",
-  "nextStep": "Prep Dec 1: frame, interviewer (Tom Reyes), team proposed (2026-12-01-giveback). No draft before the interview. Kent Beck credit at In Review",
+  "nextStep": "Interview with Tom Reyes moved to Mon Dec 7 in chat (Greg out Fri). No draft before it. Kent Beck credit at In Review",
   "queue": "",
   "useThisPattern": ""
  },
@@ -511,9 +511,9 @@
   "level": "Practice",
   "redTeam": "Ran Nov 10 - 10 changes, all accepted Nov 11, applied",
   "record": "Yes",
-  "nextStep": "Published In Review Nov 12 night (card on home, off Coming Soon)",
+  "nextStep": "Library move staged Sun Dec 6 on overnight-2026-12-06 (edf35e3): page, home, menu, email-wall box, skill in the library pack for all 4 tools; image prompt on the form - publishes on Greg's word",
   "queue": "",
-  "useThisPattern": "On the page"
+  "useThisPattern": "Library pack (email wall)"
  },
  {
   "id": "30",
@@ -526,5 +526,17 @@
   "nextStep": "Page published Nov 23. \"Use this pattern\" prompt rewritten to match it (overnight-2026-11-23) - Publish / Hold on the form (2026-11-23-celebrate)",
   "queue": "",
   "useThisPattern": "Not yet"
+ },
+ {
+  "id": "CS-HD",
+  "pattern": "The hidden decisions",
+  "status": "Started",
+  "category": "",
+  "level": "",
+  "redTeam": "Ran Sun Dec 6 night: Carmen Ruiz adv., Renee Calloway, Marcus Bell, Priya Raman - 15 items",
+  "record": "records/hidden-decisions-team-2026-12-06.md (ops); draft 1 public-safe copy records/hidden-decisions-draft-1-2026-12-03.md",
+  "nextStep": "Greg decides the 15 items on the form (2026-12-06-hidden); draft 2 from accepted items only",
+  "queue": "",
+  "useThisPattern": ""
  }
 ]

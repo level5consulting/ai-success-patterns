@@ -70,3 +70,4 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 ## Notes for the next session
 - Update this file whenever a pattern starts, moves to In Review, gets published, or the order changes. Mark each row done with the date.
 - 2026-12-01: Give Back the Good Work started (prep only). Picture the Idea First draft 2 + two example drawings; Think Together, Not Alone interviewed at 4 PM (Governance, Leadership - a vision, not an experience) and team-reviewed. Build for the Room is next (prep only) - with three patterns in flight, ask Greg whether to keep one new start per night.
+- 2026-12-06: Build for the Room - Greg confirmed frame, Carla Mendes and team (Dec 5 form); interview Mon Dec 7 in chat, first question "How is this different than the collaboration pattern we did this week?". Give Back the Good Work interview also moved to Mon Dec 7 (Greg out Fri). The hidden decisions team review ran Dec 6 night (15 items).

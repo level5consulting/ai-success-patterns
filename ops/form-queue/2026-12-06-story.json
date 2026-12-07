@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-06-story",
+ "order": 2026120616,
+ "night": "Sunday, December 6",
+ "title": "Stories for the bank",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+ "linkLabel": "Open the plan",
+ "summary": "Still open, oldest first. Answer one in the note, or none. Answers go only to the private story bank, never this repo. I won't write it for you.\n\n**1. A steering committee moment:** Think of a steering committee meeting where the room changed its mind. What was on the table, what turned it, and what did you learn about how decisions really get made?\n\n**2. Work you'd keep:** Think of a part of your own work you'd keep doing even if AI could do it. What is it, and why does it matter to you? (It feeds Give Back the Good Work - Monday's interview.)\n\nAlso waiting: Wednesday's answer (Dec 2 card, question 2) still needs saving to the private bank in chat - the night run can't reach it.",
+ "questions": [
+  {
+   "id": "story",
+   "text": "Your story",
+   "choices": [
+    "Answered in note",
+    "Skip today"
+   ]
+  },
+  {
+   "id": "save",
+   "text": "Save Wednesday's answer to the story bank",
+   "choices": [
+    "Do it in chat",
+    "Not this one"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

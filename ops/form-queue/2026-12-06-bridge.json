@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-06-bridge",
+ "order": 2026120613,
+ "night": "Sunday, December 6",
+ "title": "The Expertise Bridge - library move staged (Publish / Hold) + image prompt",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-06/records/shots-2026-12-06/expertise-bridge-library.png",
+ "linkLabel": "Open the page screenshot",
+ "summary": "Monday's library move (your Nov 30 ranking, number 3). Staged on overnight-2026-12-06 (commit edf35e3): In Review tag and home card off, home library entry on, menu rebuilt (22 published, 10 In Review), Use this pattern box points to the library pack, library pack page says sixteen, and the skill is in the library pack for all four tools (Claude and ChatGPT skill zips built).\n\nScreenshots: page https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-06/records/shots-2026-12-06/expertise-bridge-library.png , Use this pattern https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-06/records/shots-2026-12-06/expertise-bridge-use-this-pattern.png , phone https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-06/records/shots-2026-12-06/expertise-bridge-phone.png\n\nThe new skill: https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-06/starter-packs/library/claude/skills/the-expertise-bridge/SKILL.md\n\n**Image prompt (photo-realistic, house look - you approve before it goes on the page):**\nPhoto-realistic image, 16:9, warm natural-light office. A woman in her 40s, an HR director in business-casual clothes, sits across a light wood table from a finance partner in his 50s. She slides him a short stapled draft with a yellow sticky note on top that reads \"NOT YET REVIEWED\" and a one-page list of questions beside it; he leans in, pen in hand, already circling one line, both engaged and calm. Her laptop is open beside her, screen angled away. A green plant, a brass desk lamp, warm off-white walls, soft window light from the left. No logos, no brand names, no other text.\n\nPacks: the full library zips get rebuilt Wednesday night for Thursday's HubSpot swap (16 skills). The Copilot plugin format you're testing (appPackage manifest) will need this skill too.",
+ "questions": [
+  {
+   "id": "publish",
+   "text": "The library move",
+   "choices": [
+    "Publish (in chat, with the image)",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "image",
+   "text": "The image prompt",
+   "choices": [
+    "Use it",
+    "Change - see note",
+    "I'll send my own"
+   ]
+  },
+  {
+   "id": "skill",
+   "text": "The new skill",
+   "choices": [
+    "Good",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

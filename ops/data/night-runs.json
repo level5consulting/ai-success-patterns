@@ -122,7 +122,7 @@
   "may": "Sends one email to Greg; changes nothing else",
   "lastRun": "Nov 12, 3:47 PM",
   "lastResult": "Failed - Microsoft 365 returned 502/503 twice; a phone notification went instead and the 4 PM checks ran in chat",
-  "feedback": "\"Very effective\" - reads it every day (Greg, Nov 4) Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful.",
+  "feedback": "\"Very effective\" - reads it every day (Greg, Nov 4) Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful.",
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
@@ -136,9 +136,9 @@
   "needsDecision": "Next morning",
   "notes": "Up to 5 a week into In Review; 2 a week to Published",
   "may": "Works on branches; writes the form and trackers. Never merges, emails or posts",
-  "lastRun": "Nov 22, 11:21 PM",
+  "lastRun": "Dec 6, 11:21 PM",
   "lastResult": "Finished about 11:45 PM, no stall",
-  "feedback": "Nov 13: Very useful. Nov 20: Very useful.",
+  "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  },
  {
@@ -422,7 +422,7 @@
   "may": "Sends one email to Greg. Never touches LinkedIn",
   "lastRun": "Nov 4, 10:47 AM",
   "lastResult": "Succeeded",
-  "feedback": "Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful.",
+  "feedback": "Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Somewhat.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/main/records/linkedin-comment-helper.md"
  },
  {
@@ -430,15 +430,15 @@
   "night": "Mon, Wed, Fri",
   "time": "7:21 AM",
   "workstream": "Learning",
-  "item": "Learning reminder: today's 30-minute course (Mon/Wed/Fri from Nov 16)",
+  "item": "Learning reminder email (Mon/Wed/Fri) - OFF since Dec 5; learning is a Morning Review card",
   "status": "Rhythm",
   "output": "Email to Greg",
   "needsDecision": "",
   "notes": "",
   "may": "Sends one email to Greg; updates the learning plan doc",
   "lastRun": "Nov 5, 7:22 AM",
-  "lastResult": "Succeeded",
-  "feedback": "Nov 6: Somewhat - \"I am struggling to get time for this.\" Lighter cadence proposed in the form. Nov 13: Somewhat - \"This is overloading my plate.\" Moved to Mon/Wed/Fri 7:21 AM (Greg, Nov 13); Learning Tracker re-dated Nov 15. Nov 20: Not really - \"This is on me. I had too many outside things with family this week.\"",
+  "lastResult": "Turned off Dec 5 (Greg)",
+  "feedback": "Nov 6: Somewhat - \"I am struggling to get time for this.\" Lighter cadence proposed in the form. Nov 13: Somewhat - \"This is overloading my plate.\" Moved to Mon/Wed/Fri 7:21 AM (Greg, Nov 13); Learning Tracker re-dated Nov 15. Nov 20: Not really - \"This is on me. I had too many outside things with family this week.\" Dec 5: Not really. Turned off Dec 5 (trig_01Bn8E3jRCa2jWS2hkvNkkfv disabled, not deleted) - learning is now one 15-minute card on the Morning Review form.",
   "link": "https://claude.ai/artifact/AVckzeEkLFxo8sFhPhM9dg"
  },
  {
@@ -580,7 +580,7 @@
   "may": "Talks with Greg in chat; changes nothing on its own",
   "lastRun": "",
   "lastResult": "First one Mon Nov 16",
-  "feedback": "Nov 20: Very useful (marketing helper - its own night shift + Monday 1:1).",
+  "feedback": "Nov 20: Very useful (marketing helper - its own night shift + Monday 1:1). Dec 5: Somewhat.",
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
@@ -748,7 +748,19 @@
   "night": "2026-12-06",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Sunday run: Greg's answers; Plans cleanup; stage The Expertise Bridge library move; Give Back team review if drafted; Taco Tuesday Dec 8 draft 1; story card",
+  "item": "Sunday run: review time; Plans cleanup; stage The Expertise Bridge library move; Session 5 and hidden decisions team reviews; Taco Tuesday Dec 8 draft 1; learning card; story card; weekly Morning Review record",
+  "status": "Done",
+  "output": "overnight-2026-12-06 (main + Dec 3 records): edf35e3 Expertise Bridge library move staged (skill in all 4 packs), Taco Dec 8 draft 1. On ops: records/session-05-team-2026-12-06.md (17 items), records/hidden-decisions-team-2026-12-06.md (15 items). 6 form items (orders 2026120611-16). No publishes, no web.",
+  "needsDecision": "Form: Session 5 team + 17 items (records Monday); hidden decisions 15 items; Expertise Bridge Publish / Hold + image; Taco post; learning card; story card",
+  "notes": "Morning review Sat Dec 5: 8:05-9:16 AM CT, 15 items, 77 answers, nothing open. Gemini learning course list not built (needs a 4 PM web check).",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-06/records/overnight-2026-12-06.md"
+ },
+ {
+  "id": "r62",
+  "night": "2026-12-07",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Monday run: Greg's answers; Session 5 / hidden decisions decisions recorded; Taco clean copy; Give Back draft if interviewed; lens of human needs - Hal's first questions; learning and story cards",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",

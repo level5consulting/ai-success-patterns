@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-06-learning",
+ "order": 2026120615,
+ "night": "Sunday, December 6",
+ "title": "Learning - 15 minutes",
+ "link": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+ "linkLabel": "Open the course (Claude Academy)",
+ "summary": "**Today: Building effective human-agent teams, part 1 - the first 15 minutes.** A short Claude Academy course (beta) on how people and AI agents work together as a team - who does what, and who checks. It picks up right after the beginner courses you finished in early November, and it's the one most likely to go past one person to the team - the same ground as Assemble the Team and The AI Operations Manager.\n\n**Stop at 15 minutes.** Put where you stopped in the note, and the next card starts there.\n\nLink from the Learning Tracker; not re-opened tonight (no web at night).",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "status": "open"
+}

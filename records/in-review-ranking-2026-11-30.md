@@ -32,3 +32,5 @@ In Review ranking (pairwise, "Which should move into the library first?"):
 - In Review pages have no images; each move needs an image prompt (records/image-style.md) and Greg's approval before publish.
 
 - 2026-12-03: Queue after the ranked 10 corrected to arrival order: Picture the Idea First (In Review Dec 2), Think Together, Not Alone (Dec 3), Time Saved Is Not a Measure (Dec 3). Week of Dec 7 stays The Expertise Bridge (Mon) and Celebrate the Win (Wed) - staged Sun and Tue nights.
+
+- 2026-12-06: The Expertise Bridge library move staged on overnight-2026-12-06 (edf35e3) - In Review tag and home card off, home library entry on, menu rebuilt (22 published, 10 In Review), email-wall box, skill added to the library pack for all four tools; Publish / Hold and image prompt on the form (2026-12-06-bridge). Celebrate the Win is staged Tue Dec 8 night.

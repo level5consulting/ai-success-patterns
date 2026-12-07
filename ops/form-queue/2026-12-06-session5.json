@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-06-session5",
+ "order": 2026120611,
+ "night": "Sunday, December 6",
+ "title": "Session 5 - team review of draft 2 (17 items, decide one at a time)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/session-05-team-2026-12-06.md",
+ "linkLabel": "Open the team review (all four voices)",
+ "summary": "Your Dec 5 ask: Assemble the Team on Session 5 draft 2 (sessions/session-05/webinar-session-05.md on branch session-05) before you record Monday. You OK'd an invented team. The script is unchanged. Decided items not reopened: company unnamed, Dan, Carla's note, Record 2 names, no company-property talk, Dan's own story bank, the ask.\n\n**The team:** **Frank Delahunt (adversarial)** - CFO of a 2,000-person distributor; the session celebrates a leader who left without a handoff. **Renee Calloway (who carries this?)**. **Gloria Pham** - VP of IT; finds out about the AI tools after the builder is gone. **Darnell Price** - plant GM who has never loaded an AI skill; he is Dan.\n\nEach item below is one change, the persona who raised it in brackets. No recommendations. Accepted items go into the script Monday in chat, then the slides.",
+ "questions": [
+  {
+   "id": "team",
+   "text": "The team",
+   "choices": [
+    "Keep",
+    "Swap - see note"
+   ]
+  },
+  {
+   "id": "c1",
+   "text": "1. Decide whether Carla planned the handoff (she kept the records on purpose) or Dan rescued it, and say it plainly in the script (Frank Delahunt)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Explain why Dan didn't find the records in her shared folder before he searched the site - or change how he finds them (Frank Delahunt)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Give Dan a better reason not to call Carla - or let him call and have her say \"it's all in the records, run Ghost in the Workflow\" (Frank Delahunt)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Take out the Christmas lines (\"Merry Christmas, Carla\", \"a Christmas present\") since it publishes Dec 8 and stays up after the holidays (Frank Delahunt)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Add one line where Dan hands the assistant to the quoting lead and gives her time to learn it (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Say out loud what comes off people's plates: estimators stop asking who owns it, Dan stops guessing, nobody calls Carla ten times (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Name who keeps the record current when the price list changes (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Name who reads the night run's summary in Act V (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Make \"not IT\" a moment of its own (\"that's the real ghost\") instead of half a sentence - or soften it (Gloria Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Say Dan runs it in the company's approved AI tool (Gloria Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Reword \"Can reach\" to say only what it can reach - drop \"never customer files outside our systems\" (Gloria Pham)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Replace \"LLM interview record\" the first time with \"the interview Carla had the AI run with her\" (Darnell Price)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Show loading the skill in about five seconds on screen: download, upload, type its name (Darnell Price)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Replace \"paste-ins\" and \"[Inferred - confirm] flag\" in what Greg says on camera with plain words (\"the one thing the AI couldn't find in her records\") (Darnell Price)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. Show a day count in Act V to match the Act IV measure - e.g. \"by Wednesday the quoting lead ran it without me\" (Darnell Price)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c16",
+   "text": "16. Move the story bank slide out of the live part to Act V, as Dan's next step (Darnell Price)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c17",
+   "text": "17. Make \"one text, not ten calls\" a bigger moment (Darnell Price)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

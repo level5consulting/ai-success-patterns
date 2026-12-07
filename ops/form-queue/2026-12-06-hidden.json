@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-06-hidden",
+ "order": 2026120612,
+ "night": "Sunday, December 6",
+ "title": "The hidden decisions - team review of draft 1 (15 items, decide one at a time)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/hidden-decisions-team-2026-12-06.md",
+ "linkLabel": "Open the team review (all four voices)",
+ "summary": "Run tonight as you asked (\"In a night shift\", Sunday), on the public-safe copy of draft 1 (records/hidden-decisions-draft-1-2026-12-03.md - no employer name). Your kept team: Carmen Ruiz (adversarial), Renee Calloway, Marcus Bell, Priya Raman. Nothing drafted past the list.\n\nThe loudest point (Carmen): the draft carries two ideas - \"hidden decisions\" and \"rollout is not transformation\" - plus the build-an-agent chain. Items 4 and 11 both touch the \"inconceivable\" / Princess Bride line, from two personas.\n\nEach item is one change, persona in brackets, no recommendations. Draft 2 only from what you accept, your words kept.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Pick one central idea - \"hidden decisions\" or \"rollout is not transformation\" - and make the other supporting (Carmen Ruiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Turn the Change questions into a Monday list: the decisions to make before calling it a transformation, and who makes each (Carmen Ruiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Tell the CEO story as the moment Greg saw what was missing (roadmap, governance, language), not as her failure (Carmen Ruiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Keep \"inconceivable\" for the spoken talk and leave it off the written page (Carmen Ruiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Show how the chain (onboard, interview for the backlog, operations manager) answers the Change questions - or move the chain out of this piece (Carmen Ruiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Name an owner for each decision in the Change bubble (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Say who supports business-built automation when it breaks - shadow IT had an owner, the welcomed version needs one (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Say what comes off people's plates when the decisions are made up front - no more chasing approvals one tool at a time (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Build the finance bubble before this goes out, since finance is who the picture is aimed at (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Add one thing to measure that shows the way the business works and the value it creates has changed - not tool adoption (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Keep the Princess Bride line for the talk, not the page (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Move the prompt-recipe genesis story (\"still obviously AI\") near the front (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Add one supply chain line for \"invisible pieces to change and relationship pieces to keep\" - which supplier relationships stay human, who signs off when an agent reorders (Priya Raman)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Say plainly the idea goes past software, next to the Anton Martyniuk credit (Priya Raman)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. Give \"Is our organization ready to deliver automation from the business?\" two or three signs to look for (Priya Raman)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

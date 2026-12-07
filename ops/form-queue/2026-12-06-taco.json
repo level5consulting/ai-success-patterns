@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-06-taco",
+ "order": 2026120614,
+ "night": "Sunday, December 6",
+ "title": "Taco 'bout AI Tuesday (Dec 8) - Session 5 post, draft 1",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-06/records/taco-2026-12-08/post-draft-1.md",
+ "linkLabel": "Open the draft",
+ "summary": "Your Dec 6 4 PM \"Yes\": Tuesday's post is the Session 5 post with the packs line. Posting format: story opener, uneven paragraphs, hashtags in the text, no tagline, no hashtag block, ends on your work, no question. If Monday's team decisions change the story, the post follows the final script.\n\n**Post**\n\nOh I almost forgot to tell you. Carla got promoted.\n\nIf you've watched any of the Taco 'bout AI sessions you know Carla Brennan. She had AI interview her before her board deck. She gave it a night shift. She let a room full of skeptics tear up her plan. Somebody was watching, and now she's the CEO of the global manufacturer her company supplies.\n\nBig party. Cake. She flew out Friday.\n\nMonday morning her COO Dan is running the place, and the estimators ask him who owns the AI that drafts every custom quote. He doesn't know. Nobody asked Carla about the AI. Not Dan, not the board, not IT.\n\n[GREG: one line of your own - a time you saw someone leave and the thing they built stopped making sense to everyone else. Your words, or delete this spot.]\n\nIn Session 5 Dan finds the records Carla kept and runs Ghost in the Workflow on them. What comes out is one page he can run on Monday. Who owns it, what it can touch, what it gets wrong. And one text to Carla instead of ten calls.\n\nCarla's fictional. Ghost in the Workflow isn't. #AI #Leadership\n\nOne more thing. Every pattern on the site is now a free skill for Claude, ChatGPT, Gemini or Copilot. Ghost in the Workflow comes in the starter pack with the other four Start here patterns.\n\nSession 5 is up now at aisuccesspatterns.com #TacoTuesday #AISuccessPatterns\n\n**First comment**\n\nThe free starter pack - five patterns as skills for Claude, ChatGPT, Gemini or Copilot, Ghost in the Workflow included: aisuccesspatterns.com/starter-pack/",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "greg",
+   "text": "The [GREG] line",
+   "choices": [
+    "Answered in note",
+    "Delete it"
+   ]
+  },
+  {
+   "id": "comment",
+   "text": "First comment",
+   "choices": [
+    "Keep",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}
