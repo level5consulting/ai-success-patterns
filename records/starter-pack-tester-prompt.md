@@ -22,7 +22,7 @@ Run start-here six times, once per option (1, 2, 3, 4, 5, then 6). Each time che
 2. After the number, it names and starts the right skill:
    - 1 -> Avoid AI Slop with an LLM Interview
    - 2 -> The Chat Is Not Your Memory
-   - 3 -> The Night Shift (it checks for scheduling first)
+   - 3 -> The Night Shift (no scheduling offer here - that comes in its own Phase 5)
    - 4 -> Assemble the Team
    - 5 -> Ghost in the Workflow
    - 6 -> asks "What are you working on this week?" in one line, then shows the same list again with one option marked "(suggested)"

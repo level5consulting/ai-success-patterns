@@ -26,3 +26,6 @@ Full record (its report decides whether pack changes go live). Drafted Dec 7, 20
 - **Review:** Last reviewed Dec 7, 2026. Review when any starter skill changes, when a tool changes how skills load, or before each pack publish. [Inferred - confirm]
 
 Where the asset lives: records/starter-pack-tester-prompt.md (ops branch).
+
+## Runs
+- 2026-12-07 - Claude (claude.ai, Opus 5.5): 10 pass, 1 fail. Fail: Start Here option 3 offered scheduling plus Night Shift's Phase 1 question in one turn (two questions; Phase 2 says no extra talk). Fixed Dec 7: Start Here checks silently; The Night Shift's Phase 5 makes the offer. Tester prompt updated to match.
