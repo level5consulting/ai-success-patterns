@@ -21,7 +21,7 @@ Look for a value statement or content goal already in the session (from Begin wi
 
 If found, surface it in one sentence and ask: "Is this still the right frame, or has it shifted?"
 
-If not found, ask: "What are you making and who needs to walk away changed by it?"
+If not found, ask: "What are you making and who needs to walk away changed by it?" If you asked this question, take the answer as confirmed context - don't follow it with "Is this still the right frame."
 
 Do not proceed until context is confirmed.
 
