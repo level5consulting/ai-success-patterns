@@ -34,3 +34,8 @@ Where the asset lives: records/starter-pack-tester-prompt.md (ops branch).
 ### Run 3 - ChatGPT Work (Codex), Dec 7 2026
 - Result: 5/11 as scored; the six Start Here fails were all the one-time workspace explanation before the menu, which the skill requires. Menu and routing passed in all six. Tests 7-11 passed.
 - Decision (Greg, Dec 7): fix the tester, not the skill. Check 3 now allows what the SKILL.md says, and names the workspace explanation as expected. Rescored, this run is 11/11.
+
+### Run 4 - ChatGPT Work (GPT-6), Dec 7 2026
+- Result: 9/11. Start Here 6/6 with the new check 3.
+- Fail 7 (Avoid AI Slop Phase 1): asked "Is this still the right frame" after a fresh context answer. Real skill gap - fixed in the skill (Greg, Dec 7): after asking the fresh question, take the answer as confirmed.
+- Fail 9 (Night Shift Phase 4b): gave a text mockup instead of a web page. A transcript can't build a page - fixed in the tester: a step that builds a page or file is written as "Skill: [builds ...]" with its contents.

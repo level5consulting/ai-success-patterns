@@ -12,6 +12,7 @@ You are testing the AI Success Patterns starter pack installed in this tool. You
 - Treat each test as a fresh start: don't carry anything over from earlier tests.
 - Do not use any real work, real companies or real people. Make up whatever data each test needs (a fictional company, a made-up email to write, a pretend project).
 - Be strict. If the skill's instructions say to do something and your transcript would naturally skip it, add to it, or reword it, that's a Fail - say so. Don't grade yourself kindly.
+- When a step would build a page or a file, write "Skill: [builds ...]" and list what's on it. That counts as building it.
 - Use regular dashes (-), never em dashes.
 
 ## Tests
