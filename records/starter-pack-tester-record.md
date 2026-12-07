@@ -29,3 +29,4 @@ Where the asset lives: records/starter-pack-tester-prompt.md (ops branch).
 
 ## Runs
 - 2026-12-07 - Claude (claude.ai, Opus 5.5): 10 pass, 1 fail. Fail: Start Here option 3 offered scheduling plus Night Shift's Phase 1 question in one turn (two questions; Phase 2 says no extra talk). Fixed Dec 7: Start Here checks silently; The Night Shift's Phase 5 makes the offer. Tester prompt updated to match.
+- 2026-12-07 (rerun after fix) - Claude (claude.ai, Opus 5.5): 11 of 11 pass. Wording risks it flagged (not fails): Chat Is Not Your Memory Phase 2 asks to paste a note it just made; Night Shift 4b "trigger tonight" vs morning choices; Night Shift 4c "next afternoon's check" has no setup; Ghost Phase 4 offer vs "stop after the draft"; Start Here Phase 4 says "Models Are Not Good at Math" (skill is "...at Everything") and names Judge the Outcome (not in this pack); Start Here option 6 doesn't say how to pick the suggestion.
