@@ -749,3 +749,5 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - First look (in chat): satisfaction - Own the Thinking, Compressed Apprenticeship, Celebrate the Win; dignity - Ten People One Idea, Avoid AI Slop, Embed the Expert; trust - Test Adversarially, Models Are Not Good at Everything, Avoid the Naughty List, Ghost in the Workflow; flow - The Night Shift, Give the Meeting a Facilitator; "five minutes with my own hands" - AI Friction, Right Tool Right Job. People adapting to the AI: Onboard Don't Program, The Chat Is Not Your Memory, The AI Operations Manager.
 - Gaps: FLOW is thinnest (no pattern asks "is this AI breaking my attention / when to stop coaxing and do it yourself"); satisfaction shows up as protection, not designed for.
 - Next: Greg decides - talk thread, post, or a flow pattern (LLM interview first, then Assemble the Team).
+
+- **Build for the Room - CLOSED Dec 7, 2026:** dropped, not a pattern (records/build-for-the-room-decision-2026-12-07.md).
