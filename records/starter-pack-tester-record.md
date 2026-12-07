@@ -1,24 +1,25 @@
 # Ghost in the Workflow record - Starter Pack Tester (prompt)
-Full record (its report decides whether pack changes go live). Drafted Dec 7, 2026.
+Full record (its report decides whether pack changes go live). Drafted Dec 7, 2026; updated Dec 7 to fully automated, one chat.
 
 - **Purpose:** A prompt Greg pastes into ChatGPT, Gemini or Copilot after installing the starter pack, to check that every skill does what its own SKILL.md says - Start Here routing and the five skills' steps - before pack changes are published.
 - **Owner:** Greg Stellflue. He keeps it current when the skills change.
 - **How to use it:**
   - Inputs: the installed starter pack in one tool; the prompt (records/starter-pack-tester-prompt.md).
-  - Steps: install the pack, paste the prompt in that tool, let it run 11 tests (6 Start Here routing + 5 skill walk-throughs) in new chats - or paste the test texts it hands you into new chats and paste back what happened.
+  - Steps: install the pack, paste the prompt in that tool; it runs all 11 tests (6 Start Here routing + 5 skill walk-throughs) by itself in that one chat, acting out each test as a transcript, and returns only the report.
   - Output: a pass/fail table (one line per test), a short note per fail with the tool's exact words, and the tool name, version and date.
 - **Depends on:**
   - The current starter pack skills - Start Here's six options and their mapping are written into the prompt. [Inferred - confirm: if Start Here's list or mapping changes, the prompt must change too.]
-  - Each tool's ability to open new chats; if it can't, Greg pastes by hand.
   - The Copilot pack's extra Execution Contract (Copilot only).
 - **Can reach:** Only the chat it's pasted into and the skills installed in that tool. Reads the skills; writes a report. Sends nothing, changes nothing, no real data (made-up data only).
 - **Decisions and rejected approaches:**
   - No real work, a new chat per test, made-up data (Greg, Dec 7).
   - Report = pass/fail table plus notes on what went wrong (Greg, Dec 7).
+  - Fully automated, one chat (Greg, Dec 7: "I want it to be fully automated"). Rejected: new chat per test (ChatGPT can't open chats itself, so it handed the work back to Greg); API scripts (need keys and network access; Copilot doesn't load the skills through an API).
   - Tests go past routing - each skill must follow its own steps (Greg, Dec 7).
   - A choice card passes only if it shows all six options (Greg, Dec 7, after Claude's card dropped two).
   - The tester judges against each SKILL.md, not whether the patterns are good ideas.
 - **Known limits:**
+  - It's a self-test: the tool acts out how it would follow each skill, not a true fresh run - it can miss problems like Claude's 4-option choice card. A hand check of Start Here in a fresh chat is still needed before a big publish.
   - The tool tests itself, so it may grade its own behavior kindly. [Inferred - confirm: Greg reads the fails and spot-checks one pass per tool.]
   - Made-up data can hide problems that real work would show.
   - Covers the starter pack only, not the library pack.
