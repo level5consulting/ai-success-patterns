@@ -23,10 +23,8 @@ The project holds what should persist: **a record** (decisions, sources, open it
 
 If projects aren't included in the user's plan, the same structure works with a record file they attach at the start of each chat.
 
-## Check for scheduling (before recommending the-night-shift)
-Look for a scheduling or scheduled-task tool in your own available tools. If you can't tell, ask the user to check their plan or settings.
-- **Scheduling is available:** offer to set up the nightly run on a schedule.
-- **It isn't:** say plainly that each run starts by hand - before leaving for the day or before a long meeting - and the review happens when they're back.
+## Scheduling
+Check silently whether this tool can schedule tasks. Don't offer it here - The Night Shift's Phase 5 makes the offer.
 
 ## Phase 1 - Pick this week's job
 Show exactly this list, word for word, and ask the user to reply with a number. Do not add, remove or reword choices.
@@ -44,7 +42,7 @@ What's on your plate this week that AI could help with? Reply with a number.
 Map the answer to exactly one skill:
 - 1 -> avoid-ai-slop-with-an-llm-interview (Avoid AI Slop with an LLM Interview)
 - 2 -> the-chat-is-not-your-memory (The Chat Is Not Your Memory)
-- 3 -> the-night-shift (The Night Shift) - check for scheduling first (see above)
+- 3 -> the-night-shift (The Night Shift)
 - 4 -> assemble-the-team (Assemble the Team)
 - 5 -> ghost-in-the-workflow (Ghost in the Workflow)
 - 6 -> ask in one line: "What are you working on this week?" Then show the same list again with the best match marked "(suggested)", and wait for a number.
@@ -65,6 +63,6 @@ When the user has run two or three skills, point to: Right Tool, Right Job; AI F
 - Real work, not samples
 - One skill at a time
 - Phase 1 is always the numbered list, exactly as written
-- Check for scheduling before recommending the-night-shift
+- Never offer scheduling in Start Here; The Night Shift does that in its own Phase 5
 - Anything the user will rely on again gets documented with ghost-in-the-workflow
 - Want help putting this in place for a team? aisuccesspatterns.com - Talk to Greg.
