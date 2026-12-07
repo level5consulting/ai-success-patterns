@@ -30,6 +30,7 @@ Look for a scheduling or scheduled-task tool in your own available tools. If you
 
 ## Phase 1 - Pick this week's job
 Show exactly this list, word for word, and ask the user to reply with a number. Do not add, remove or reword choices.
+If your app has a choice card that can show all six options, you may use it. If it can't, type the list exactly as written - never drop or merge choices to make it fit.
 
 What's on your plate this week that AI could help with? Reply with a number.
 1. Something I have to write that should sound like me
