@@ -2,6 +2,7 @@
 
 ## Sources
 - Kent Beck LinkedIn post, Dec 5, 2026 - saved word for word with screenshots in the PRIVATE customers repo: sources/kent-beck-2026-12-05.md (kept out of this public repo). Core question: "What would a genie look like that was designed to meet this need first?" Needs he lists: productivity, flow, trust, dignity, the satisfaction of actually doing the work. "We adapt so they can work."
+- Kent Beck LinkedIn post, Dec 7, 2026 - "The feelings are information, they aren't the point": the employer's point is value, but creative work thrives on joy, beauty, connection, purpose, belonging; to the person doing the work, feelings matter. Saved word for word, with Greg's comment, in the private repo: sources/kent-beck-2026-12-07.md. **Greg commented (Dec 7): "What is the point of work without feeling?"** - his own line; bring it into the interview.
 - BACKLOG.md "Kent Beck's lens" entry - the first-look mapping of the patterns (Greg: "Yes").
 
 ## Decisions
