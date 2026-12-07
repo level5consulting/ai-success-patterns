@@ -44,3 +44,7 @@ Where the asset lives: records/starter-pack-tester-prompt.md (ops branch).
 - First try: 5/11 - Copilot was reading the old Start Here from main (Greg's Copilot automation installs from main; the six-choice version is on branch starthere-choices, not yet published).
 - Second try, current skills from OneDrive: 11/11. Copilot notes these are instruction-level simulations, not live invocations of the installed agent.
 - Open: Greg's Copilot install automation pulls from main - it gets the new skills only after "publish". Candidate for its own Ghost in the Workflow record.
+
+### Run 6 - Gemini, Dec 7 2026
+- Result: 11/11. Start Here showed the workspace setup and the exact six options; all five skills followed their steps and stopped where told.
+- All four tools now pass on the current skills (Claude 11/11, ChatGPT 9/11 with both fails fixed, Copilot 11/11, Gemini 11/11). Fresh-chat hand check of Start Here still to do before a big publish.
