@@ -4,7 +4,7 @@
 
 **Category:** Accuracy (Greg, November 10, 2026) - the core risk is a confident wrong draft in a field you can't check yourself.
 **Maturity level:** Practice (Greg, November 10, 2026).
-**Status:** DRAFT 2 (November 11, 2026) - all 10 red-team changes accepted by Greg (Nov 11 form) and applied; 1 and 3 written together in Step 5. Page built as patterns/28-the-expertise-bridge.html, held for Greg's publish. Draft 1.1: November 10.
+**Status:** Library move STAGED Dec 6, 2026 on overnight-2026-12-06 (In Review tag and home card off, home library entry on, menu rebuilt, email-wall box, skill in the library pack for all four tools) - waits for Greg's image approval and "publish". Was: DRAFT 2 (November 11, 2026) - all 10 red-team changes accepted by Greg (Nov 11 form) and applied; 1 and 3 written together in Step 5. Page built as patterns/28-the-expertise-bridge.html, held for Greg's publish. Draft 1.1: November 10.
 
 **Name:** Greg, confirmed November 9, 2026 (the week plan had "expertise bride"; confirmed as The Expertise Bridge).
 
