@@ -751,3 +751,9 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Next: Greg decides - talk thread, post, or a flow pattern (LLM interview first, then Assemble the Team).
 
 - **Build for the Room - CLOSED Dec 7, 2026:** dropped, not a pattern (records/build-for-the-room-decision-2026-12-07.md).
+
+## Avoid AI Slop: interviewers who are experts in the field (Greg, Dec 8, 2026)
+- Problem (Greg): "It is not jsut this interview it is the last several that seem to be struggling with where to start" - Build for the Room (Carla), Trust the Detour (Margaret), Lens of human needs (Hal) all opened from the persona's world or a blank page, not from what Greg already said.
+- Greg's adjustment: "When this worked really well I was having conversations with experts in teh field I was trying to writer for. Maybe that is the adjustment we need to make."
+- Candidate change to the skill (not decided): Phase 2 invents an expert in the field the content is for, not a character with a backstory; Phase 3 starts from Greg's own lines and stories already on record and goes deeper.
+- Lens of human needs interview paused Dec 8 after question 4 (Hal's question 3 dropped - Greg: separate topic).
