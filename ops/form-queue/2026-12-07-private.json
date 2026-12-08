@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-07-private",
+ "order": 2026120717,
+ "night": "Monday, December 7",
+ "title": "Night run can't reach the private repo (level5consulting/customers)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-07.md",
+ "linkLabel": "Open tonight's run record",
+ "summary": "The nightly task now asks the run to read level5consulting/customers (techniques file, story bank, private drafts), but this run was refused (403): \"a run cannot add repositories.\" Nothing private was read or written tonight. Affected: no techniques file before drafting (nothing new was written in your voice - the Taco post was your approved draft minus one line; hidden decisions draft 2 quotes you and flags the rest), and the Thursday candidate-lines card will have the same gap.\n\nThe fix is yours, in a new chat on claude.ai: ask Claude there to add every repository this task needs - level5consulting/ai-success-patterns AND level5consulting/customers - and then replace this scheduled task with a new one created in that chat.",
+ "questions": [
+  {
+   "id": "fix",
+   "text": "Private repo for the night run",
+   "choices": [
+    "I'll fix it in chat",
+    "Leave it - private work stays in chat"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

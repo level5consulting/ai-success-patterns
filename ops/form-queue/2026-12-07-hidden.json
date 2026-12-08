@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-07-hidden",
+ "order": 2026120712,
+ "night": "Monday, December 7",
+ "title": "Rollout is not transformation (was The hidden decisions) - draft 2 from your 15 accepted items",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/hidden-decisions-draft-2-2026-12-07.md",
+ "linkLabel": "Open draft 2",
+ "summary": "All 15 team items accepted (Dec 7); your item 1 note made \"roll out is not transformation\" the central idea, with the hidden decisions supporting it. Public-safe copy - no employer name. Your words are quoted (spelling fixed only); everything the night run added is flagged [Synthesized]; four spots need your own answer [GREG].\n\nWhat changed: the prompt-recipe genesis story is first; the CEO story is told as what was missing; \"inconceivable\" / Princess Bride is talk-only; the Change questions are a Monday list with owners; signs for \"ready to deliver automation from the business\"; one measure; the chain mapped to the Change questions; finance, supply chain lines started; \"goes past software\" next to the Anton Martyniuk credit.\n\nThe finance bubble is only starting questions - it still needs a real finance practitioner's check before it goes out (as you confirmed Dec 3).",
+ "questions": [
+  {
+   "id": "draft",
+   "text": "Draft 2 overall",
+   "choices": [
+    "Reads right",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "synth",
+   "text": "The [Synthesized] lines (owners, signs, measure, chain mapping, supply chain and finance lines)",
+   "choices": [
+    "Keep them all",
+    "Keep some - see note",
+    "Drop them"
+   ]
+  },
+  {
+   "id": "greg1",
+   "text": "[GREG] Who owns \"Is our organization ready to deliver automation from the business?\"",
+   "choices": [
+    "Answered in note",
+    "Later"
+   ]
+  },
+  {
+   "id": "greg2",
+   "text": "[GREG] Who supports business-built automation when it breaks?",
+   "choices": [
+    "Answered in note",
+    "Later"
+   ]
+  },
+  {
+   "id": "greg3",
+   "text": "[GREG] The measure - one value stream, request to result, before and after?",
+   "choices": [
+    "Yes",
+    "Better one in note"
+   ]
+  },
+  {
+   "id": "greg4",
+   "text": "[GREG] Who is the finance practitioner who checks the finance bubble?",
+   "choices": [
+    "Answered in note",
+    "Later"
+   ]
+  },
+  {
+   "id": "name",
+   "text": "The name",
+   "choices": [
+    "Keep \"The hidden decisions\"",
+    "Rollout is not transformation",
+    "Other - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

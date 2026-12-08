@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-07-learning",
+ "order": 2026120715,
+ "night": "Monday, December 7",
+ "title": "Learning - 15 minutes",
+ "link": "https://academy.claude.com/courses/building-effective-human-agent-teams/practical-ways-to-get-started",
+ "linkLabel": "Open where you stopped (Claude Academy)",
+ "summary": "**Today: Building effective human-agent teams, part 1 - the second 15 minutes.** Picks up exactly where you stopped Monday: \"Practical ways to get started.\" This is the hands-on part - how to begin putting people and agents on the same team.\n\nYour question from Monday - could human-agent teams be used for your onboarded agents? - is a good one to hold while you read. It went into the lens of human needs interview (question 3 today).\n\n**Stop at 15 minutes.** Put where you stopped in the note. Next up after this course: the Gemini track joins the rotation (Google Workspace with Gemini: Foundations, two 15-minute cards).\n\nLink is the page you gave Monday; not re-opened tonight (no web at night).",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "status": "open"
+}

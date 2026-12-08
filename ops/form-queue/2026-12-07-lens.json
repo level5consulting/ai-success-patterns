@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-07-lens",
+ "order": 2026120714,
+ "night": "Monday, December 7",
+ "title": "Lens of human needs - Hal Brennan's interview, questions 1-3",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/lens-of-human-needs.md",
+ "linkLabel": "Open the lens record",
+ "summary": "Avoid AI Slop with an LLM Interview, on the morning forms as you asked (\"put this in the night shift\"). Your interviewer: **Hal Brennan**, VP of Engineering at a logistics software company, 30 years in. Two of his senior engineers quit saying \"I don't build anything anymore, I babysit the AI.\" 2-3 questions a morning, 8-10 in all. Answer any in the note, or skip. Your words only - I won't fill anything in.\n\n**Hal:** \"I'll be straight with you. I lost two good people and I'm still not sure what I took from them. So I'm asking you, not the AI.\"\n\n**1.** \"You wrote 'What is the point of work without feeling?' under Kent Beck's post. Where have you seen work lose its feeling - yours, or someone you led? What was the moment you noticed?\"\n\n**2.** \"My engineers said they babysit the AI now. What would you have told me before they quit - what did I take away from them that I didn't see?\"\n\n**3.** \"You said you're worried human-agent teams reduce the impact of some of your patterns. Which pattern worries you most, and what's the worry?\"",
+ "questions": [
+  {
+   "id": "q1",
+   "text": "1. Where work lost its feeling",
+   "choices": [
+    "Answered in note",
+    "Skip"
+   ]
+  },
+  {
+   "id": "q2",
+   "text": "2. What I took from my engineers",
+   "choices": [
+    "Answered in note",
+    "Skip"
+   ]
+  },
+  {
+   "id": "q3",
+   "text": "3. The pattern human-agent teams worry you about",
+   "choices": [
+    "Answered in note",
+    "Skip"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

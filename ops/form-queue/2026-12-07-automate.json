@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-07-automate",
+ "order": 2026120711,
+ "night": "Monday, December 7",
+ "title": "Automate the Invisible + \"Give back the good work\" - team review (15 items, decide one at a time)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/automate-the-invisible-team-2026-12-07.md",
+ "linkLabel": "Open the team review (all four voices)",
+ "summary": "Run tonight as you confirmed in chat (\"Yes do it on the night shift tonight\"), on the live page (patterns/13-automate-the-invisible.html) with draft 1 of the new section (records/automate-the-invisible-give-back-2026-12-07.md - https://github.com/level5consulting/ai-success-patterns/blob/ops/records/automate-the-invisible-give-back-2026-12-07.md). Your team: Gary Lindqvist (adversarial), Renee Calloway, Dr. Amara Bello, Jess Whitfield.\n\nThe loudest point (Gary): the section doesn't belong in an automation pattern, and Step 5 \"Reinvest the time where it matters\" already is the back half. The \"not invisible work\" term conflict you asked about is item 5. Items 4 and 15 pull opposite ways on the PPM tools story. Item 9 is housekeeping on the live page (Related line still says two library patterns are \"coming soon\").\n\nEach item is one change, persona in brackets, no recommendations. Draft 2 of the section only from what you accept, your words kept. Nothing published.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Leave \"Give back the good work\" out of Automate the Invisible - it is a different pattern or an HR topic, not automation (Gary Lindqvist)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Strengthen Step 5 \"Reinvest the time where it matters\" instead of adding a second back-half section (Gary Lindqvist)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Put a number on \"Is it a business case?\" (turnover cost, time to fill) or stop calling it a business case (Gary Lindqvist)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Move the PPM tools story to a change management page - it argues for change management, not automation (Gary Lindqvist)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Fix the term conflict: the page already uses \"Not invisible work\" for hidden but regulated work; the new section uses it for the meaningful work people keep - pick different words for one of them (Gary Lindqvist)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Say who gathers the people's feedback on what the good work is, and when - before launch alongside Step 5, or after (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Say what counts as the win to celebrate here - hours freed, or a person moved to work they wanted (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Say what comes off the coordinator's plate - no more chasing status once the invisible work is automated (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Update the Related line - Redesign the Stream, Not the Role and AI Friction are in the library, not \"coming soon\" (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Add the backfire where the invisible work was people's only low-pressure time - filling the whole day with high-judgment, high-emotion work leads to burnout (Dr. Amara Bello)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Tell the phone call story as what happens when the front gets better but the human work behind it doesn't (Dr. Amara Bello)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Replace \"goals for how that makes people more fulfilled\" with goals on what people get to do, set with their input and measured by whether they stay (Dr. Amara Bello)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Say who the good work is given back to - the experienced person, or the new person who just lost their training ground (Jess Whitfield)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Name the new and junior people in \"feedback from their people,\" not only managers (Jess Whitfield)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. Keep the PPM tools story in this section - people walk out when their favorite work is taken and nobody asked them (Jess Whitfield)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

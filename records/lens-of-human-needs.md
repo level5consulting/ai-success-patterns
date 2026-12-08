@@ -20,3 +20,6 @@
 
 ## Notes for the next session
 - Read this record first. Beck's words are in the private source file - don't quote from memory.
+
+## Interview log
+- 2026-12-07 (Mon night run, Tuesday's form 2026-12-07-lens) - Hal Brennan's questions 1-3: (1) where work lost its feeling (from Greg's "What is the point of work without feeling?"); (2) what the VP took from his engineers who "babysit the AI"; (3) which pattern human-agent teams worry Greg about (from his Dec 7 learning note). Next night: challenge thin answers once, then questions 4-5.
