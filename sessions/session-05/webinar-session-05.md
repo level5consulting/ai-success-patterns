@@ -1,4 +1,4 @@
-# A Ten-Minute Taco 'bout AI - Session 5: Carla's Going-Away Present (draft 3, December 7, 2026)
+# A Ten-Minute Taco 'bout AI - Session 5: Carla's Going-Away Present (draft 4, December 8, 2026)
 
 **Draft 3 (Greg, Dec 7):** all 17 team items decided - see "Team decisions" at the end. **Draft 2 (Greg, Dec 5):** nobody asked Carla about her AI work before she left - Dan realizes it the day after she's gone. All he has is a cryptic note: her AI success came from a site called AI Success Patterns. He searches, finds the starter pack, learns Carla used Ghost in the Workflow, finds her records, and is off and running.
 
@@ -53,12 +53,10 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
   - **The interview Carla had the AI run with her** (Avoid AI Slop, Session 1): why AI, the 20 percent, the rule that a person signs every quote.
   - **Her Assemble the Team record** (Session 3): who was in the room, the skeptic's objection, her calls and why.
   - **Her routine records** (Sessions 2 and 4): the night run's limits, the comment helper's rules.
-- **Say it plainly first:** "She left the records. What Dan needs is one page that says how to run it Monday - owner, what it can touch, what it gets wrong."
-- On screen, about five seconds: download the starter pack, upload the Ghost in the Workflow skill to the company's approved AI tool, type its name. Then give it Dan's answers and Carla's records.
-- **Phase 1 - which asset?** "The quote-drafting assistant." The one the business can't run without.
-- **Phase 2 - scale to risk.** It feeds decisions customers rely on and touches past jobs and prices. "Full record."
-- **Phase 3 - the record.** The AI drafts from Carla's records and asks only for what's missing. Read three fields aloud: **Owner** (Dan, then the quoting lead), **Can reach** (past jobs and the price list), **Known limits** (it priced steel from last year twice; a person signs every quote).
-- Point at the one thing the AI couldn't find in her records: where the price list comes from.
+- **Draft 4 (Greg, Dec 8): Carla already ran Ghost in the Workflow.** Dan isn't writing a record - he's trying to understand hers.
+- On screen: Dan opens the company's approved AI tool, uploads Carla's three Ghost in the Workflow records at once (quote-drafting-assistant-record.md, night-run-record.md, comment-helper-record.md) and types: "These are Ghost in the Workflow records Carla left before she moved on. Help me understand them - what each one does, who owns it now, what it can touch, and what I need to watch."
+- The AI explains each record in plain words. Read three things aloud from the quoting assistant: **Owner** (still Carla - Dan has to take it), **Can reach** (past jobs and the price list - drafts only, never sends), **Known limits** (last year's steel twice; a person signs every quote; the stop rule).
+- Point at the one thing none of her records says: where the price list comes from. [GREG: if the AI doesn't flag it, ask it: "Is there anything these records don't tell me?"]
 - **Big moment - one text, not ten calls.** Pause. "Ten calls he couldn't make. One question he can text." On screen: Dan's phone, one text to Carla with the one question. [GREG: make this land - hold the pause.]
 - Line to land: "Carla didn't hand Dan her chats. She left records. The pattern turned them into something he can run."
 - Editing: record twice; cut the AI's typing waits.
@@ -83,49 +81,18 @@ Marked spots: [GREG: ...] = where Greg's own humor or story goes. Suggestions, n
 - One ask: "Pick the AI tool your team couldn't run without the person who built it. Run Ghost in the Workflow on it this week - then nobody has to ask. It's a free skill in the starter pack - aisuccesspatterns.com/starter-pack/."
 - [GREG: Merry Christmas, Carla.]
 
-## Records (prepared - shown on screen in Act III, all fictional)
+## Records (prepared - three .md files uploaded at once in Act III, all fictional)
 
-**Record 1 - The interview Carla had the AI run with her (Avoid AI Slop, October; from sessions/session-01/webinar-01-carla-answers.md)**
-```
-Board AI plan - interview record (Carla Brennan)
-- Why AI: quoting is buried; a custom quote takes four days; we lose to two-day competitors. "AI isn't the strategy. Faster quotes are."
-- Pilot: 60 days, three estimators, AI drafts the first pass from past jobs; four days to 3.2 across 140 quotes (the 20 percent).
-- What failed: two jobs priced with last year's steel; estimators caught both. A person signs every quote.
-- Risk: customer drawings stay inside our systems; approved tools only.
-- Stop rule: more than two pricing errors a month reach a customer - pause and fix.
-```
+Carla's Ghost in the Workflow records, in sessions/session-05/records/:
+- quote-drafting-assistant-record.md - the asset the business can't run without; built from her interview (Session 1) and her Assemble the Team calls (Session 3). Deliberately does not say where the price list comes from - that gap becomes the one text.
+- night-run-record.md - The Night Shift routine (Session 2).
+- comment-helper-record.md - the LinkedIn comment helper and her story bank (Session 4). "Nobody else should use her story bank" sets up Act V - Dan wants his own.
 
-**Record 2 - Carla's Assemble the Team (second-plant proposal, November; Session 3)**
+## Act III input (typed on screen)
 ```
-Second-plant rollout - team record (Carla Brennan)
-Team: Ruth (CFO, wants payback), Marco (senior estimator, lives with it), Janelle (customer's buyer), Walt (board member, adversarial - ran a plant 30 years).
-Walt's objection: "The second plant quotes custom work. The pilot was standard parts. Who checks those quotes?"
-Carla's calls:
-- Accepted: custom quotes at the second plant get a senior estimator's sign-off for the first 90 days. Why: the pilot never tested custom work.
-- Rejected: delay the rollout a quarter. Why: the sign-off covers the risk; the delay costs deals.
+These are Ghost in the Workflow records Carla left before she moved on. Help me understand them - what each one does, who owns it now, what it can touch, and what I need to watch.
 ```
-*(Names invented for the record; the live Session 3 run produced its own names. [GREG: keep or swap.])*
-
-**Record 3 - routine records (Sessions 2 and 4)**
-```
-Night run (The Night Shift): drafts board-update notes and competitor summaries; read-only on the CRM; findings only, nothing changes overnight; morning review by Carla.
-LinkedIn comment helper: drafts three comments a day; never posts; Carla finds the posts; skips grief, layoffs, health; always gets the post's link; her story bank only.
-```
-
-## Act III inputs (typed on screen)
-
-**Dan's answers (typed after loading the Ghost in the Workflow skill in the company's approved AI tool)**
-```
-The asset is our quote-drafting assistant. The estimators use it on every custom quote. It feeds decisions customers rely on and it can see past jobs and our price list, so give me the full record.
-Carla Brennan built it and has left the company. Here are her records - use them, and ask me only for what's missing:
-[paste Records 1-3]
-Owner from Monday: Dan Okafor, then our quoting lead.
-```
-
-**Dan's answers if the AI asks:**
-- Where does the price list come from? "I don't know - flag it." (This becomes the one text to Carla.)
-- Review trigger? "A new owner, a price-list change, or the June board check-in."
-- Secrets? "The login lives in IT's password manager - don't put it in the record."
+If the AI doesn't raise the price list: "Is there anything these records don't tell me?" Dan's answer if asked who owns them now: "Me from Monday, then our quoting lead."
 
 ## Slides (light backgrounds; Sessions 2-4 look: Oswald and Public Sans, salsa-red accent - to be built after Greg approves this draft)
 
