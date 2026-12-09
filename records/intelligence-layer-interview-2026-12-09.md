@@ -1,0 +1,11 @@
+# The Intelligence Layer - interview and draft 1 (Greg, Dec 9, 2026, in chat)
+
+Pattern used: Avoid AI Slop with an LLM Interview (new skill - field expert). Interviewer: Raj Venkataraman, integration architect (middleware, then MCP/connectors) - Greg asked for "an expert in AI, MCP and middleware". Frame confirmed: pattern page for leaders (directors and above) who keep adding AI tools - build the layer that connects what they have instead of buying another tool. "Runs on its own".
+
+## Greg's answers (word for word)
+1. "No it is not just middleware. It is having the AIs talk to each other. It is have something like our operations manager that know which AI is the best one for which task and then can use multipels to get a task done. An example I have right now that could be better is I use Claude for creating my patterns and ChatGpt for my images. I want something that I talk to and it can direct to the right thing. There may be products like this that are already being created"
+2. "I copy a prompt from Claude. I run the prompt in CHatgpt, sometimes I have ChatGpt adjust the image, I save the file to my computer, I load it back to claude, sometimes it asks me to redo the whole process when it finds somethign wrong with the image"
+3. "It would automate the right tool right job and be like the operations manager but not the same. The operations maanger give feedbackl on how agents are doing. I would think the dispathcer would be more like something that got onbarded not programmed, used right tool right job to build out it flow and was tracked by an operations manager"
+4. "When they are built to tightly couple to the end points. This would have to be self aware and laerning about it end points and pivoting when appropriate"
+5. "We had a connection from a PPM tool to MS Project. Every time there was an upgrade to the PPM tool the integration broke. They used custom fields in project for their internal fields and it overwrote anything we did with custom fields. We fianlly made a rule that we strarted out custom fields form the end and that helped, until the 2 overlapped in the middle"
+6. "That will work until the first Saas vendor gives you their free new AI solution. Suddenly you have 15 free AI solution that you have to have because the vendors are releasing new function via their Ai solution going forward."
