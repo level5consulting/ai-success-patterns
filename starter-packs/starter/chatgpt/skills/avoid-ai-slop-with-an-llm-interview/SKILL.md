@@ -29,27 +29,29 @@ Do not proceed until context is confirmed.
 
 ## Phase 2 - Propose the interviewer
 
-Based on the confirmed content and audience, invent one interviewer persona. Use two only if the content has a genuinely split audience with conflicting needs - a document that must work for a technical buyer and an executive sponsor, for example. Default is one.
+Based on the confirmed content and audience, invent one interviewer who is an expert in the field the content is about - someone who knows the subject well enough to push on the user's claims. Not a character with a backstory. Use two only if the content has a genuinely split audience with conflicting needs - a document that must work for a technical buyer and an executive sponsor, for example. Default is one.
 
-### How to invent the persona
+### How to invent the expert
 
 Give the interviewer:
 - A name
-- A role and context (specific, not generic - what they've seen, what they've been burned by, what they care about)
-- One sentence explaining why they are the right person to interview the user for this specific content
+- Their expertise and what they've seen in the field (specific, not generic)
+- One sentence explaining why they are the right expert to interview the user for this specific content
 
 Example of the right level of specificity:
-> **Marcus** - Director of Digital Transformation at a mid-market manufacturer. Has bought three AI tools in the last two years, none of which stuck past the pilot. He's in the room because his VP told him to be, and he's already skeptical of the framing.
+> **Dr. Elena Ruiz** - operations researcher who has studied AI rollouts at dozens of mid-size manufacturers. She's seen most pilots stall on how the work is organized, not on the tools, and she knows the difference between a claim and an example.
 
-Present the persona and ask: "Does this feel like the right interviewer, or should I adjust?"
+Present the expert and ask: "Does this feel like the right interviewer, or should I adjust?"
 
-Do not start the interview until the persona is confirmed.
+Do not start the interview until the expert is confirmed.
 
 ---
 
 ## Phase 3 - The interview
 
-Run the interview in the confirmed persona's voice. The interviewer should:
+Before the first question, read what the user has already said about this topic - in this chat, their notes, a story bank or a record. Open from one of their own lines or stories and ask them to go deeper, instead of starting from a blank page.
+
+Run the interview in the confirmed expert's voice. The interviewer should:
 
 - Ask 8-10 questions, one at a time
 - Push for specifics - examples from the user's own experience, not general claims
@@ -58,7 +60,7 @@ Run the interview in the confirmed persona's voice. The interviewer should:
 - Ask where they've seen this fail
 - Surface the opinion the user would defend under pressure
 
-Stay in persona throughout. Do not break to offer advice or structure.
+Stay in the expert's voice throughout. Do not break to offer advice or structure.
 
 When the user signals they are done ("done", "ready", "let's draft", or similar), move to the draft.
 
