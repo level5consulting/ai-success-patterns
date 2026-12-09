@@ -762,3 +762,10 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Greg: "I am still seeing these. We need to figure out a way to use thes as an anti-pattern" / "It is not urgent and I want to have more examples"
 - Collecting examples privately (customers repo sources/anti-pattern-cheat-sheets/). Never name or show them publicly.
 - When there are enough: LLM interview (expert interviewer), then Assemble the Team. After the Lens interview test.
+
+## Story bank and techniques file in the other AIs (Greg, Dec 9, 2026) - LATER
+- Greg: "How can I get the techniques and the story bank into the other LLMs. Can I just point them at GitHub and let them go?" Then: "do that later. I don't have time today"
+- Options discussed: connect GitHub (private repo) to each tool, or copy the files where each tool looks (OneDrive / Google Drive / ChatGPT project) - copies go stale. Point each tool at the Ghost in the Workflow record first. Story bank holds employer names - more vendors hold it. Greg picks the first tool.
+
+## Agents vs The Night Shift - talk or post idea (Greg, Dec 9, 2026)
+- From Greg's Copilot discussion (records/night-shift-agents-copilot-handoff-2026-12-09.md). The pattern page needs no edit (already technology-independent). Pattern / Agent / Automation is a teaching idea for a session, talk or post. The Copilot phrasings are NOT Greg's words - "those are not my words. those are close. don't add them to the techniques file."
