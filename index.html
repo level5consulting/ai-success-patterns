@@ -18,11 +18,11 @@
   <a class="brand" href="#top">AI Success Patterns</a>
   <input type="checkbox" id="m" aria-label="Show menu"><label class="mbtn" for="m">Menu</label>
   <div class="navs">
-    <nav aria-label="Main"><a href="index.html#patterns" data-cat="all">All patterns <small>22</small></a></nav>
+    <nav aria-label="Main"><a href="index.html#patterns" data-cat="all">All patterns <small>23</small></a></nav>
     <h4>Start here</h4>
     <nav aria-label="Start here" class="startnav"><a href="patterns/05-avoid-ai-slop.html">Avoid AI Slop</a><a href="patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="patterns/15-the-night-shift.html">The Night Shift</a><a href="patterns/08-assemble-the-team.html">Assemble the Team</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a></nav>
     <h4>Patterns by type</h4>
-    <details class="pgroup"><summary>In the chat <small>5</small></summary><nav aria-label="In the chat patterns"><a href="patterns/05-avoid-ai-slop.html">Avoid AI Slop with an LLM Interview</a><a href="patterns/01-begin-with-end-in-mind.html">Begin with the End in Mind</a><a href="patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="patterns/09-compressed-apprenticeship.html">The Compressed Apprenticeship</a><a href="patterns/14-embed-the-expert.html">Embed the Expert</a></nav></details>
+    <details class="pgroup"><summary>In the chat <small>6</small></summary><nav aria-label="In the chat patterns"><a href="patterns/05-avoid-ai-slop.html">Avoid AI Slop with an LLM Interview</a><a href="patterns/01-begin-with-end-in-mind.html">Begin with the End in Mind</a><a href="patterns/30-celebrate-the-win.html">Celebrate the Win</a><a href="patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="patterns/09-compressed-apprenticeship.html">The Compressed Apprenticeship</a><a href="patterns/14-embed-the-expert.html">Embed the Expert</a></nav></details>
     <details class="pgroup"><summary>Runs on its own <small>4</small></summary><nav aria-label="Runs on its own patterns"><a href="patterns/04-ai-operations-manager.html">The AI Operations Manager</a><a href="patterns/08-assemble-the-team.html">Assemble the Team</a><a href="patterns/15-the-night-shift.html">The Night Shift</a><a href="patterns/02-onboard-dont-program.html">Onboard Don't Program</a></nav></details>
     <details class="pgroup"><summary>Accuracy <small>6</small></summary><nav aria-label="Accuracy patterns"><a href="patterns/18-avoid-the-naughty-list.html">Avoid the Naughty List</a><a href="patterns/28-the-expertise-bridge.html">The Expertise Bridge</a><a href="patterns/10-models-are-not-good-at-math.html">Models Are Not Good at Everything</a><a href="patterns/07-own-the-thinking.html">Own the Thinking</a><a href="patterns/17-right-tool-right-job.html">Right Tool, Right Job</a><a href="patterns/03-test-adversarially.html">Test Adversarially</a></nav></details>
     <details class="pgroup"><summary>Governance <small>7</small></summary><nav aria-label="Governance patterns"><a href="patterns/23-ai-friction.html">AI Friction</a><a href="patterns/13-automate-the-invisible.html">Automate the Invisible</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a><a href="patterns/29-give-the-meeting-a-facilitator.html">Give the Meeting a Facilitator</a><a href="patterns/11-productivity-to-headcount-trap.html">The Productivity-to-Headcount Trap</a><a href="patterns/21-redesign-the-stream-not-the-role.html">Redesign the Stream, Not the Role</a><a href="patterns/22-ten-people-one-idea.html">Ten People, One Idea</a></nav></details>
@@ -160,14 +160,6 @@
         </div>
         <p class="review-title">Picture the Idea First</p>
         <p class="review-lead">It&#x27;s faster to build drawings with an LLM from words than to draw them by hand. The drawing is the invisible part that should be automated. You don&#x27;t want your expert wasting time drawing pictures - you want them reviewing pictures that were drawn for them.</p>
-        <span class="review-link">Read draft ↗</span>
-      </a>
-      <a href="patterns/30-celebrate-the-win.html" class="review-card">
-        <div class="review-card-top">
-          <span class="review-badge">In Review</span>
-        </div>
-        <p class="review-title">Celebrate the Win</p>
-        <p class="review-lead">When AI saves you time, nobody notices - including you. Decide up front what a win looks like, so you know when you hit one. Then stop and celebrate it - with the people who made it happen, or, working alone, with someone who matters to you.</p>
         <span class="review-link">Read draft ↗</span>
       </a>
     </div>
@@ -601,6 +593,20 @@ const PATTERNS = [
     note: "The bridge gets you to the review. It never gets you around it.",
     value: "Started today, not after the meeting; the expert reviews a real draft instead of teaching basics; fewer surprises in the review.",
     related: "Judge the Outcome, Not the Craft - the expert judges the result; Research Partner, Not All-Knowing Oracle - check every source yourself; Assemble the Team - rehearse the review with the people it has to get past."
+    },
+  {
+    num: "30",
+    level: 1,
+    name: "Celebrate the Win",
+    cat: "conv",
+    catLabel: "In the chat",
+    page: "patterns/30-celebrate-the-win.html",
+    problem: "When AI saves you time, nobody notices - including you. You never said what better would look like, so you never notice when you get there, and the people who did the work don't get thanked.",
+    context: "A regular check-in you already have - a 1:1 or a weekly review - and whenever you hit a goal you set. Working alone too, especially when you're learning something new with AI.",
+    solution: "Decide the win before the work starts and write it down. When you hit it, say it out loud - what changed and who did it - and celebrate in a way those people would actually enjoy. Working alone, tell someone who matters to you.",
+    note: "Name the milestone, and name who shares it.",
+    value: "People recover between pushes, and you keep the time AI gave you back instead of filling it with more work.",
+    related: "Begin with the End in Mind - set the goal first; The Chat Is Not Your Memory - write the milestones down; The Compressed Apprenticeship - mark the milestones while you learn."
   }
 ];
 
