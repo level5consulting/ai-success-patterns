@@ -11,7 +11,7 @@ With dates, only the weeks containing those dates are written; without, every we
 """
 import json, glob, os, re, sys, datetime as dt
 
-PRIVATE_ID = re.compile(r'mkt-|story|board|five$|outreach|upd-|maribeth|nysa|scott-baker|unger|parsons|resume|handout|comments')
+PRIVATE_ID = re.compile(r'mkt-|story|board|five$|outreach|upd-|maribeth|nysa|scott-baker|unger|parsons|resume|handout|comments|-lens$')
 PRIVATE_TEXT = re.compile(r'HubSpot|story bank|story-bank|customers repo', re.I)
 UTC_TO_CT = dt.timedelta(hours=-6)  # CST; good enough for Oct-Mar. CDT (-5) before Nov 1.
 

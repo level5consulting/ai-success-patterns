@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-08-hidden",
+ "order": 2026120813,
+ "night": "Tuesday, December 8",
+ "title": "Rollout is not transformation - draft 3 (your 4 answers in)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/hidden-decisions-draft-3-2026-12-08.md",
+ "linkLabel": "Open draft 3 (file)",
+ "summary": "Draft 2 plus your Tuesday answers, word for word - nothing else changed:\n\n- **Name:** Rollout is not transformation.\n- **Owns readiness:** \"There needs to be a change and adoption team that owns this readiness function\"\n- **Supports business-built automation:** \"The business. If they can't do maintenance on their solution they should not be allowed to build them. This is part of readiness\" - also added as a fourth readiness sign [Synthesized placement].\n- **The measure:** one value stream, request to result, before and after - you said Yes.\n- **Finance check:** \"A peer or leader\" - I read that as a finance peer or leader [Synthesized]. Confirm below.\n\nNo [GREG] spots left. Still open from draft 1: what it becomes.",
+ "questions": [
+  {
+   "id": "finance",
+   "text": "\"A peer or leader\" = a finance peer or leader?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "becomes",
+   "text": "What it becomes",
+   "choices": [
+    "A pattern",
+    "A talk",
+    "Both",
+    "Not yet"
+   ]
+  },
+  {
+   "id": "draft",
+   "text": "Draft 3",
+   "choices": [
+    "Reads right",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

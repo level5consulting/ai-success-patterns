@@ -162,35 +162,36 @@
   {
     "id": "P89",
     "workstream": "Patterns",
-    "plan": "The hidden decisions - core idea for every talk, by role",
+    "plan": "Rollout is not transformation (was The hidden decisions)",
     "horizon": "This week",
     "status": "Needs Greg",
-    "nextStep": "All 15 items accepted; draft 2 written Mon Dec 7 night (central idea: rollout is not transformation) - review it and answer 4 [GREG] spots on the form",
+    "nextStep": "Draft 3 written Tue Dec 8 night with your 4 answers and the new name; confirm the finance read and what it becomes",
     "due": "2026-12-07",
     "owner": "Both",
-    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-hidden"
+    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-08-hidden"
   },
   {
     "id": "P95",
     "workstream": "Patterns",
     "plan": "Give Back the Good Work -> section of Automate the Invisible",
     "horizon": "This week",
-    "status": "Needs Greg",
-    "nextStep": "Folded into Automate the Invisible (Dec 7 interview). Team review ran Mon night - 15 items, decide one at a time on the form",
+    "status": "Done",
+    "nextStep": "DROPPED entirely Dec 8 (Greg: leave it out of Automate the Invisible and the library - an HR issue). Coming soon removal waits on branch drop-give-back-the-good-work",
     "due": "2026-12-07",
     "owner": "Greg",
-    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-automate"
+    "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/automate-the-invisible-give-back-2026-12-07.md",
+    "doneDate": "2026-12-08"
   },
   {
     "id": "P98",
     "workstream": "Content",
-    "plan": "Story bank: three open questions",
+    "plan": "Story bank: open questions",
     "horizon": "This week",
     "status": "Needs Greg",
-    "nextStep": "Two open questions on Tuesday's card; confirm Wednesday's answer was saved in chat",
+    "nextStep": "Two open questions on Wednesday's card; Wednesday Dec 2 answer was already saved (story #39)",
     "due": "",
     "owner": "Greg",
-    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-story"
+    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-08-story"
   },
   {
     "id": "P100",
@@ -209,33 +210,35 @@
     "workstream": "Sessions and content",
     "plan": "Taco 'bout AI Tuesday (Dec 8) - Session 5 post + packs line",
     "horizon": "Next week",
-    "status": "Needs Greg",
-    "nextStep": "Clean copy on the form (his answers: as is, [GREG] spot deleted) - Greg posts Tue Dec 8",
+    "status": "Done",
+    "nextStep": "Greg posted Tue Dec 8 (session-05 poster as thumbnail)",
     "due": "2026-12-08",
     "owner": "Both",
-    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-taco"
+    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-taco",
+    "doneDate": "2026-12-08"
   },
   {
     "id": "P104",
     "workstream": "Patterns library",
     "plan": "Library moves: The Expertise Bridge (Mon) and Celebrate the Win (Wed)",
     "horizon": "Next week",
-    "status": "On track",
-    "nextStep": "The Expertise Bridge PUBLISHED Mon Dec 7 (Greg's image). Celebrate the Win staged Tue Dec 8 night for Wednesday's publish",
+    "status": "Needs Greg",
+    "nextStep": "The Expertise Bridge PUBLISHED Mon Dec 7. Celebrate the Win staged Tue Dec 8 night (overnight-2026-12-08) - Publish / Hold, level and image on the form",
     "due": "2026-12-09",
     "owner": "Both",
-    "link": "https://aisuccesspatterns.com/patterns/28-the-expertise-bridge.html"
+    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-08-celebrate"
   },
   {
     "id": "P105",
     "workstream": "Sessions",
     "plan": "Session 5 - Carla's Going-Away Present (Ghost in the Workflow)",
     "horizon": "This week",
-    "status": "On track",
-    "nextStep": "Draft 3 (Greg's 17 decisions) and slides done Mon Dec 7 in chat; Greg recorded; publishes Tue Dec 8",
+    "status": "Done",
+    "nextStep": "PUBLISHED Tue Dec 8 in chat (video + card on Sessions)",
     "due": "2026-12-08",
     "owner": "Both",
-    "link": "https://claude.ai/artifact/6MFoRCg7yNHzUVw3FmX2zp"
+    "link": "https://aisuccesspatterns.com/sessions/",
+    "doneDate": "2026-12-08"
   },
   {
     "id": "P106",
@@ -243,20 +246,32 @@
     "plan": "The lens of human needs - LLM interview on the morning forms",
     "horizon": "This week",
     "status": "On track",
-    "nextStep": "Hal Brennan's questions 1-3 on Tuesday's form; next night challenge thin answers once, then 4-5",
+    "nextStep": "Answers 1-2 logged (Q1 kept private); Q3 dropped. Interview PAUSED - restarts in chat Wed Dec 9 as a test of a field-expert interviewer",
     "due": "2026-12-08",
     "owner": "Both",
-    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-lens"
+    "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/lens-of-human-needs.md"
   },
   {
     "id": "P107",
     "workstream": "Operations",
     "plan": "Night run access to the private repo (level5consulting/customers)",
     "horizon": "This week",
-    "status": "Needs Greg",
-    "nextStep": "Run refused (403) - add both repos in a new claude.ai chat and replace the scheduled task there",
+    "status": "Done",
+    "nextStep": "Fixed Dec 8 - nightly task recreated with the private repo attached; Tue Dec 8 night run read and wrote it",
     "due": "",
     "owner": "Greg",
-    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-private"
+    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-private",
+    "doneDate": "2026-12-08"
+  },
+  {
+    "id": "P108",
+    "workstream": "Sessions and content",
+    "plan": "Thirsty Thursday (Dec 10) - Knob Creek 12",
+    "horizon": "This week",
+    "status": "Needs Greg",
+    "nextStep": "Draft 1 on the form - your Costco lines verbatim; tasting notes are yours; image prompt",
+    "due": "2026-12-10",
+    "owner": "Greg",
+    "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-08-thirsty"
   }
 ]

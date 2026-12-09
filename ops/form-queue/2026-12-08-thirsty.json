@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-08-thirsty",
+ "order": 2026120812,
+ "night": "Tuesday, December 8",
+ "title": "Thirsty Thursday (Dec 10) - draft 1: Knob Creek 12",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-08/records/thirsty-2026-12-10/post-draft-1.md",
+ "linkLabel": "Open draft 1 (file)",
+ "summary": "Your Costco lines are word for word. Everything else is my draft wording - change anything. Techniques file read first (the private repo works tonight). Posting format: story-style opener from your list, uneven paragraphs, hashtags in the sentences, no tagline, ends on your work, no question. Ties to this week's theme: every pattern is a free skill.\n\n**Tasting notes are yours** - I don't know if you've opened it, so nothing says you have. Put them in the note, or tell me to delete the line.\n\n---\nThirsty Thursday.\n\nOh I almost forgot to tell you. I picked up a bottle of Knob Creek 12 year. Found it at Costco of all places. Sometimes things show up in places you would least expect.\n\n[GREG: your tasting notes - nose, taste, finish - in your words. Or delete if you haven't opened it yet.]\n\nThat's been the theme of my week. Every AI Success Pattern is now a free skill for Claude, ChatGPT, Gemini or Copilot. #AI #AISuccessPatterns\n\nNo new tool to learn. The pattern shows up in the AI you already use, and you ask for it by name.\n\nThat's the part I like.\n\nStart with the free starter pack - five patterns, ready to load. Check out aisuccesspatterns.com #ThirstyThursday #Bourbon\n\n## First comment\nFree starter pack: aisuccesspatterns.com/starter-pack/\n---\n\n**Image prompt (photo-realistic, no logos):**\n\n> Photo-realistic image, 16:9. A man in his 50s in a business-casual quarter-zip sweater stands in the aisle of a big warehouse store, a loaded shopping cart beside him, holding up a single bottle of amber bourbon with a plain cream label and looking at it with a pleased, slightly surprised half-smile. Behind him, out of focus, tall shelves stacked with bulk paper towels and snacks - the last place you'd expect to find a good bottle. Warm light, soft shadows, a calm, real expression. No logos, no brand names, no store signs, no readable text.",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "notes",
+   "text": "Tasting notes",
+   "choices": [
+    "In the note",
+    "Delete the line"
+   ]
+  },
+  {
+   "id": "image",
+   "text": "Image prompt",
+   "choices": [
+    "Approve",
+    "Change - see note",
+    "I'll use my own image"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "status": "open"
+}

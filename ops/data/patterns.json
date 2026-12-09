@@ -151,7 +151,7 @@
     "level": "Leadership",
     "redTeam": "Done",
     "record": "records/automate-the-invisible-team-2026-12-07.md (ops)",
-    "nextStep": "Give Back the Good Work folds in as a new section (Greg, Dec 7). Team review ran Mon Dec 7 night (Gary Lindqvist adv., Renee Calloway, Dr. Amara Bello, Jess Whitfield) - 15 items on the form; draft 2 of the section only from what Greg accepts",
+    "nextStep": "Give back the good work section DROPPED Dec 8 (Greg: an HR issue - leave it out of the pattern and the library). Page unchanged",
     "queue": "",
     "useThisPattern": "Yes"
   },
@@ -314,12 +314,12 @@
   {
     "id": "CS-14",
     "pattern": "Give Back the Good Work",
-    "status": "Folded",
+    "status": "Dropped",
     "category": "Agentic",
     "level": "",
     "redTeam": "Confirmed: Gary Lindqvist adv., Renee Calloway, Dr. Amara Bello, Jess Whitfield - runs on a draft only",
     "record": "records/automate-the-invisible-give-back-2026-12-07.md (ops)",
-    "nextStep": "Folded into Automate the Invisible (Greg, Dec 7: \"it is the back half of automate\"). Off Coming soon on branch drop-give-back-the-good-work (waits for publish). Team review ran on the new section Mon Dec 7 night",
+    "nextStep": "DROPPED Dec 8 (Greg: \"leave it out of Automate the Invisible and leave it out of the pattern library as an HR issue\"). Off Coming soon on branch drop-give-back-the-good-work (waits for publish)",
     "queue": "",
     "useThisPattern": ""
   },
@@ -520,22 +520,22 @@
     "pattern": "Celebrate the Win",
     "status": "In Review",
     "category": "In the chat",
-    "level": "",
+    "level": "Foundation (proposed)",
     "redTeam": "Ran Nov 19 night on the plain-language rewrite (Walt Brennan adv., Tasha Greene, Renee Calloway, Marcus Lee, Priya Natarajan) - 19 changes + 1 synthesized line to Greg",
     "record": "records/celebrate-the-win-rewrite-2026-11-19.md (ops); team run records/red-team-celebrate-the-win-2026-11-19.md",
-    "nextStep": "Page published Nov 23. \"Use this pattern\" prompt rewritten to match it (overnight-2026-11-23) - Publish / Hold on the form (2026-11-23-celebrate)",
+    "nextStep": "Library move staged Tue Dec 8 night on overnight-2026-12-08 (skill in the library pack, 4 tools) - Publish / Hold, level and image on the form (2026-12-08-celebrate)",
     "queue": "",
     "useThisPattern": "Not yet"
   },
   {
     "id": "CS-HD",
-    "pattern": "The hidden decisions",
+    "pattern": "Rollout is not transformation (was The hidden decisions)",
     "status": "Started",
     "category": "",
     "level": "",
     "redTeam": "Ran Sun Dec 6 night: Carmen Ruiz adv., Renee Calloway, Marcus Bell, Priya Raman - 15 items",
-    "record": "records/hidden-decisions-team-2026-12-06.md (ops); draft 1 public-safe copy records/hidden-decisions-draft-1-2026-12-03.md",
-    "nextStep": "All 15 team items accepted Dec 7 (central idea: rollout is not transformation). Draft 2 Mon Dec 7 night (records/hidden-decisions-draft-2-2026-12-07.md) - Greg reviews on the form (2026-12-07-hidden); 4 [GREG] spots; finance bubble needs a practitioner",
+    "record": "records/hidden-decisions-draft-3-2026-12-08.md (ops); team review records/hidden-decisions-team-2026-12-06.md",
+    "nextStep": "Draft 3 Tue Dec 8 night (Greg's 4 answers, new name) - form 2026-12-08-hidden: finance read and what it becomes",
     "queue": "",
     "useThisPattern": ""
   }

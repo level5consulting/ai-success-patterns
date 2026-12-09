@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-08-learning",
+ "order": 2026120814,
+ "night": "Tuesday, December 8",
+ "title": "Learning - 15 minutes",
+ "link": "https://academy.claude.com/courses/building-effective-human-agent-teams",
+ "linkLabel": "Open the course (Claude Academy)",
+ "summary": "**Today: Building effective human-agent teams, part 2 - the first 15 minutes.** Part 1 is marked done in the Learning Tracker (Dec 8). Part 2 finishes the course.\n\nYou said part 1's second half took 5 minutes. If this one goes quickly too, keep going to the end of the course and say so in the note.\n\n**Stop at 15 minutes.** Put where you stopped in the note. After this course: the Gemini track joins the rotation (Google Workspace with Gemini: Foundations, two 15-minute cards).\n\nLink is the course page from the Learning Tracker; not re-opened tonight (no web at night).",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "status": "open"
+}
