@@ -10,7 +10,7 @@ description: "Writes content that sounds like you - posts, proposals, reports, p
 This skill runs in three phases. Do not skip or merge them.
 
 **Phase 1 - Confirm context:** Establish what is being made and for whom.
-**Phase 2 - Propose the interviewer:** Invent a specific persona and confirm.
+**Phase 2 - Propose the interviewer:** Invent an expert in the field and confirm.
 **Phase 3 - Run the interview, then draft.**
 
 ---
