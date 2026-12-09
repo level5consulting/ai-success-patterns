@@ -769,3 +769,8 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 
 ## Agents vs The Night Shift - talk or post idea (Greg, Dec 9, 2026)
 - From Greg's Copilot discussion (records/night-shift-agents-copilot-handoff-2026-12-09.md). The pattern page needs no edit (already technology-independent). Pattern / Agent / Automation is a teaching idea for a session, talk or post. The Copilot phrasings are NOT Greg's words - "those are not my words. those are close. don't add them to the techniques file."
+
+## Test result: field-expert interviewer (Greg, Dec 9, 2026)
+- Lens interview restarted with Dr. Renata Okafor (organizational psychologist), opening from Greg's own lines. Greg: "I like what we built. It is better than what we did with Hal."
+- Skill change still NOT made - Greg decides (candidate: Phase 2 invents a field expert; Phase 3 opens from the user's own words on record).
+- Lens next (Greg): "There are lots more ways this can go and we prbabaly need to think about the direction Kent talked about and have an interview on each one". Kent's needs (records/lens-of-human-needs.md): Dec 5 - productivity, flow, trust, dignity, the satisfaction of actually doing the work; Dec 7 - joy, beauty, connection, purpose, belonging. Today's interview covered pride in the work (grading). One interview per need.
