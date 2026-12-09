@@ -757,3 +757,8 @@ Greg: draft 1 only expanded note taking. The facilitator should own the invisibl
 - Greg's adjustment: "When this worked really well I was having conversations with experts in teh field I was trying to writer for. Maybe that is the adjustment we need to make."
 - Candidate change to the skill (not decided): Phase 2 invents an expert in the field the content is for, not a character with a backstory; Phase 3 starts from Greg's own lines and stories already on record and goes deeper.
 - Lens of human needs interview paused Dec 8 after question 4 (Hal's question 3 dropped - Greg: separate topic).
+
+## Cheat sheets as an anti-pattern (Greg, Dec 9, 2026) - NOT URGENT
+- Greg: "I am still seeing these. We need to figure out a way to use thes as an anti-pattern" / "It is not urgent and I want to have more examples"
+- Collecting examples privately (customers repo sources/anti-pattern-cheat-sheets/). Never name or show them publicly.
+- When there are enough: LLM interview (expert interviewer), then Assemble the Team. After the Lens interview test.
