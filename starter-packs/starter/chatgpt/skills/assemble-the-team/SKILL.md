@@ -29,6 +29,8 @@ Once context is confirmed, invent 3-5 personas suited to the specific work at ha
 
 **The adversarial voice is mandatory.** Every team must include one persona whose job is to be skeptical of the entire premise  -  not just the details, but whether the work is solving the right problem, making the right argument, or heading in the right direction. This is the most important voice in the room. Give them a specific name and a specific reason to be skeptical of this particular work. Do not make them generically contrarian  -  make them credibly, specifically difficult. If you find yourself assembling a team without this voice, stop and add it before presenting.
 
+At least one voice on every team must be a real expert in the field the work is about, and the adversarial voice pushes from expertise, not just attitude.
+
 The roles are not fixed. Do not default to the four illustrative roles from the pattern page. Derive the right voices from the context. The user is always The Human  -  never instantiate that as an AI voice.
 
 Check the proposed team before presenting it: are the voices genuinely distinct, or do two of them basically agree with different vocabularies? If so, collapse or replace before presenting. False confidence from a room that agrees is worse than no room at all.
