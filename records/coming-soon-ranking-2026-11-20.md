@@ -60,7 +60,8 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 | Tue Dec 1 | Give Back the Good Work - STARTED Dec 1: prep only (records/give-back-the-good-work-prep-2026-12-01.md) - frame, interviewer Tom Reyes, team proposed (form 2026-12-01-giveback). Same night: Picture the Idea First draft 2, Think Together team review (14 changes) |
 | Wed Dec 2 | (no start - Greg, Dec 2 schedule card: next start waits until Think Together reaches In Review) |
 | Thu Dec 3 | Build for the Room - STARTED Dec 3: prep only (records/build-for-the-room-prep-2026-12-03.md) - frame, interviewer Carla Mendes, team proposed (form 2026-12-03-room); interview day for Greg to pick (proposed Wed Dec 9, 4 PM). First question: its own pattern or fold into Ghost in the Workflow |
-| Next | The Intelligence Layer - starts when the next pattern in flight reaches In Review (same pace rule, unless Greg changes it) |
+| Wed Dec 9 | The Intelligence Layer - STARTED Dec 9: interview + draft 1 + product check in chat (records/intelligence-layer-interview-2026-12-09.md, interviewer Raj Venkataraman, field expert); team review that night (records/intelligence-layer-team-2026-12-09.md, confirmed team, 18 changes to Greg on form 2026-12-09-intel) |
+| Next | Signal vs. Noise - starts when The Intelligence Layer reaches In Review or is dropped (pace rule) |
 | Sun Dec 6 onward | Signal vs. Noise, The Model Velocity Excuse, The Commodity Assumption, then Serendipity Is Not a Plan and The Observability Trap (Speed Is Not a Value Statement folded into Time Saved Is Not a Measure), then Draw the Number / Design the Visual (last) |
 
 - 2026-11-29: Picture the Idea First started (prep only; no draft before Greg's Monday 4 PM interview). Bottom-three question asked on the form (2026-11-29-bottom3).
