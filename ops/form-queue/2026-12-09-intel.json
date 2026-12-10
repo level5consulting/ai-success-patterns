@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-09-intel",
+ "order": 2026120911,
+ "title": "The Intelligence Layer - team review (18 changes)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/intelligence-layer-team-2026-12-09.md",
+ "linkLabel": "Open the team review (file)",
+ "summary": "**Assemble the Team on The Intelligence Layer** - your confirmed team (Dec 9 chat: \"they look good\"), new skill version: two real experts, the adversarial voice pushes from expertise.\n\n- **Victor Hale (adversarial)** - CIO who standardized on one AI vendor on purpose: the answer to sprawl shouldn't be another layer; the opening story is one person's image loop; the page needs a Monday move or it's a prediction.\n- **Priya Nandakumar (integration architect)** - \"not just middleware\" is right; \"self aware\" isn't buildable yet - a short record per AI tool is; your PPM / MS Project story teaches \"the layer stores nothing inside the tools\"; handoffs and outages are missing.\n- **Renee Calloway (who carries this?)** - the copy, run, save, load, redo loop comes off her plate; she needs to see which AI did which part, and someone has to keep the tool records current.\n- **Dr. Lena Ostrowski (AI governance)** - every route is a data-sharing decision; people set where data may go, a named owner, and the Models Are Not Good at Everything string.\n\nEach item below is one change, persona in brackets, no recommendations. Decide them one at a time. Nothing changed in the draft; no draft 2 until you decide.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Name the other path on the page - standardize on fewer AIs, say no, turn vendor AIs off - and say when that's the better answer (Victor Hale)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Open with a story sized for a director's organization, not only Greg's Claude-to-ChatGPT image loop (Victor Hale)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Add what a leader can do on Monday with no new product - or the page reads as a prediction, not a pattern (Victor Hale)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Say plainly that nothing sold today does this for business users across vendors; frame it as a design to grow into (Victor Hale)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Add one sentence on how this differs from middleware: middleware moves data on fixed contracts; this routes a request to the right AI, and that choice changes as the tools change (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Replace \"self aware and learning about its end points\" with what's buildable now: a short record per AI tool (good at, cost, data allowed, how to call it), the dispatcher reads them and logs why it picked, a person or a check updates them (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Say where the line is today: the dispatcher doesn't rewrite its own routing on its own (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Use the PPM / MS Project story to teach a specific rule: the layer keeps its own record and stores nothing inside the tools - link The Chat Is Not Your Memory (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Add the handoff rule: work passed between AIs carries the briefing, not just the file (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Add what happens when the right AI is down or changed overnight: fall back or stop and tell the person - never silently pick the next best (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Name what comes off the business user's plate - the copy, run, save, load, redo loop - in words a coordinator would forward to her boss (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. The dispatcher shows which AI did which part of every result, so the person can check it (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Say who onboards the dispatcher and who updates it when vendor AI number sixteen arrives - link Ghost in the Workflow (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Promise the user talks in plain words and doesn't need to know which AI is which (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. State that routing is a data-sharing decision; people set the where-data-may-go rules before it runs, as part of onboarding - link Onboard, Don't Program (Dr. Lena Ostrowski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c16",
+   "text": "16. Name an owner for the dispatcher's routing decisions - tracking by The AI Operations Manager isn't owning (Dr. Lena Ostrowski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c17",
+   "text": "17. Make the string with Models Are Not Good at Everything explicit: the dispatcher is where weak-spot work gets routed to the right fix (Dr. Lena Ostrowski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c18",
+   "text": "18. Keep product names off the public page, or mark them as examples as of a date (Dr. Lena Ostrowski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Wednesday, December 9",
+ "status": "open"
+}

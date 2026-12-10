@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-09-packs",
+ "order": 2026120912,
+ "title": "HubSpot pack files - replace all 8 zips (Thu Dec 10)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-09/records/hubspot-packs-2026-12-10/README.md",
+ "linkLabel": "Open what changed (file)",
+ "summary": "**First weekly HubSpot file update (Thursday). Replace all 8** - every pack changed this week.\n\n**What changed:**\n- **Starter pack** (all four tools): six-choice Start Here and the tester wording fixes; Avoid AI Slop's interviewer is now an expert in the field and opens from your own words; Assemble the Team now needs at least one real expert and an adversarial voice that pushes from expertise.\n- **Library pack** (all four tools): The Expertise Bridge and Celebrate the Win added - **17 skills** (Celebrate the Win published Dec 9).\n\n**Direct downloads** (one click each):\n- [Starter pack - Claude](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-Claude.zip) - 6 skills\n- [Starter pack - ChatGPT](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-ChatGPT.zip) - 6 skills\n- [Starter pack - Gemini](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-Gemini.zip) - 6 skills\n- [Starter pack - Copilot](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-Copilot.zip) - 6 skills\n- [Library pack - Claude](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-Claude.zip) - 17 skills\n- [Library pack - ChatGPT](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-ChatGPT.zip) - 17 skills\n- [Library pack - Gemini](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-Gemini.zip) - 17 skills\n- [Library pack - Copilot](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-Copilot.zip) - 17 skills\n\nBuilt tonight from main - each zip holds that pack's README, skills and the per-skill zips, the same as the starter-packs folders. Zip check passed: every SKILL.md matches the repo; no em dashes, no PMO wording. My file names - if your HubSpot files have other names, keep yours and replace the contents. These GitHub links are for your swap only (never on the site). Links work once tonight's push finishes.",
+ "questions": [
+  {
+   "id": "swap",
+   "text": "HubSpot files",
+   "choices": [
+    "Replaced all 8",
+    "Some - see note",
+    "Not yet"
+   ]
+  },
+  {
+   "id": "emails",
+   "text": "Form emails still link the right files",
+   "choices": [
+    "Yes",
+    "Fix - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Wednesday, December 9",
+ "status": "open"
+}

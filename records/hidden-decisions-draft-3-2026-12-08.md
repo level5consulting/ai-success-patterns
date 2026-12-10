@@ -2,6 +2,12 @@
 
 Public-safe copy - no employer name ("a former employer"). Draft 2 (records/hidden-decisions-draft-2-2026-12-07.md) plus Greg's answers on form 2026-12-07-hidden (Dec 8): draft "Reads right"; [Synthesized] lines "Keep them all"; name **Rollout is not transformation**; the four [GREG] spots answered below in his words (quoted exactly, spelling fixed only). Nothing else changed. [Synthesized] flags stay so Greg can still see what the run wrote. Techniques file read first (private repo, reachable tonight).
 
+## Greg's decisions on draft 3 (form 2026-12-08-hidden, Wed Dec 9)
+- "A peer or leader" = a finance peer or leader: **Yes** (the [Synthesized] reading is confirmed).
+- What it becomes: **A talk** (not a pattern). It does not join the pattern line or the Coming soon list; no frame, interviewer or team prep for a pattern page.
+- Draft 3: **Reads right** - no text changes, so no draft 4.
+- Next: it waits for a talk slot (talks/speaking-venues.md and talks/ore-is-not-gold-abstract.md in the project are where talks live) - Greg picks when.
+
 ## What changed from draft 2
 - Name: Rollout is not transformation (was The hidden decisions).
 - Owner of the readiness decision: Greg - "There needs to be a change and adoption team that owns this readiness function".

@@ -1,193 +1,202 @@
 [
-  {
-    "date": "2026-11-05",
-    "finished": "8:17 AM CT",
-    "started": "7:46 AM CT",
-    "items": 11,
-    "questions": 33,
-    "open": 0,
-    "notes": "From form timestamps; Greg said about 8:18 in chat. One answer deferred by note: Featured post, Friday."
-  },
-  {
-    "date": "2026-11-06",
-    "started": "7:50 AM CT",
-    "finished": "8:26 AM CT",
-    "items": 15,
-    "open": 0,
-    "notes": "From form timestamps (first save 13:50 UTC, submit 14:26 UTC). Do now: bourbon changes, Copilot README, Featured alternatives, 4 publishes (done 8:3x). Confirmed Nov 8 from the form: 15 items, none open."
-  },
-  {
-    "date": "2026-11-09",
-    "started": "8:05 AM CT",
-    "finished": "8:21 AM CT",
-    "items": 9,
-    "open": 0,
-    "notes": "Form timestamps. Do now: botwatch + guide PDF published, Taco Ep 3 three judges, Session 3 slides link, BOGO held for images. Confirmed by the Monday night run from the form."
-  },
-  {
-    "date": "2026-11-10",
-    "started": "8:07 AM CT",
-    "finished": "8:36 AM CT",
-    "items": 6,
-    "open": 0,
-    "notes": "Form timestamps. Do now: breadcrumb + Half-Day typo published 8:4x. Video held (Later). Confirmed by the Tuesday night run from the form: 6 items, 45 questions, none open."
-  },
-  {
-    "date": "2026-11-11",
-    "started": "8:13 AM CT",
-    "finished": "8:27 AM CT",
-    "items": 10,
-    "open": 0,
-    "notes": "Do now published 8:4x: AI Friction (with Greg's image), Context->When to use it, home plain language + Start here without numbers, Conversational->In the chat, Prepare for the Night Shift page."
-  },
-  {
-    "date": "2026-11-12",
-    "started": "7:50 AM CT",
-    "finished": "8:37 AM CT",
-    "items": 15,
-    "open": 0,
-    "notes": "98 answers - the heaviest morning so far (board bio 21, rant 15). Do now in chat after: AOM + Ghost drill and Results page published; Services post replaced the rant."
-  },
-  {
-    "date": "2026-11-13",
-    "started": "8:21 AM CT",
-    "finished": "9:12 AM CT",
-    "items": 11,
-    "open": 0,
-    "notes": "87 answers (facilitator 21, session4 23). Do now in chat after: ChatGPT add-on README published; Bourbon Friday clean copy. Board items held to Monday."
-  },
-  {
-    "date": "2026-11-16",
-    "started": "11:56 AM CT",
-    "finished": "12:21 PM CT",
-    "items": 7,
-    "open": 0,
-    "notes": "21 answers. Later than usual - family emergency. Do now in chat after: Models Are Not Good at Everything and Avoid the Naughty List published with Greg's photo-realistic images; image rules record; Session 4 moved to Dec 1."
-  },
-  {
-    "date": "2026-11-17",
-    "started": "11:27 AM CT",
-    "finished": "11:39 AM CT",
-    "items": 7,
-    "questions": 26,
-    "open": 0,
-    "notes": "Form timestamps (first save 17:27 UTC, last answer 17:39 UTC). Items 2026-11-16-* posted Tue morning in chat. All Tonight: publish Compressed Apprenticeship and value lines, Facilitator In Review page, Ghost rewrites, fables kept, reveal kept, learning dates OK."
-  },
-  {
-    "date": "2026-11-18",
-    "started": "8:37 AM CT",
-    "finished": "8:48 AM CT",
-    "items": 4,
-    "questions": 11,
-    "open": 0,
-    "notes": "Form timestamps (first save 14:37 UTC, last answer 14:48 UTC). Night Shift items 2026-11-17-* only. Publish: value lines (19 pages + 4 fixes), Facilitator In Review (no image); deck sentence Yes; rant: eye chart this week (finished in chat)."
-  },
-  {
-    "date": "2026-11-19",
-    "started": "10:05 AM CT",
-    "finished": "10:19 AM CT",
-    "items": 8,
-    "questions": 21,
-    "open": 0,
-    "notes": "Form timestamps (first save 16:05 UTC, last answer 16:19 UTC). Items 2026-11-18-*. Do now in chat: rant post, comment record publish, celebrate (built in chat), value worksheet idea. Tonight: bourbon (Louisville, no bourbon), carries team + standing seat, handout (meeting moved to Tue Nov 24; printed). Story answered (private)."
-  },
-  {
-    "date": "2026-11-20",
-    "started": "10:19 AM CT",
-    "finished": "10:38 AM CT",
-    "items": 6,
-    "questions": 55,
-    "open": 1,
-    "notes": "Form timestamps (first save 16:19 UTC, last answer 16:38 UTC). Items 2026-11-19-*: bourbon (use as is, Do now), carries 17, celebrate 21, valuelink Yes, weekplan, agents. Open: story card (unanswered)."
-  },
-  {
-    "date": "2026-11-23",
-    "started": "9:40 AM CT",
-    "finished": "10:00 AM CT",
-    "items": 20,
-    "questions": 67,
-    "open": 0,
-    "notes": "Form timestamps (first save 15:40 UTC, last answer 16:00 UTC). Items 2026-11-19-* and 2026-11-22-* (both weekends' items, after the 200-item fix). 5 Night Shift items, the rest marketing helper. carries Publish + review-time line public Yes; valuelink and celebrate Publish (done in chat); celebrate prompt rewrite Yes - tonight (done Nov 23 night); drawnumber at 4 PM in chat; story Skip today. The marketing helper's two 2026-11-23-mkt-* items are still open."
-  },
-  {
-    "date": "2026-11-24",
-    "started": "9:31 AM CT",
-    "finished": "9:55 AM CT",
-    "items": 7,
-    "questions": 38,
-    "open": 0,
-    "notes": "Form timestamps (first save 15:31 UTC, last answer 15:55 UTC). Items 2026-11-23-*: visual (20 answers - moved to last priority, no draft 2), rename Change (keep old name), celebrate Publish (done in chat), delta team Confirm as is + interview at 4 PM, story answered; 2 marketing helper items."
-  },
-  {
-    "date": "2026-11-25",
-    "started": "10:01 AM CT",
-    "finished": "10:12 AM CT",
-    "items": 5,
-    "questions": 35,
-    "open": 0,
-    "notes": "Form timestamps (first save 16:01 UTC, last answer 16:12 UTC). Items 2026-11-24-*: timesaved (all 18 decided, c1 and c4 with notes; Leadership, Governance; keep generic), rename Publish (done in chat), story - removed 'a customer surprise', card lists all open questions (max 3); 2 marketing helper items."
-  },
-  {
-    "date": "2026-11-30",
-    "started": "7:43 AM CT",
-    "finished": "9:54 AM CT",
-    "items": 10,
-    "questions": 32,
-    "open": 0,
-    "notes": "Form timestamps (first save 13:43 UTC, last answer 15:54 UTC). Items 2026-11-29-*: session4 Yes/Yes (done in chat), taco Use as is, picture all confirmed (interview 4 PM), bottom3 Keep / fold Speed / Keep, story answered; 5 marketing helper items. Long window - first save to last answer about 2 hours."
-  },
-  {
-    "date": "2026-12-01",
-    "started": "10:26 AM CT",
-    "finished": "10:52 AM CT",
-    "items": 11,
-    "questions": 56,
-    "open": 0,
-    "notes": "Form timestamps (first save 16:26 UTC, last answer 16:52 UTC). Items 2026-11-30-*: library-stream Publish (done in chat), library-facilitator Hold until Wed (own image), speed Publish (done in chat), picture 16 decided (3 with notes + drawings note), think all confirmed (interview 4 PM), story answered and saved in chat; plain-night 8 accepted (n1 with edits); 4 marketing helper items."
-  },
-  {
-    "date": "2026-12-02",
-    "started": "11:13 AM CT",
-    "finished": "11:26 AM CT",
-    "items": 14,
-    "questions": 68,
-    "open": 0,
-    "notes": "Form timestamps (first save 17:13 UTC, last answer 17:26 UTC). Items 2026-12-01-*: picture Build the In Review page + both drawings (published in chat), think all rejected but c2 (re-interview with Doug at 4 PM), plain-night Publish (done in chat), plain-guide all rejected (redo packs and Use this pattern), giveback move back a day + schedule request, thirsty blend in note, story skipped; 7 marketing helper items."
-  },
-  {
-    "date": "2026-12-03",
-    "started": "8:27 AM CT",
-    "finished": "9:09 AM CT",
-    "items": 13,
-    "questions": 65,
-    "open": 0,
-    "notes": "Form timestamps (first save 14:27 UTC, last answer 15:09 UTC). Items 2026-12-02-*: think all 14 accepted (c4 with note) + S1-S5 confirmed, Draft 3 then In Review (done in chat); thirsty label line deleted, ready to post (posted); fable use as is, comment keep, image use it (then Greg sent his own storybook image); schedule - board delayed to mid December, next start when Think Together reaches In Review; story answered in note (waits for a chat save); 8 marketing helper items."
-  },
-  {
-    "date": "2026-12-05",
-    "started": "8:05 AM CT",
-    "finished": "9:16 AM CT",
-    "items": 15,
-    "questions": 77,
-    "open": 0,
-    "notes": "Saturday (Greg was out Fri). Form timestamps (first save 14:05 UTC, last answer 15:16 UTC). Items 2026-12-03-*: home page - drop the idea; hidden decisions - run it Sunday night (public-safe copy); fable posted Sat; room confirmed, interview Monday; week plan approved; agent feedback; story skipped; 8 marketing helper items. Applied in chat Sat 9:33 AM."
-  },
-  {
-    "date": "2026-12-07",
-    "started": "6:53 AM CT",
-    "finished": "8:18 AM CT",
-    "items": 14,
-    "questions": 82,
-    "open": 0,
-    "notes": "Form timestamps (first save 12:53 UTC, last answer 14:18 UTC). Items 2026-12-06-*: session5 17 decisions (applied in chat, draft 3); hidden all 15 accepted (c1 note 'roll out is not transformation') - draft 2 tonight; bridge publish in chat with the image (done); taco use as is, [GREG] spot deleted - clean copy tonight; learning note only (stopped at practical-ways-to-get-started, human-agent teams question); story Idiocracy thought (saved in chat as #41); 8 marketing helper items."
-  },
-  {
-    "date": "2026-12-08",
-    "started": "9:24 AM CT",
-    "finished": "10:06 AM CT",
-    "items": 13,
-    "questions": 65,
-    "open": 0,
-    "notes": "Form timestamps (first save 15:24 UTC, last answer 16:06 UTC). Items 2026-12-07-*: automate - all accepts made moot, Give Back dropped entirely (HR issue); hidden - reads right, 4 [GREG] answers, name Rollout is not transformation (draft 3 tonight); taco - posted later in the day; lens Q1-2 answered, Q3 dropped, interview paused; learning Done (5 minutes); story skipped; private repo - fixed in chat (task recreated); 6 marketing helper items (handled in chat). Later start than usual (9:24 AM)."
-  }
+ {
+  "date": "2026-11-05",
+  "finished": "8:17 AM CT",
+  "started": "7:46 AM CT",
+  "items": 11,
+  "questions": 33,
+  "open": 0,
+  "notes": "From form timestamps; Greg said about 8:18 in chat. One answer deferred by note: Featured post, Friday."
+ },
+ {
+  "date": "2026-11-06",
+  "started": "7:50 AM CT",
+  "finished": "8:26 AM CT",
+  "items": 15,
+  "open": 0,
+  "notes": "From form timestamps (first save 13:50 UTC, submit 14:26 UTC). Do now: bourbon changes, Copilot README, Featured alternatives, 4 publishes (done 8:3x). Confirmed Nov 8 from the form: 15 items, none open."
+ },
+ {
+  "date": "2026-11-09",
+  "started": "8:05 AM CT",
+  "finished": "8:21 AM CT",
+  "items": 9,
+  "open": 0,
+  "notes": "Form timestamps. Do now: botwatch + guide PDF published, Taco Ep 3 three judges, Session 3 slides link, BOGO held for images. Confirmed by the Monday night run from the form."
+ },
+ {
+  "date": "2026-11-10",
+  "started": "8:07 AM CT",
+  "finished": "8:36 AM CT",
+  "items": 6,
+  "open": 0,
+  "notes": "Form timestamps. Do now: breadcrumb + Half-Day typo published 8:4x. Video held (Later). Confirmed by the Tuesday night run from the form: 6 items, 45 questions, none open."
+ },
+ {
+  "date": "2026-11-11",
+  "started": "8:13 AM CT",
+  "finished": "8:27 AM CT",
+  "items": 10,
+  "open": 0,
+  "notes": "Do now published 8:4x: AI Friction (with Greg's image), Context->When to use it, home plain language + Start here without numbers, Conversational->In the chat, Prepare for the Night Shift page."
+ },
+ {
+  "date": "2026-11-12",
+  "started": "7:50 AM CT",
+  "finished": "8:37 AM CT",
+  "items": 15,
+  "open": 0,
+  "notes": "98 answers - the heaviest morning so far (board bio 21, rant 15). Do now in chat after: AOM + Ghost drill and Results page published; Services post replaced the rant."
+ },
+ {
+  "date": "2026-11-13",
+  "started": "8:21 AM CT",
+  "finished": "9:12 AM CT",
+  "items": 11,
+  "open": 0,
+  "notes": "87 answers (facilitator 21, session4 23). Do now in chat after: ChatGPT add-on README published; Bourbon Friday clean copy. Board items held to Monday."
+ },
+ {
+  "date": "2026-11-16",
+  "started": "11:56 AM CT",
+  "finished": "12:21 PM CT",
+  "items": 7,
+  "open": 0,
+  "notes": "21 answers. Later than usual - family emergency. Do now in chat after: Models Are Not Good at Everything and Avoid the Naughty List published with Greg's photo-realistic images; image rules record; Session 4 moved to Dec 1."
+ },
+ {
+  "date": "2026-11-17",
+  "started": "11:27 AM CT",
+  "finished": "11:39 AM CT",
+  "items": 7,
+  "questions": 26,
+  "open": 0,
+  "notes": "Form timestamps (first save 17:27 UTC, last answer 17:39 UTC). Items 2026-11-16-* posted Tue morning in chat. All Tonight: publish Compressed Apprenticeship and value lines, Facilitator In Review page, Ghost rewrites, fables kept, reveal kept, learning dates OK."
+ },
+ {
+  "date": "2026-11-18",
+  "started": "8:37 AM CT",
+  "finished": "8:48 AM CT",
+  "items": 4,
+  "questions": 11,
+  "open": 0,
+  "notes": "Form timestamps (first save 14:37 UTC, last answer 14:48 UTC). Night Shift items 2026-11-17-* only. Publish: value lines (19 pages + 4 fixes), Facilitator In Review (no image); deck sentence Yes; rant: eye chart this week (finished in chat)."
+ },
+ {
+  "date": "2026-11-19",
+  "started": "10:05 AM CT",
+  "finished": "10:19 AM CT",
+  "items": 8,
+  "questions": 21,
+  "open": 0,
+  "notes": "Form timestamps (first save 16:05 UTC, last answer 16:19 UTC). Items 2026-11-18-*. Do now in chat: rant post, comment record publish, celebrate (built in chat), value worksheet idea. Tonight: bourbon (Louisville, no bourbon), carries team + standing seat, handout (meeting moved to Tue Nov 24; printed). Story answered (private)."
+ },
+ {
+  "date": "2026-11-20",
+  "started": "10:19 AM CT",
+  "finished": "10:38 AM CT",
+  "items": 6,
+  "questions": 55,
+  "open": 1,
+  "notes": "Form timestamps (first save 16:19 UTC, last answer 16:38 UTC). Items 2026-11-19-*: bourbon (use as is, Do now), carries 17, celebrate 21, valuelink Yes, weekplan, agents. Open: story card (unanswered)."
+ },
+ {
+  "date": "2026-11-23",
+  "started": "9:40 AM CT",
+  "finished": "10:00 AM CT",
+  "items": 20,
+  "questions": 67,
+  "open": 0,
+  "notes": "Form timestamps (first save 15:40 UTC, last answer 16:00 UTC). Items 2026-11-19-* and 2026-11-22-* (both weekends' items, after the 200-item fix). 5 Night Shift items, the rest marketing helper. carries Publish + review-time line public Yes; valuelink and celebrate Publish (done in chat); celebrate prompt rewrite Yes - tonight (done Nov 23 night); drawnumber at 4 PM in chat; story Skip today. The marketing helper's two 2026-11-23-mkt-* items are still open."
+ },
+ {
+  "date": "2026-11-24",
+  "started": "9:31 AM CT",
+  "finished": "9:55 AM CT",
+  "items": 7,
+  "questions": 38,
+  "open": 0,
+  "notes": "Form timestamps (first save 15:31 UTC, last answer 15:55 UTC). Items 2026-11-23-*: visual (20 answers - moved to last priority, no draft 2), rename Change (keep old name), celebrate Publish (done in chat), delta team Confirm as is + interview at 4 PM, story answered; 2 marketing helper items."
+ },
+ {
+  "date": "2026-11-25",
+  "started": "10:01 AM CT",
+  "finished": "10:12 AM CT",
+  "items": 5,
+  "questions": 35,
+  "open": 0,
+  "notes": "Form timestamps (first save 16:01 UTC, last answer 16:12 UTC). Items 2026-11-24-*: timesaved (all 18 decided, c1 and c4 with notes; Leadership, Governance; keep generic), rename Publish (done in chat), story - removed 'a customer surprise', card lists all open questions (max 3); 2 marketing helper items."
+ },
+ {
+  "date": "2026-11-30",
+  "started": "7:43 AM CT",
+  "finished": "9:54 AM CT",
+  "items": 10,
+  "questions": 32,
+  "open": 0,
+  "notes": "Form timestamps (first save 13:43 UTC, last answer 15:54 UTC). Items 2026-11-29-*: session4 Yes/Yes (done in chat), taco Use as is, picture all confirmed (interview 4 PM), bottom3 Keep / fold Speed / Keep, story answered; 5 marketing helper items. Long window - first save to last answer about 2 hours."
+ },
+ {
+  "date": "2026-12-01",
+  "started": "10:26 AM CT",
+  "finished": "10:52 AM CT",
+  "items": 11,
+  "questions": 56,
+  "open": 0,
+  "notes": "Form timestamps (first save 16:26 UTC, last answer 16:52 UTC). Items 2026-11-30-*: library-stream Publish (done in chat), library-facilitator Hold until Wed (own image), speed Publish (done in chat), picture 16 decided (3 with notes + drawings note), think all confirmed (interview 4 PM), story answered and saved in chat; plain-night 8 accepted (n1 with edits); 4 marketing helper items."
+ },
+ {
+  "date": "2026-12-02",
+  "started": "11:13 AM CT",
+  "finished": "11:26 AM CT",
+  "items": 14,
+  "questions": 68,
+  "open": 0,
+  "notes": "Form timestamps (first save 17:13 UTC, last answer 17:26 UTC). Items 2026-12-01-*: picture Build the In Review page + both drawings (published in chat), think all rejected but c2 (re-interview with Doug at 4 PM), plain-night Publish (done in chat), plain-guide all rejected (redo packs and Use this pattern), giveback move back a day + schedule request, thirsty blend in note, story skipped; 7 marketing helper items."
+ },
+ {
+  "date": "2026-12-03",
+  "started": "8:27 AM CT",
+  "finished": "9:09 AM CT",
+  "items": 13,
+  "questions": 65,
+  "open": 0,
+  "notes": "Form timestamps (first save 14:27 UTC, last answer 15:09 UTC). Items 2026-12-02-*: think all 14 accepted (c4 with note) + S1-S5 confirmed, Draft 3 then In Review (done in chat); thirsty label line deleted, ready to post (posted); fable use as is, comment keep, image use it (then Greg sent his own storybook image); schedule - board delayed to mid December, next start when Think Together reaches In Review; story answered in note (waits for a chat save); 8 marketing helper items."
+ },
+ {
+  "date": "2026-12-05",
+  "started": "8:05 AM CT",
+  "finished": "9:16 AM CT",
+  "items": 15,
+  "questions": 77,
+  "open": 0,
+  "notes": "Saturday (Greg was out Fri). Form timestamps (first save 14:05 UTC, last answer 15:16 UTC). Items 2026-12-03-*: home page - drop the idea; hidden decisions - run it Sunday night (public-safe copy); fable posted Sat; room confirmed, interview Monday; week plan approved; agent feedback; story skipped; 8 marketing helper items. Applied in chat Sat 9:33 AM."
+ },
+ {
+  "date": "2026-12-07",
+  "started": "6:53 AM CT",
+  "finished": "8:18 AM CT",
+  "items": 14,
+  "questions": 82,
+  "open": 0,
+  "notes": "Form timestamps (first save 12:53 UTC, last answer 14:18 UTC). Items 2026-12-06-*: session5 17 decisions (applied in chat, draft 3); hidden all 15 accepted (c1 note 'roll out is not transformation') - draft 2 tonight; bridge publish in chat with the image (done); taco use as is, [GREG] spot deleted - clean copy tonight; learning note only (stopped at practical-ways-to-get-started, human-agent teams question); story Idiocracy thought (saved in chat as #41); 8 marketing helper items."
+ },
+ {
+  "date": "2026-12-08",
+  "started": "9:24 AM CT",
+  "finished": "10:06 AM CT",
+  "items": 13,
+  "questions": 65,
+  "open": 0,
+  "notes": "Form timestamps (first save 15:24 UTC, last answer 16:06 UTC). Items 2026-12-07-*: automate - all accepts made moot, Give Back dropped entirely (HR issue); hidden - reads right, 4 [GREG] answers, name Rollout is not transformation (draft 3 tonight); taco - posted later in the day; lens Q1-2 answered, Q3 dropped, interview paused; learning Done (5 minutes); story skipped; private repo - fixed in chat (task recreated); 6 marketing helper items (handled in chat). Later start than usual (9:24 AM)."
+ },
+ {
+  "date": "2026-12-09",
+  "started": "8:49 AM CT",
+  "finished": "9:10 AM CT",
+  "items": 9,
+  "questions": 33,
+  "open": 0,
+  "notes": "Form timestamps (first save 14:49 UTC, last answer 15:10 UTC). Items 2026-12-08-*: celebrate Publish + Leadership + his own photo (published in chat); thirsty - change the opener and the bridge, tasting notes in the note (clean copy tonight); hidden - finance Yes, becomes A talk, draft 3 reads right; learning Done - course already finished, wants a new one (Copilot MS-4019 started in chat); story answered (police officer / fireman - saved privately); 4 marketing helper items (handled in chat). 21 minutes."
+ }
 ]

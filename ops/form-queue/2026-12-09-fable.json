@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-09-fable",
+ "order": 2026120914,
+ "title": "Fable Friday (Dec 11) - The Endless Scroll, clean copy",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-09/records/fable-friday-2026-12-11.md",
+ "linkLabel": "Open the clean copy (file)",
+ "summary": "**Fable Friday Dec 11 - The Endless Scroll** (The Chat Is Not Your Memory). **The fable is word for word** as you reviewed it Nov 16. Shaped like Dec 4's: no tagline, no hashtag block, ends on your work, no question.\n\n**Opener is mine** - not \"Oh I almost forgot\" (Dec 4) and not \"Did you hear\" (Thursday). Swap in your own if it doesn't sound like you.\n\n**One [GREG] spot** for your own take - I didn't write it. Delete the line if the fable stands alone.\n\n---\nFridays get a fable. This week, an archmage who kept everything in one long conversation. #FableFriday\n\nArchmage Theo spent three months choosing a new supplier of dragon-fire for his tower - all of it in one endless conversation with his enchanted scroll. It never forgot a thing, and never complained. It just grew longer.\n\nIn the third month, the Council of Elders asked why he had ruled out the cheapest supplier.\n\nTheo asked the scroll. It answered at once, in fine gold ink, with a clear and confident reason. Nobody had ever said it.\n\nHe unrolled the scroll down the tower stairs and out into the courtyard. The real reason was in there somewhere, between a supper order and a note to the guild's lawyers. He never found it.\n\nHe told the Council, \"I'll send an owl shortly,\" which is what archmages say when they don't know.\n\nNow Theo keeps one page: what we decided, why, and who said so. The scroll reads it every morning.\n\nAnd that's why we say: The Chat Is Not Your Memory.\n\n[GREG: one or two lines in your own words - where you've watched the real reason get lost in a long chat, or your \"ask for the agenda\" habit - or delete this line]\n\nThe Chat Is Not Your Memory is a free skill now for Claude, ChatGPT, Gemini or Copilot. Check out aisuccesspatterns.com #AI #AISuccessPatterns\n\n## First comment\nThe pattern behind the fable, free as a skill for Claude, ChatGPT, Gemini or Copilot: aisuccesspatterns.com/starter-pack/\n---\n\n**Image - storybook look (fable exception).** Your own image like Dec 4, or this prompt:\n\n> Storybook illustration, watercolor and ink, warm muted colors, 16:9. An elderly archmage in a deep blue robe and pointed hat stands at the top of a winding stone tower staircase, looking down in dismay. An enormously long parchment scroll, covered in tiny gold handwriting, unrolls from his hands down every step of the stairs, out the open tower door and across a cobbled courtyard, where a puzzled owl sits on the far end of it. On a small wooden desk beside him lies a single plain sheet of paper with a few short lines on it and a quill. Soft candlelight inside, late afternoon light outside. No logos, no brand names, no readable text anywhere; the writing is only suggested squiggles.",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "opener",
+   "text": "Opener",
+   "choices": [
+    "Keep",
+    "Use mine - see note"
+   ]
+  },
+  {
+   "id": "greg",
+   "text": "[GREG] spot",
+   "choices": [
+    "In the note",
+    "Delete the line"
+   ]
+  },
+  {
+   "id": "image",
+   "text": "Image",
+   "choices": [
+    "Approve the prompt",
+    "Change - see note",
+    "I'll use my own image"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Wednesday, December 9",
+ "status": "open"
+}

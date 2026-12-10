@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-09-learning",
+ "order": 2026120915,
+ "title": "Learning - 15 minutes",
+ "link": "https://learn.microsoft.com/en-us/training/modules/get-started-no-code-copilot-agents-sharepoint/8-summary",
+ "linkLabel": "Open where module 1 ended (Microsoft Learn)",
+ "summary": "**Today: Copilot agents course (Microsoft Learn MS-4019, Transform your everyday business processes with agents) - module 2, Explore prebuilt Copilot agents, first 15 minutes.** You finished module 1 in chat Dec 9 and said the human-agent teams course was already done - it's marked done in the Learning Tracker.\n\nModule 2 is 57 minutes, so it's four 15-minute cards (2a-2d). If it goes quickly, keep going and say where you stopped in the note.\n\n**One thing for you to decide:** your big-win celebration was tied to the AB-730 exam, and you don't take paid exams. It needs a new milestone - finishing the MS-4019 path, or something else. Your call; details stay in the private file.\n\nAfter this course the Gemini track rotates in (Google Workspace with Gemini: Foundations, two 15-minute cards). No web at night - open module 2 from where module 1 ended.",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  },
+  {
+   "id": "milestone",
+   "text": "New big-win milestone",
+   "choices": [
+    "Finish the MS-4019 path",
+    "Other - see note",
+    "Decide later"
+   ]
+  }
+ ],
+ "night": "Wednesday, December 9",
+ "status": "open"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-09-thirsty",
+ "order": 2026120913,
+ "title": "Thirsty Thursday (Dec 10) - clean copy: Knob Creek 12",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-09/records/thirsty-2026-12-10/post-clean.md",
+ "linkLabel": "Open the clean copy (file)",
+ "summary": "**Your answers in:** new opener (\"Did you hear...\" - not used since Dec 4), your tasting notes word for word, and your bridge line word for word. The old \"theme of my week\" lines are gone. No \"Thirsty Thursday.\" hook line on top (posting format) - #ThirstyThursday sits in the first paragraph.\n\n**One spot is mine:** \"Kind of like these patterns.\" leads into your line [Synthesized]. Delete it and start with \"I can't believe how these patterns came...\" if you'd rather.\n\n**Photo:** your own (Dec 9) - [greg-photo-approved.png](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/thirsty-2026-12-10/greg-photo-approved.png).\n\n---\nDid you hear about the bottle of Knob Creek 12 year I picked up? Found it at Costco of all places. Sometimes things show up in places you would least expect. #ThirstyThursday\n\nThis is a smooth bourbon with a nice Kentucky hug. It is not as much of a bite as Eagle Rare but it is enough. I do like my bourbon to bite back a little. If you don't this might be too much for you. The finish is an explosion of flavors with hints of caramel and vanilla. #Bourbon\n\nKind of like these patterns. I can't believe how they came from a PowerPoint slide that was a recipe for AI success, connected to the gang of four, revised through things like LinkedIn and going to movies to where we are now.\n\nEvery one of them is a free skill now for Claude, ChatGPT, Gemini or Copilot. #AI #AISuccessPatterns\n\nStart with the free starter pack. Check out aisuccesspatterns.com\n\n## First comment\nFree starter pack: aisuccesspatterns.com/starter-pack/\n---",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "leadin",
+   "text": "\"Kind of like these patterns.\"",
+   "choices": [
+    "Keep",
+    "Delete"
+   ]
+  },
+  {
+   "id": "posted",
+   "text": "Posted?",
+   "choices": [
+    "Posted",
+    "Not yet"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Wednesday, December 9",
+ "status": "open"
+}
