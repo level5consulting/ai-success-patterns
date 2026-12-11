@@ -666,3 +666,6 @@ Posts: off-schedule intellectual debt repost Mon Dec 14 (Greg posts), Taco 'bout
 1. Pattern cadence (as Monday) - team review only with a team Greg confirmed.
 2. **Week of Dec 21 plan and sections** (Christmas week - the nights Greg named on 2026-12-10-weekplan; no Fable Friday Dec 25; library Research Partner and The Staged Journey). Trust the Detour fable Fri Jan 8.
 3. Agent feedback card for Friday; candidate-lines card (skip lines already in voice/talk-techniques.md); story-bank card.
+
+## Friday, December 11
+- **Done in chat Fri (Greg's Dec 10 form):** HubSpot hk1 (Finn cleared then set to Lead - Other blocked the move), hk3 (Duncan/Kohnke-Manke/O'Neil send tasks + deal next steps moved to Mon Dec 14 - Greg: "Monday"), hk4 (Nick Kroll task closed - Greg wrote him), hk5 (CNG company note); hk2 left as is. Pack swap MOVED to Mon Dec 14 in chat (form emails fine). Fable Friday clean copy + image given in chat (card had gone to Sent). Next week: theme meeting optimization; Taco Dec 15 = The meeting facilitator (Give the Meeting a Facilitator); board bio + five board questions interview Tue Dec 15 afternoon; Christmas week runs Sun-Tue only. Fourth focus company for Sunday: Charter Manufacturing. Intelligence Layer: build the In Review page tonight (item 9 = Ghost in the Workflow).
