@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-10-agents",
+ "order": 2026121014,
+ "title": "Agent feedback - useful this week?",
+ "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY",
+ "linkLabel": "Open the Night Shift Tracker",
+ "summary": "One question per scheduled helper, for the agent registry (your feedback field). Add a note if you want words copied in. This week's nightly runs: 5 nights (Sun-Thu), no stalls, no web; the private repo worked every night after the task was recreated Dec 8. The learning reminder is off (learning is a card on this form), so it's not asked.",
+ "questions": [
+  {
+   "id": "a1",
+   "text": "Nightly run (Sun-Thu 11:21 PM)",
+   "choices": [
+    "Very",
+    "Somewhat",
+    "Not really"
+   ]
+  },
+  {
+   "id": "a2",
+   "text": "Tonight's run preview email (Mon-Thu 3:47 PM)",
+   "choices": [
+    "Very",
+    "Somewhat",
+    "Not really"
+   ]
+  },
+  {
+   "id": "a3",
+   "text": "LinkedIn comment helper (weekdays 10:47 AM)",
+   "choices": [
+    "Very",
+    "Somewhat",
+    "Not really"
+   ]
+  },
+  {
+   "id": "a4",
+   "text": "Marketing helper (its own night shift + Monday 1:1)",
+   "choices": [
+    "Very",
+    "Somewhat",
+    "Not really"
+   ]
+  },
+  {
+   "id": "note",
+   "text": "Anything to copy into the registry in your words?",
+   "choices": [
+    "See note",
+    "Nothing"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 10",
+ "status": "open"
+}

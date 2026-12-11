@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-10-lines",
+ "order": 2026121015,
+ "title": "Lines that sound like you - keep?",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+ "linkLabel": "Open the plan",
+ "summary": "Two things you said this week that aren't in your techniques file yet. Word for word, with where you said them. Keep adds them to the file in chat (the night run never writes to it).\n\n**1.** \"If they can't do maintenance on their solution they should not be allowed to build them. This is part of readiness\" - your Dec 8 form answer on Rollout is not transformation (who owns the solutions the business builds).\n\n**2.** \"This is a smooth bourbon with a nice Kentucky hug. It is not as much of a bite as Eagle Rare but it is enough. I do like my bourbon to bite back a little.\" - your Knob Creek 12 tasting notes (Dec 9 form, posted Thursday).",
+ "questions": [
+  {
+   "id": "l1",
+   "text": "1. \"If they can't do maintenance on their solution they should not be allowed to build them.\"",
+   "choices": [
+    "Keep",
+    "Skip"
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "2. \"a nice Kentucky hug\" ... \"I do like my bourbon to bite back a little.\"",
+   "choices": [
+    "Keep",
+    "Skip"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 10",
+ "status": "open"
+}

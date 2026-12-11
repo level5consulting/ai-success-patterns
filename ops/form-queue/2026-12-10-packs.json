@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-10-packs",
+ "order": 2026121012,
+ "title": "HubSpot pack swap - Friday in chat",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-09/records/hubspot-packs-2026-12-10/README.md",
+ "linkLabel": "Open what changed (file)",
+ "summary": "**You moved the swap to Friday** (\"Tomorrow\" - you were in a car). **The 8 zips from Wednesday night are still current:** main hasn't changed since they were built (same commit - The Expertise Bridge, Celebrate the Win and the Dec 9 Avoid AI Slop and Assemble the Team changes are all in them). No rebuild needed unless something publishes before you swap.\n\n**Direct downloads** (one click each):\n- [Starter pack - Claude](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-Claude.zip) - 6 skills\n- [Starter pack - ChatGPT](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-ChatGPT.zip) - 6 skills\n- [Starter pack - Gemini](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-Gemini.zip) - 6 skills\n- [Starter pack - Copilot](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Starter-Pack-Copilot.zip) - 6 skills\n- [Library pack - Claude](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-Claude.zip) - 17 skills\n- [Library pack - ChatGPT](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-ChatGPT.zip) - 17 skills\n- [Library pack - Gemini](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-Gemini.zip) - 17 skills\n- [Library pack - Copilot](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-09/records/hubspot-packs-2026-12-10/AI-Success-Patterns-Library-Pack-Copilot.zip) - 17 skills\n\n**One question carried from Thursday:** on \"Form emails still link the right files\" you chose **Fix - see note**, but no note came through. What needs fixing? Say it in the note below and it gets fixed in chat.\n\nThese GitHub links are for your swap only (never on the site). Next weekly build: Wed Dec 16 night.",
+ "questions": [
+  {
+   "id": "swap",
+   "text": "HubSpot files",
+   "choices": [
+    "Replaced all 8",
+    "Some - see note",
+    "Not yet"
+   ]
+  },
+  {
+   "id": "emails",
+   "text": "Form emails - what needs fixing?",
+   "choices": [
+    "See note",
+    "Nothing - they're fine"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 10",
+ "status": "open"
+}

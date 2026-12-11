@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-10-weekplan",
+ "order": 2026121013,
+ "title": "Next week's plan (Dec 14-18)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md",
+ "linkLabel": "Open the week plan (file)",
+ "summary": "**Theme (proposed - no Session 6 yet): \"Intellectual debt - own the thinking.\"** Monday's repost of the intellectual debt article maps to 12 patterns; the week leans on it (Own the Thinking, The Compressed Apprenticeship, Judge the Outcome - Wednesday's library move).\n\n- **Fri Dec 11:** HubSpot swap in chat; Fable Friday - The Endless Scroll.\n- **Mon Dec 14:** Dashboards That Answer a Question to the library (staged Sunday night, on \"publish\"); intellectual debt repost (you pick the points, quick interview, you post it).\n- **Tue Dec 15:** Taco 'bout AI Tuesday (topic - you pick at 4 PM Monday; no session this week); **board bio changes and the Five board questions interview** in the afternoon (\"delay the board until mid december\"), then the 9 board leads.\n- **Wed Dec 16:** Judge the Outcome, Not the Craft to the library (on \"publish\"); weekly HubSpot pack card; Fable Friday Dec 18 clean copy.\n- **Thu Dec 17:** Thirsty Thursday (you pick the bourbon Mon or Tue at 4 PM); week of Dec 21 plan.\n- **Fri Dec 18:** Fable Friday - The Friendly Crystal (Assemble the Team). No Fable Friday Dec 25; Trust the Detour Fri Jan 8.\n\nPattern line: The Intelligence Layer draft 2 (today's form); Signal vs. Noise starts when it reaches In Review or is dropped.",
+ "questions": [
+  {
+   "id": "theme",
+   "text": "Theme",
+   "choices": [
+    "Intellectual debt - own the thinking",
+    "Other - see note"
+   ]
+  },
+  {
+   "id": "taco",
+   "text": "Taco 'bout AI Tuesday Dec 15 - topic",
+   "choices": [
+    "Pick Monday at 4 PM",
+    "See note",
+    "No Taco post this week"
+   ]
+  },
+  {
+   "id": "board",
+   "text": "Board bio + Five board questions interview",
+   "choices": [
+    "Tue Dec 15 afternoon",
+    "Other day - see note",
+    "Later"
+   ]
+  },
+  {
+   "id": "christmas",
+   "text": "Christmas week (Dec 21-25) - which nights run?",
+   "choices": [
+    "All five (Sun-Thu)",
+    "Sun-Tue only",
+    "None",
+    "See note"
+   ]
+  },
+  {
+   "id": "plan",
+   "text": "The rest of the plan",
+   "choices": [
+    "Go",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 10",
+ "status": "open"
+}

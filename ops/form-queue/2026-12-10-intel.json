@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-10-intel",
+ "order": 2026121011,
+ "title": "The Intelligence Layer - draft 2",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/intelligence-layer-draft-2-2026-12-10.md",
+ "linkLabel": "Open draft 2 (file)",
+ "summary": "**Draft 2 is built only from the items you accepted** (1, 3-8, 11-17), with your changes on 9 (\"Use ghost in the machine here\"), 10 (\"Stop and tell the person\" - no fallback) and 18 (\"Keep product names off\"). Item 2 is out - your image loop is the only story (\"No other stories\").\n\n**What's new in it:**\n- What comes off your plate - the copy, run, save, load, redo loop.\n- Not middleware - one sentence; plain words - you don't need to know which AI is which.\n- The other path - fewer AIs, say no, turn vendor AIs off - and when the layer is the answer instead.\n- Nothing sold today does this for a business user across vendors - a design to grow into. No product names.\n- What you can do Monday with no new product - list the AIs, a short record for each, where data may go, an owner.\n- How it's built - onboard it with the where-data-may-go rules; a short record per AI tool; Right Tool, Right Job; weak spots routed with Models Are Not Good at Everything; hand off the briefing, not just the file; show which AI did what; tracked by The AI Operations Manager.\n- Who owns it - one named owner; who onboards it and updates it when vendor AI number sixteen arrives.\n- Where it fails - your PPM / MS Project story, then the rule: the layer stores nothing inside the tools (The Chat Is Not Your Memory). When the right AI is down: it stops and tells the person.\n- Where the line is - it doesn't rewrite its own routing on its own.\n\nYour six answers are word for word (typos kept in the quotes - fixed on the page only if you say so). [Synthesized] marks every line I wrote from an accepted item. Nothing built or published.",
+ "questions": [
+  {
+   "id": "ghost",
+   "text": "Item 9 - \"Use ghost in the machine here\": I read it as a link to Ghost in the Workflow (the handoff carries the briefing Ghost in the Workflow keeps). Right?",
+   "choices": [
+    "Yes - Ghost in the Workflow",
+    "No - use the phrase \"ghost in the machine\" on the page",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "reads",
+   "text": "Draft 2 reads right?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "next",
+   "text": "Next step",
+   "choices": [
+    "Build the In Review page",
+    "Team review of draft 2 first",
+    "Hold"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 10",
+ "status": "open"
+}

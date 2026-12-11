@@ -77,10 +77,10 @@
   "plan": "AI learning - Claude, Copilot, ChatGPT",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "Human-agent teams DONE (c01 Dec 8, c02 Dec 9). Copilot MS-4019 module 1 done Dec 9; Thursday's card = module 2 (Explore prebuilt agents) 2a; new big-win milestone question on the card. Gemini track after",
+  "nextStep": "Thu card not done (asked for a 4 PM reminder). Friday card = MS-4019 module 2, card 2a again. Big-win milestone = finish the MS-4019 path (private)",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-09-learning"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-learning"
  },
  {
   "id": "P36",
@@ -121,10 +121,10 @@
   "plan": "Board bio - Assemble the Team",
   "horizon": "Later",
   "status": "Planned",
-  "nextStep": "Delayed to the week of Dec 14 (Greg, Dec 3: \"delay the board until mid december\")",
+  "nextStep": "Proposed Tue Dec 15 afternoon in chat (Greg confirms on the week plan card)",
   "due": "2026-12-14",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/P4w31zg95ft2cbSQbWcikm"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-weekplan"
  },
  {
   "id": "P71",
@@ -132,7 +132,7 @@
   "plan": "Five questions every board should ask about AI",
   "horizon": "Later",
   "status": "Planned",
-  "nextStep": "Delayed to the week of Dec 14 with the board bio",
+  "nextStep": "Proposed Tue Dec 15 afternoon with the board bio (week plan card)",
   "due": "2026-12-14",
   "owner": "Greg",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/4pm-checks-2026-11-12.md"
@@ -189,10 +189,10 @@
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Dec 9 answer saved privately as #43; two open questions on Thursday's card",
+  "nextStep": "Skipped Thu; same two open questions on Friday's card",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-09-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-story"
  },
  {
   "id": "P100",
@@ -270,11 +270,12 @@
   "workstream": "Sessions and content",
   "plan": "Thirsty Thursday (Dec 10) - Knob Creek 12",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Clean copy on Thursday's form - your opener, tasting notes and bridge in; your own photo",
+  "status": "Done",
+  "nextStep": "Posted Thu Dec 10 (your opener, tasting notes, bridge and photo)",
   "due": "2026-12-10",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-09-thirsty"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-09/records/thirsty-2026-12-10/post-clean.md",
+  "doneDate": "2026-12-10"
  },
  {
   "id": "P109",
@@ -282,10 +283,10 @@
   "plan": "Pattern cadence: The Intelligence Layer",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Interview + draft 1 in chat Dec 9; team review that night (confirmed team) - 18 changes on Thursday's form, one at a time",
-  "due": "2026-12-10",
+  "nextStep": "You decided all 18 Thu (16 accepted or changed, 1 rejected). Draft 2 from accepted items only on Friday's form - reads right? item 9 meaning? next step",
+  "due": "2026-12-11",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-09-intel"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-intel"
  },
  {
   "id": "P110",
@@ -293,20 +294,75 @@
   "plan": "Weekly HubSpot pack files (Thursdays) - first swap Thu Dec 10",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "All 8 zips rebuilt Wed night (starter 6 skills, library 17) - direct downloads on Thursday's card",
-  "due": "2026-12-10",
+  "nextStep": "Moved to Fri Dec 11 in chat. Wed zips still current (main unchanged) - downloads on Friday's card; form-emails fix: what?",
+  "due": "2026-12-11",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-09-packs"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-packs"
  },
  {
   "id": "P111",
   "workstream": "Sessions and content",
   "plan": "Fable Friday (Dec 11) - The Endless Scroll",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Clean copy on Thursday's form - fable word for word, opener and [GREG] spot yours to change; storybook image: yours or the prompt",
+  "status": "On track",
+  "nextStep": "Clean copy and your own image done in chat Thu morning; posts Fri Dec 11",
   "due": "2026-12-11",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-09-fable"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/fable-2026-12-11"
+ },
+ {
+  "id": "P112",
+  "workstream": "Planning",
+  "plan": "Week of Dec 14 plan - theme (proposed): Intellectual debt - own the thinking",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Theme, Taco topic, board day, Christmas-week nights on Friday's card",
+  "due": "2026-12-11",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-weekplan"
+ },
+ {
+  "id": "P113",
+  "workstream": "Agents",
+  "plan": "Agent feedback - week of Dec 7",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "One question per helper on Friday's card; answers go into the registry Sunday night",
+  "due": "2026-12-11",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-agents"
+ },
+ {
+  "id": "P114",
+  "workstream": "Content",
+  "plan": "Lines that sound like you (weekly)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Two lines on Friday's card - Keep adds them to the techniques file in chat",
+  "due": "2026-12-11",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-lines"
+ },
+ {
+  "id": "P115",
+  "workstream": "Patterns library",
+  "plan": "Library moves week of Dec 14: Dashboards That Answer a Question (Mon), Judge the Outcome, Not the Craft (Wed)",
+  "horizon": "Next week",
+  "status": "Planned",
+  "nextStep": "Staged Sun and Tue nights with image prompts (upload button); publish on your word",
+  "due": "2026-12-16",
+  "owner": "Both",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md"
+ },
+ {
+  "id": "P116",
+  "workstream": "Sessions and content",
+  "plan": "Fable Friday (Dec 18) - The Friendly Crystal",
+  "horizon": "Next week",
+  "status": "Planned",
+  "nextStep": "Clean copy Wed Dec 16 night (kept Nov 15 version, word for word); image yours or a storybook prompt",
+  "due": "2026-12-18",
+  "owner": "Both",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md"
  }
 ]

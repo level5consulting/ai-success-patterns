@@ -136,8 +136,8 @@
   "needsDecision": "Next morning",
   "notes": "Up to 5 a week into In Review; 2 a week to Published",
   "may": "Works on branches; writes the form and trackers. Never merges, emails or posts",
-  "lastRun": "Dec 6, 11:21 PM",
-  "lastResult": "Finished about 11:45 PM, no stall",
+  "lastRun": "Dec 10, 11:21 PM",
+  "lastResult": "Finished about midnight, no stall",
   "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  },
@@ -796,11 +796,34 @@
   "night": "2026-12-10",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Thursday run: Greg's answers; Intelligence Layer draft 2 from accepted items; Fable changes; next week's plan and sections (week of Dec 14); agent feedback card; candidate-lines card; story card",
+  "item": "Thursday run: Greg's answers and review time; The Intelligence Layer draft 2 from accepted items; next week's plan and sections (week of Dec 14); agent feedback, candidate-lines, learning and story cards; weekly record",
+  "status": "Done",
+  "output": "ops: records/intelligence-layer-draft-2-2026-12-10.md, records/week-plan-2026-12-14.md, NIGHTLY sections Sun Dec 13 - Thu Dec 17. overnight-2026-12-10 (from overnight-2026-12-09): run record. Private repo: learning milestone. 7 form items (orders 2026121011-17). No publishes, no web.",
+  "needsDecision": "Form: Intelligence Layer draft 2 (+ item 9 meaning, next step); HubSpot swap Fri + form-emails fix; week plan (theme, Taco topic, board day, Christmas nights); agent feedback; 2 candidate lines; learning; story",
+  "notes": "Morning review Thu Dec 10: 9:13-10:09 AM CT, 12 items, 57 answers, nothing open. Fable Dec 11 needed no Friday card (done in chat Thu morning). No team review tonight - no confirmed team on record (Signal vs. Noise waits for The Intelligence Layer).",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-10/records/overnight-2026-12-10.md"
+ },
+ {
+  "id": "r66",
+  "night": "2026-12-13",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Sunday run: Greg's Friday answers; agent feedback into the registry; Plans cleanup; stage Dashboards That Answer a Question library move; Intelligence Layer next step; story card; weekly record (finalize week of Dec 7)",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",
   "notes": "",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+ },
+ {
+  "id": "mr-2026-12-10",
+  "night": "2026-12-10",
+  "time": "10:09 AM",
+  "workstream": "Morning review",
+  "item": "Finished 10:09 AM CT (started 9:13): 12 items, 57 answers, 0 left open",
+  "status": "MorningReview",
+  "output": "",
+  "needsDecision": "",
+  "notes": ""
  }
 ]

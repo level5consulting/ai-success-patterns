@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-10-learning",
+ "order": 2026121016,
+ "title": "Learning - 15 minutes",
+ "link": "https://learn.microsoft.com/en-us/training/modules/get-started-no-code-copilot-agents-sharepoint/8-summary",
+ "linkLabel": "Open where module 1 ended (Microsoft Learn)",
+ "summary": "**Same card as Thursday: Copilot agents course (Microsoft Learn MS-4019) - module 2, Explore prebuilt Copilot agents, first 15 minutes (card 2a).** Thursday you asked for a reminder at 4 - that lives in your afternoon chat, so if it didn't happen, today is the day.\n\n**Milestone saved:** your big win is now finishing the MS-4019 path (details in the private file).\n\nModule 2 is 57 minutes - four 15-minute cards (2a-2d). If it goes quickly, keep going and say where you stopped in the note.",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "night": "Thursday, December 10",
+ "status": "open"
+}

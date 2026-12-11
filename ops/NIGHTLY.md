@@ -538,7 +538,8 @@ Done: review time Wed Dec 9 (8:49-9:10 AM CT, 9 items, 33 answers, nothing open)
 4. Build for the Room team review only on a draft from his answers with a confirmed team.
 5. Story-bank card.
 
-## Thursday, December 10
+## Thursday, December 10 - DONE (records/overnight-2026-12-10.md on overnight-2026-12-10; 11:21 PM to about midnight, no stall, no web)
+Done: review time Thu Dec 10 (9:13-10:09 AM CT, 12 items, 57 answers, nothing open - answered from the car); **The Intelligence Layer draft 2** from accepted items only (records/intelligence-layer-draft-2-2026-12-10.md on ops; 14 accepted, 9/10/18 with his changes, 2 rejected - his image loop is the only story; no product names; [Synthesized] flags; item 9 "Use ghost in the machine here" read as Ghost in the Workflow - confirm on the form); thirsty posted (P108 Done); fable done in chat Thu morning (no Friday card); packs moved to Fri - Wednesday's zips still current (main unchanged); learning not done (2a again), milestone = finish the MS-4019 path (saved privately); story skipped; week of Dec 14 plan (records/week-plan-2026-12-14.md on ops) and sections below; agent feedback card; candidate-lines card (2 lines). Form items 2026-12-10-intel, -packs, -weekplan, -agents, -lines, -learning, -story (orders 2026121011-17). Nothing published. NOT DONE: team review - no team confirmed for a new pattern (Signal vs. Noise waits for The Intelligence Layer).
 - **STANDING (Greg, Dec 10): image uploads on the Morning Review form.** Tested on a separate page - it worked from Greg's phone. The form now shows an "Upload an image" button on any question with `upload: true` or whose text mentions image/photo/picture. Give every image card's question `upload: true`. Greg's upload is saved in that answer as `answers.<qid>.upload = {assetId, name, type, size}`. To use it: Artifact read with url https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d and `path` = the assetId - it saves the file locally - then copy it into the post's records folder (e.g. records/fable-<date>/greg-image-approved.png). The uploaded image counts as Greg's approval of that image.
 - **HubSpot pack swap MOVED to Fri Dec 11 in chat (Greg, Dec 10: "I need to do this tomorrow. I am in a car today").** Greg's form said the form emails need a fix ("Fix - see note", no note) - ask him what. Rebuild all 8 zips from the repo first (library gets The Expertise Bridge + Dec 9 expert-interviewer and Assemble the Team changes).
 - **Done in chat Thu morning (Greg's Dec 9 form):** Fable Dec 11 clean copy (no [GREG] line) + Greg's own image records/fable-2026-12-11/greg-image-approved.png. Thirsty POSTED. HubSpot hp1 (next steps + tasks on the 4 new deals, dated TODAY Dec 10 per Greg's "Tomorrow"; Baird & Warner: request already sent Dec 9, check Mon Dec 14), hp3 (Finn + Barry on O'Neil deal), hp4 (Guthrie COO, Colorado), hp5 (MacLean, Kohnke, Healy, Jendusa, Wilgenbusch as Other with path notes). hp2 offer blank; hp6 not prospects. Learning big-win milestone = finish the MS-4019 path. Charter Manufacturing vs CNG: check before Sunday's pick.
@@ -631,5 +632,37 @@ Done: review time Wed Dec 9 (8:49-9:10 AM CT, 9 items, 33 answers, nothing open)
 - **DONE Nov 18 (Greg said Publish in chat):** Celebrate the Win is live in Coming soon on the home page (main 5cf16b7). Do not redo.
 - **Nov 19 (chat):** Link previews (Open Graph tags, default share image) and the Value Worksheet (aisuccesspatterns.com/value/) are LIVE on main - do not redo. Open: Post Inspector shows a redirect failure - likely domain forwarding on the Microsoft-managed DNS instead of A records to GitHub Pages; Greg looks at it Fri Nov 20 in chat. Open question for Greg: link the Value Worksheet from each pattern page's value line (with the pattern preselected via ?p=<name>) - put it on the form, Publish / Hold.
 
+## Week of Dec 14 - theme (proposed): "Intellectual debt - own the thinking" - plan records/week-plan-2026-12-14.md (Greg confirms on 2026-12-10-weekplan)
+Posts: off-schedule intellectual debt repost Mon Dec 14 (Greg posts), Taco 'bout AI Tuesday Dec 15 (topic: Greg picks Mon 4 PM - no session this week), Thirsty Thursday Dec 17, Fable Friday Dec 18 (The Friendly Crystal). Library: Dashboards That Answer a Question (Mon), Judge the Outcome, Not the Craft (Wed). Board bio + Five board questions interview proposed Tue Dec 15 afternoon in chat, then the 9 board leads. Weekly HubSpot pack card Wed Dec 16. Every image card gets `upload: true`.
+
+## Sunday, December 13
+0. Greg's Friday answers (items 2026-12-10-*); apply; review time (Fri Dec 11 if he answered then). Plans in Motion weekly cleanup (Done before Mon Dec 14 -> archive). Weekly record: finalize the week of Dec 7.
+- **From Thursday night:** intel - item 9 answer: Ghost in the Workflow (keep draft 2) or the phrase "ghost in the machine" (draft 3, new file). Reads right + next step: "Build the In Review page" = build it on that night's branch (ops/tools/buildpage.py, names only, email-wall box, no image - In Review rule), Publish / Hold card; "Team review" = only with a team Greg confirms (propose one on the form); "Hold" = note it. When it reaches In Review, Signal vs. Noise is next (records/coming-soon-ranking-2026-11-20.md). packs - mark P110 Done on "Replaced all 8"; any form-email fix he names goes to chat (HubSpot). weekplan - apply theme, Taco topic, board day, Christmas-week nights (write them into the Thursday Dec 17 section). agents - copy answers into the registry rows (r14 preview email, r15 nightly, r40 comment helper, r47 marketing helper) with his words and the date. lines - Keep = list them for chat (the run never writes the techniques file). learning - Done = next card 2b; Not today = same card; Too long = 10-minute cards. story - an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
+1. **Stage library move: Dashboards That Answer a Question** (In Review tag and card off, home library entry on, build_menu.py, email-wall box to the library pack, skill added to the library pack for all four tools, zip check, screenshots) + photo-realistic image prompt (read records/image-style.md first; card question `upload: true`). Publish / Hold card.
+2. Story-bank card.
+
 ## Monday, December 14
 - **Off-schedule repost Mon Dec 14 (Greg, Dec 9: "lets go for Monday"):** James O'Sullivan, "Intellectual Debt After Generative AI" (Noema, Dec 3, 2026) https://www.noemamag.com/intellectual-debt-after-generative-ai/ - PDF in the private repo sources/. Greg read it; Claude read all 16 pages and mapped 12 points to 12 patterns (Own the Thinking, Avoid AI Slop, Time Saved Is Not a Measure, The Compressed Apprenticeship, Automate the Invisible, Test Adversarially, Ghost in the Workflow, Assemble the Team, Models Are Not Good at Everything, The Expertise Bridge, Avoid the Naughty List, Begin with the End in Mind) - "a third of the library in one article". Greg picks which points matter (not yet chosen). Draft only from Greg's own words via a quick interview - posting format rule; no tagline; end pointing to his work; never a question. Greg posts it himself.
+- 0. Greg's answers; apply; review time. Dashboards: publish only on "publish" (in chat, with his approved or uploaded image).
+- 1. **Taco 'bout AI Tuesday Dec 15 draft 1** - topic from Greg's Monday 4 PM pick; techniques file first; POSTING FORMAT; image card with `upload: true`.
+- 2. Story-bank card.
+
+## Tuesday, December 15
+0. Greg's answers; apply; review time. Taco: clean copy only from his answers.
+1. **Stage library move: Judge the Outcome, Not the Craft** (same steps as Sunday's) + image prompt (`upload: true`). Publish / Hold card.
+2. **Thirsty Thursday Dec 17 draft 1** - the bourbon Greg picks at 4 PM Mon or Tue; his words, tasting notes as [GREG] spots (or his own); never write as if he did something he hasn't. POSTING FORMAT; keep mixing openers ("Did you hear" used Dec 10, "Oh I almost forgot" Dec 4). Image: his own upload or a photo-realistic prompt (no logos).
+3. Board work is in chat (bio + Five board questions) - nothing from it goes into the public repo, form-queue files or tracker notes.
+4. Story-bank card.
+
+## Wednesday, December 16
+0. Greg's answers; apply; review time. Judge the Outcome: publish only on "publish".
+1. **Weekly HubSpot pack card for Thu Dec 17** - rebuild any pack that changed this week (Dashboards and Judge the Outcome join the library pack on their moves); which of the 8 zips to replace, direct download links; nothing changed = say so.
+2. Thirsty Thursday clean copy.
+3. **Fable Friday Dec 18 - The Friendly Crystal** clean copy, POSTING FORMAT: the fable word for word from the version Greg kept Nov 16 (records/morning-review/week-of-2026-11-16.md item 3 / records/fable-styles-2026-11-15.md on overnight-2026-11-15); opener mine (mix it); no [GREG] line unless he asks; image - his own upload or a storybook prompt (records/image-style.md fable exception), `upload: true`.
+4. Story-bank card.
+
+## Thursday, December 17
+0. Greg's answers; apply; review time.
+1. Pattern cadence (as Monday) - team review only with a team Greg confirmed.
+2. **Week of Dec 21 plan and sections** (Christmas week - the nights Greg named on 2026-12-10-weekplan; no Fable Friday Dec 25; library Research Partner and The Staged Journey). Trust the Detour fable Fri Jan 8.
+3. Agent feedback card for Friday; candidate-lines card (skip lines already in voice/talk-techniques.md); story-bank card.
