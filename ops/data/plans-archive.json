@@ -862,5 +862,101 @@
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-03-agents",
   "doneDate": "2026-12-05"
+ },
+ {
+  "id": "P89",
+  "workstream": "Patterns",
+  "plan": "Rollout is not transformation (was The hidden decisions)",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Greg Dec 9: finance read Yes, draft 3 reads right, it becomes A TALK (not a pattern) - waits for a talk slot",
+  "due": "2026-12-07",
+  "owner": "Both",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/hidden-decisions-draft-3-2026-12-08.md",
+  "doneDate": "2026-12-09"
+ },
+ {
+  "id": "P95",
+  "workstream": "Patterns",
+  "plan": "Give Back the Good Work -> section of Automate the Invisible",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "DROPPED entirely Dec 8 (Greg: leave it out of Automate the Invisible and the library - an HR issue). Coming soon removal waits on branch drop-give-back-the-good-work",
+  "due": "2026-12-07",
+  "owner": "Greg",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/automate-the-invisible-give-back-2026-12-07.md",
+  "doneDate": "2026-12-08"
+ },
+ {
+  "id": "P100",
+  "workstream": "Patterns",
+  "plan": "Pattern cadence: Build for the Room",
+  "horizon": "Next week",
+  "status": "Done",
+  "nextStep": "DROPPED Dec 7 (Greg's interview) - covered by Think Together + The Chat Is Not Your Memory + Ghost in the Workflow",
+  "due": "2026-12-07",
+  "owner": "Greg",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/build-for-the-room-decision-2026-12-07.md",
+  "doneDate": "2026-12-07"
+ },
+ {
+  "id": "P103",
+  "workstream": "Sessions and content",
+  "plan": "Taco 'bout AI Tuesday (Dec 8) - Session 5 post + packs line",
+  "horizon": "Next week",
+  "status": "Done",
+  "nextStep": "Greg posted Tue Dec 8 (session-05 poster as thumbnail)",
+  "due": "2026-12-08",
+  "owner": "Both",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-taco",
+  "doneDate": "2026-12-08"
+ },
+ {
+  "id": "P104",
+  "workstream": "Patterns library",
+  "plan": "Library moves: The Expertise Bridge (Mon) and Celebrate the Win (Wed)",
+  "horizon": "Next week",
+  "status": "Done",
+  "nextStep": "Both PUBLISHED: The Expertise Bridge Mon Dec 7, Celebrate the Win Wed Dec 9 (Leadership level, Greg's own photo)",
+  "due": "2026-12-09",
+  "owner": "Both",
+  "link": "https://aisuccesspatterns.com/patterns/30-celebrate-the-win.html",
+  "doneDate": "2026-12-09"
+ },
+ {
+  "id": "P105",
+  "workstream": "Sessions",
+  "plan": "Session 5 - Carla's Going-Away Present (Ghost in the Workflow)",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "PUBLISHED Tue Dec 8 in chat (video + card on Sessions)",
+  "due": "2026-12-08",
+  "owner": "Both",
+  "link": "https://aisuccesspatterns.com/sessions/",
+  "doneDate": "2026-12-08"
+ },
+ {
+  "id": "P107",
+  "workstream": "Operations",
+  "plan": "Night run access to the private repo (level5consulting/customers)",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Fixed Dec 8 - nightly task recreated with the private repo attached; Tue Dec 8 night run read and wrote it",
+  "due": "",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-private",
+  "doneDate": "2026-12-08"
+ },
+ {
+  "id": "P108",
+  "workstream": "Sessions and content",
+  "plan": "Thirsty Thursday (Dec 10) - Knob Creek 12",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Posted Thu Dec 10 (your opener, tasting notes, bridge and photo)",
+  "due": "2026-12-10",
+  "owner": "Greg",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-09/records/thirsty-2026-12-10/post-clean.md",
+  "doneDate": "2026-12-10"
  }
 ]

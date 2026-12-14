@@ -242,12 +242,12 @@
  {
   "id": "CS-08",
   "pattern": "The Intelligence Layer",
-  "status": "Started",
+  "status": "In Review (staged)",
   "category": "Runs on its own",
   "level": "",
   "redTeam": "Ran Wed Dec 9 night (confirmed team): Victor Hale adv., Priya Nandakumar, Renee Calloway, Dr. Lena Ostrowski - 18 items; Greg decided Dec 10: 14 accepted, 3 changed (9, 10, 18), 1 rejected (2)",
-  "record": "records/intelligence-layer-interview-2026-12-09.md (ops); team review records/intelligence-layer-team-2026-12-09.md; draft 2 records/intelligence-layer-draft-2-2026-12-10.md (ops)",
-  "nextStep": "Greg reads draft 2 on form 2026-12-10-intel (item 9 meaning; next: build In Review page, team review, or hold)",
+  "record": "records/intelligence-layer-interview-2026-12-09.md (ops); team review records/intelligence-layer-team-2026-12-09.md; draft 2 records/intelligence-layer-draft-2-2026-12-10.md (ops); page record records/intelligence-layer-in-review-2026-12-13.md (overnight-2026-12-13)",
+  "nextStep": "In Review page built Sun Dec 13 (overnight-2026-12-13, 4372b9b, patterns/34-the-intelligence-layer.html) - Greg: Publish / Hold, level, spelling, product names (form 2026-12-13-intel)",
   "queue": "",
   "useThisPattern": ""
  },
@@ -259,7 +259,7 @@
   "level": "",
   "redTeam": "",
   "record": "",
-  "nextStep": "Not scheduled",
+  "nextStep": "Next start once The Intelligence Layer is published In Review - interview day on form 2026-12-13-signal",
   "queue": "",
   "useThisPattern": ""
  },
@@ -472,9 +472,9 @@
   "level": "Leadership",
   "redTeam": "Nov 3 - 8 findings, all accepted and applied",
   "record": "Yes",
-  "nextStep": "Value realized line LIVE (published Wed Nov 18 night)",
+  "nextStep": "Library move staged Sun Dec 13 (overnight-2026-12-13, ef38240; skill in the library pack, 18 skills) - Publish / Hold + image Mon (form 2026-12-13-dashboards)",
   "queue": "",
-  "useThisPattern": "Draft",
+  "useThisPattern": "Skill staged (library pack)",
   "id": "24",
   "pattern": "Dashboards That Answer a Question",
   "category": "Governance"

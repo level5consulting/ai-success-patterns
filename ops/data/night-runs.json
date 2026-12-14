@@ -122,7 +122,7 @@
   "may": "Sends one email to Greg; changes nothing else",
   "lastRun": "Nov 12, 3:47 PM",
   "lastResult": "Failed - Microsoft 365 returned 502/503 twice; a phone notification went instead and the 4 PM checks ran in chat",
-  "feedback": "\"Very effective\" - reads it every day (Greg, Nov 4) Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful.",
+  "feedback": "\"Very effective\" - reads it every day (Greg, Nov 4) Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful.",
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
@@ -136,9 +136,9 @@
   "needsDecision": "Next morning",
   "notes": "Up to 5 a week into In Review; 2 a week to Published",
   "may": "Works on branches; writes the form and trackers. Never merges, emails or posts",
-  "lastRun": "Dec 10, 11:21 PM",
-  "lastResult": "Finished about midnight, no stall",
-  "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful.",
+  "lastRun": "Dec 13, 11:21 PM",
+  "lastResult": "Finished about 11:55 PM, no stall",
+  "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  },
  {
@@ -422,7 +422,7 @@
   "may": "Sends one email to Greg. Never touches LinkedIn",
   "lastRun": "Nov 4, 10:47 AM",
   "lastResult": "Succeeded",
-  "feedback": "Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Somewhat.",
+  "feedback": "Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Somewhat. Dec 11: Somewhat.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/main/records/linkedin-comment-helper.md"
  },
  {
@@ -580,7 +580,7 @@
   "may": "Talks with Greg in chat; changes nothing on its own",
   "lastRun": "",
   "lastResult": "First one Mon Nov 16",
-  "feedback": "Nov 20: Very useful (marketing helper - its own night shift + Monday 1:1). Dec 5: Somewhat.",
+  "feedback": "Nov 20: Very useful (marketing helper - its own night shift + Monday 1:1). Dec 5: Somewhat. Dec 11: Somewhat.",
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
@@ -809,10 +809,10 @@
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
   "item": "Sunday run: Greg's Friday answers; agent feedback into the registry; Plans cleanup; stage Dashboards That Answer a Question library move; Intelligence Layer next step; story card; weekly record (finalize week of Dec 7)",
-  "status": "Scheduled",
-  "output": "",
-  "needsDecision": "",
-  "notes": "",
+  "status": "Done",
+  "output": "overnight-2026-12-13 (from overnight-2026-12-10): Dashboards That Answer a Question library move staged (ef38240 - skill in the library pack for all four tools, 18 skills; screenshots; image prompt); The Intelligence Layer In Review page (4372b9b, from draft 2; home card; off Coming soon); run record. ops: registry feedback, Plans cleanup, week plan (meeting optimization), NIGHTLY Mon-Thu updates, weekly record (week of Dec 7 finalized). 6 form items (orders 2026121311-16). No publishes, no web.",
+  "needsDecision": "Form: Dashboards Publish / Hold + image; Intelligence Layer Publish / Hold + level + spelling + product names; Signal vs. Noise interview day; lines to add in chat; learning; story",
+  "notes": "Morning review Fri Dec 11: 1:50-2:05 PM CT, 13 items, 46 answers, nothing open. Item 9 = Ghost in the Workflow; theme changed to meeting optimization; Taco = the meeting facilitator. Weekly record: week of Dec 7 finalized (61 items, 19 public); week of Dec 14 started.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  },
  {
@@ -825,5 +825,28 @@
   "output": "",
   "needsDecision": "",
   "notes": ""
+ },
+ {
+  "id": "mr-2026-12-11",
+  "night": "2026-12-11",
+  "time": "2:05 PM",
+  "workstream": "Morning review",
+  "item": "Finished 2:05 PM CT (started 1:50): 13 items, 46 answers, 0 left open",
+  "status": "MorningReview",
+  "output": "",
+  "needsDecision": "",
+  "notes": ""
+ },
+ {
+  "id": "r67",
+  "night": "2026-12-14",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Monday run: Greg's answers and review time; Taco 'bout AI Tuesday Dec 15 draft (Give the Meeting a Facilitator); publishes only on his word; story card",
+  "status": "Scheduled",
+  "output": "",
+  "needsDecision": "",
+  "notes": "",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  }
 ]

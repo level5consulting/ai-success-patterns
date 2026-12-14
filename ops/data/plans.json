@@ -121,8 +121,8 @@
   "plan": "Board bio - Assemble the Team",
   "horizon": "Later",
   "status": "Planned",
-  "nextStep": "Proposed Tue Dec 15 afternoon in chat (Greg confirms on the week plan card)",
-  "due": "2026-12-14",
+  "nextStep": "Tue Dec 15 afternoon in chat (you confirmed Fri)",
+  "due": "2026-12-15",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-weekplan"
  },
@@ -132,8 +132,8 @@
   "plan": "Five questions every board should ask about AI",
   "horizon": "Later",
   "status": "Planned",
-  "nextStep": "Proposed Tue Dec 15 afternoon with the board bio (week plan card)",
-  "due": "2026-12-14",
+  "nextStep": "Tue Dec 15 afternoon with the board bio (you confirmed Fri)",
+  "due": "2026-12-15",
   "owner": "Greg",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/4pm-checks-2026-11-12.md"
  },
@@ -160,87 +160,15 @@
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
-  "id": "P89",
-  "workstream": "Patterns",
-  "plan": "Rollout is not transformation (was The hidden decisions)",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Greg Dec 9: finance read Yes, draft 3 reads right, it becomes A TALK (not a pattern) - waits for a talk slot",
-  "due": "2026-12-07",
-  "owner": "Both",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/hidden-decisions-draft-3-2026-12-08.md",
-  "doneDate": "2026-12-09"
- },
- {
-  "id": "P95",
-  "workstream": "Patterns",
-  "plan": "Give Back the Good Work -> section of Automate the Invisible",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "DROPPED entirely Dec 8 (Greg: leave it out of Automate the Invisible and the library - an HR issue). Coming soon removal waits on branch drop-give-back-the-good-work",
-  "due": "2026-12-07",
-  "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/automate-the-invisible-give-back-2026-12-07.md",
-  "doneDate": "2026-12-08"
- },
- {
   "id": "P98",
   "workstream": "Content",
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Skipped Thu; same two open questions on Friday's card",
+  "nextStep": "Skipped Fri; same two open questions on Monday's card",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-story"
- },
- {
-  "id": "P100",
-  "workstream": "Patterns",
-  "plan": "Pattern cadence: Build for the Room",
-  "horizon": "Next week",
-  "status": "Done",
-  "nextStep": "DROPPED Dec 7 (Greg's interview) - covered by Think Together + The Chat Is Not Your Memory + Ghost in the Workflow",
-  "due": "2026-12-07",
-  "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/build-for-the-room-decision-2026-12-07.md",
-  "doneDate": "2026-12-07"
- },
- {
-  "id": "P103",
-  "workstream": "Sessions and content",
-  "plan": "Taco 'bout AI Tuesday (Dec 8) - Session 5 post + packs line",
-  "horizon": "Next week",
-  "status": "Done",
-  "nextStep": "Greg posted Tue Dec 8 (session-05 poster as thumbnail)",
-  "due": "2026-12-08",
-  "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-taco",
-  "doneDate": "2026-12-08"
- },
- {
-  "id": "P104",
-  "workstream": "Patterns library",
-  "plan": "Library moves: The Expertise Bridge (Mon) and Celebrate the Win (Wed)",
-  "horizon": "Next week",
-  "status": "Done",
-  "nextStep": "Both PUBLISHED: The Expertise Bridge Mon Dec 7, Celebrate the Win Wed Dec 9 (Leadership level, Greg's own photo)",
-  "due": "2026-12-09",
-  "owner": "Both",
-  "link": "https://aisuccesspatterns.com/patterns/30-celebrate-the-win.html",
-  "doneDate": "2026-12-09"
- },
- {
-  "id": "P105",
-  "workstream": "Sessions",
-  "plan": "Session 5 - Carla's Going-Away Present (Ghost in the Workflow)",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "PUBLISHED Tue Dec 8 in chat (video + card on Sessions)",
-  "due": "2026-12-08",
-  "owner": "Both",
-  "link": "https://aisuccesspatterns.com/sessions/",
-  "doneDate": "2026-12-08"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-13-story"
  },
  {
   "id": "P106",
@@ -254,48 +182,24 @@
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/lens-of-human-needs.md"
  },
  {
-  "id": "P107",
-  "workstream": "Operations",
-  "plan": "Night run access to the private repo (level5consulting/customers)",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Fixed Dec 8 - nightly task recreated with the private repo attached; Tue Dec 8 night run read and wrote it",
-  "due": "",
-  "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-07-private",
-  "doneDate": "2026-12-08"
- },
- {
-  "id": "P108",
-  "workstream": "Sessions and content",
-  "plan": "Thirsty Thursday (Dec 10) - Knob Creek 12",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Posted Thu Dec 10 (your opener, tasting notes, bridge and photo)",
-  "due": "2026-12-10",
-  "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-09/records/thirsty-2026-12-10/post-clean.md",
-  "doneDate": "2026-12-10"
- },
- {
   "id": "P109",
   "workstream": "Patterns",
-  "plan": "Pattern cadence: The Intelligence Layer",
+  "plan": "Pattern cadence: The Intelligence Layer - In Review page",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "You decided all 18 Thu (16 accepted or changed, 1 rejected). Draft 2 from accepted items only on Friday's form - reads right? item 9 meaning? next step",
-  "due": "2026-12-11",
+  "nextStep": "Built Sun night from draft 2 (your Fri answers: Ghost in the Workflow, reads right, build it). Publish / Hold, level, spelling in your quotes, product names - on Monday's card",
+  "due": "2026-12-14",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-intel"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-13-intel"
  },
  {
   "id": "P110",
   "workstream": "Operations",
   "plan": "Weekly HubSpot pack files (Thursdays) - first swap Thu Dec 10",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Moved to Fri Dec 11 in chat. Wed zips still current (main unchanged) - downloads on Friday's card; form-emails fix: what?",
-  "due": "2026-12-11",
+  "status": "Planned",
+  "nextStep": "Moved to Mon Dec 14 in chat (form emails fine). Dec 9 zips still current - main unchanged since Dec 9",
+  "due": "2026-12-14",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-packs"
  },
@@ -304,33 +208,36 @@
   "workstream": "Sessions and content",
   "plan": "Fable Friday (Dec 11) - The Endless Scroll",
   "horizon": "This week",
-  "status": "On track",
-  "nextStep": "Clean copy and your own image done in chat Thu morning; posts Fri Dec 11",
+  "status": "Done",
+  "nextStep": "Clean copy and your own image given in chat Fri",
   "due": "2026-12-11",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/fable-2026-12-11"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+  "doneDate": "2026-12-11"
  },
  {
   "id": "P112",
   "workstream": "Planning",
-  "plan": "Week of Dec 14 plan - theme (proposed): Intellectual debt - own the thinking",
+  "plan": "Week of Dec 14 plan - theme: meeting optimization",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Theme, Taco topic, board day, Christmas-week nights on Friday's card",
+  "status": "Done",
+  "nextStep": "You set the theme (meeting optimization), Taco Dec 15 = Give the Meeting a Facilitator, board Tue Dec 15 afternoon, Christmas week Sun-Tue only",
   "due": "2026-12-11",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-weekplan"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md",
+  "doneDate": "2026-12-11"
  },
  {
   "id": "P113",
   "workstream": "Agents",
   "plan": "Agent feedback - week of Dec 7",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "One question per helper on Friday's card; answers go into the registry Sunday night",
+  "status": "Done",
+  "nextStep": "In the registry: nightly Very, preview email Very, comment helper Somewhat, marketing helper Somewhat (Dec 11)",
   "due": "2026-12-11",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-agents"
+  "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY",
+  "doneDate": "2026-12-13"
  },
  {
   "id": "P114",
@@ -338,21 +245,21 @@
   "plan": "Lines that sound like you (weekly)",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Two lines on Friday's card - Keep adds them to the techniques file in chat",
-  "due": "2026-12-11",
+  "nextStep": "You kept both Fri - add them to the techniques file in chat (the night run never writes it); reminder on Monday's card",
+  "due": "2026-12-14",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-lines"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-13-lines"
  },
  {
   "id": "P115",
   "workstream": "Patterns library",
   "plan": "Library moves week of Dec 14: Dashboards That Answer a Question (Mon), Judge the Outcome, Not the Craft (Wed)",
   "horizon": "Next week",
-  "status": "Planned",
-  "nextStep": "Staged Sun and Tue nights with image prompts (upload button); publish on your word",
+  "status": "Needs Greg",
+  "nextStep": "Dashboards staged Sun night (commit ef38240): Publish / Hold + your image on Monday's card. Judge the Outcome staged Tue night",
   "due": "2026-12-16",
   "owner": "Both",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-13-dashboards"
  },
  {
   "id": "P116",
@@ -364,5 +271,27 @@
   "due": "2026-12-18",
   "owner": "Both",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md"
+ },
+ {
+  "id": "P117",
+  "workstream": "Sessions and content",
+  "plan": "Taco 'bout AI Tuesday (Dec 15) - Give the Meeting a Facilitator",
+  "horizon": "This week",
+  "status": "Planned",
+  "nextStep": "Your Fri pick: the meeting facilitator. Draft 1 Mon night (techniques file first, posting format, image card with upload)",
+  "due": "2026-12-15",
+  "owner": "Both",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md"
+ },
+ {
+  "id": "P118",
+  "workstream": "Patterns",
+  "plan": "Pattern cadence: Signal vs. Noise (next start)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Starts when The Intelligence Layer is published In Review - pick the interview day and the field-expert interviewer on Monday's card",
+  "due": "2026-12-14",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-13-signal"
  }
 ]
