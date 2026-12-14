@@ -652,6 +652,7 @@ Done: review time Fri Dec 11 (1:50-2:05 PM CT, 13 items, 46 answers, nothing ope
 - 2. Story-bank card.
 
 ## Tuesday, December 15
+- **NEW: Fables and bourbon section on the site (Greg, Dec 14: "I am thinking the fables and bourbon posts should be a section on my website" / "No interview or assemble the team. Let's add it to the night shift Tuesday night").** Build on a branch (never main without "publish"): a section page listing every posted Fable Friday and Thirsty Thursday post, each with its own page - the post text as posted, Greg's approved image (fables storybook, bourbon photo-realistic), the pattern it ties to with a link, and the date. Source the posts from records/fable-*/ and records/thirsty-*/ and the post-clean copies Greg marked Posted. No GitHub links; no copy-paste prompts; pattern links only. Add it to the site nav. Morning card with screenshots: does the section read right, names for the section, and anything to leave out.
 0. Greg's answers; apply; review time. Taco: clean copy only from his answers.
 1. **Stage library move: Judge the Outcome, Not the Craft** (same steps as Sunday's) + image prompt (`upload: true`). Publish / Hold card.
 2. **Thirsty Thursday Dec 17 draft 1** - the bourbon Greg picks at 4 PM Mon or Tue; his words, tasting notes as [GREG] spots (or his own); never write as if he did something he hasn't. POSTING FORMAT; keep mixing openers ("Did you hear" used Dec 10, "Oh I almost forgot" Dec 4). Image: his own upload or a photo-realistic prompt (no logos).
