@@ -10,3 +10,11 @@ Pattern: Avoid AI Slop with an LLM Interview. Interviewer: Dr. Miriam Kessler (m
 7. Where it goes wrong: "it needs to remove slop and bloat by doing what we are doing here. Use an interview to ensure that the key things are still there"
 8. Measures: "Hours and engagement. No one is one their laptop multi-tasking or asking their Ai for help"
 9. The opinion: "AI is not just a transcriber and action item taker. That is way to narrow of a scope. You can get so much more when you let the AI own agenda and pre-meeting work too."
+
+## Draft 1 decisions (Greg, Dec 14 in chat)
+1. Title "Session 6: Dan's Ops Review" - keep.
+2. Act I opens the morning of Dan's first ops review (six reviews, three hours, Carla gone) - yes.
+3. Greg's gate-review story told by Greg in Act III ("a former employer"; four hours to one; ask-for-help section) - yes.
+4. Act V: "Dan is amazed when the three hour scheduled meeting ends in one and with better outcomes and less anxiety than every before. The team agree to have all future meetings be one hour in length"
+5. Monty Python line - out: "It doesn't quite fit."
+Next: Assemble the Team on draft 1.
