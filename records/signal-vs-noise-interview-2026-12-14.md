@@ -10,3 +10,10 @@ Pattern: Avoid AI Slop with an LLM Interview. Interviewer: Dr. Ray Halvorsen (st
 7. What makes it objective: "So what I learned as well from the Honeywell podcast is there are 2 kinds of AI they use. LLMs and something they called Deterministic AI. It is written and follows predefined rules and produces predictable results. It reminded me of models are not good at everything"
 8. Where it goes wrong: "People don't understand that current LLM are not deterministic. They assume that they can effectively write prompt and add guard rails to make the world all bright an rosey, when in fact it is littered with landmines of inaccuracy"
 9. The opinion: "LLMs are amazing aggregators of words and images, control systems seem like they are just words and images, however there is more to it. In a control system there is intentional and unintentional misdirection. That is where an AI and human can have the most impact."
+
+## Draft 1 (in chat) - Greg's decisions, Dec 14
+1. Problem stays signal vs. noise, with watermelons inside it: "No watermelon projects are still a kind of noise. It is just a supression of the important noise"
+2. Deterministic rules decide what counts as a signal; the LLM investigates and explains what they flag - yes.
+3. A person still reviews what the rules flag, most of all a number that keeps quietly growing (like scope) - yes.
+4. NEW (Greg): "as the person continues to investigate the noise they need to give the AI feedback as to what the noise was so it can learn what is real and what is not"
+Open: measures / value realized from pattern usage (nothing yet); Honeywell example to verify against the Me, Myself, and AI episode.
