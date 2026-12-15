@@ -16,4 +16,5 @@ Pattern: Avoid AI Slop with an LLM Interview. Interviewer: Dr. Ray Halvorsen (st
 2. Deterministic rules decide what counts as a signal; the LLM investigates and explains what they flag - yes.
 3. A person still reviews what the rules flag, most of all a number that keeps quietly growing (like scope) - yes.
 4. NEW (Greg): "as the person continues to investigate the noise they need to give the AI feedback as to what the noise was so it can learn what is real and what is not"
-Open: measures / value realized from pattern usage (nothing yet); Honeywell example to verify against the Me, Myself, and AI episode.
+5. Measures (Greg): "They need to have a base line for signal to noise ratio and they need to see it going down as the AI learns. IE less watermelon projects"
+Open: Honeywell example to verify against the Me, Myself, and AI episode. Next: Assemble the Team on draft 1.
