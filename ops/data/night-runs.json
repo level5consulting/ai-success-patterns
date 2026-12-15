@@ -136,8 +136,8 @@
   "needsDecision": "Next morning",
   "notes": "Up to 5 a week into In Review; 2 a week to Published",
   "may": "Works on branches; writes the form and trackers. Never merges, emails or posts",
-  "lastRun": "Dec 13, 11:21 PM",
-  "lastResult": "Finished about 11:55 PM, no stall",
+  "lastRun": "Dec 14, 11:21 PM",
+  "lastResult": "Finished about 11:35 PM, no stall",
   "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  },
@@ -838,11 +838,34 @@
   "notes": ""
  },
  {
+  "id": "mr-2026-12-14",
+  "night": "2026-12-14",
+  "time": "12:24 PM",
+  "workstream": "Morning review",
+  "item": "Finished 12:24 PM CT (started 11:56): 12 items, 41 answers, 1 left open (done in chat that night)",
+  "status": "MorningReview",
+  "output": "",
+  "needsDecision": "",
+  "notes": ""
+ },
+ {
   "id": "r67",
   "night": "2026-12-14",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Monday run: Greg's answers and review time; Taco 'bout AI Tuesday Dec 15 draft (Give the Meeting a Facilitator); publishes only on his word; story card",
+  "item": "Monday run: Greg's answers and review time; team reviews of Session 6 draft 2 and Signal vs. Noise draft 1; library pack zips rebuilt; learning and story cards; weekly record",
+  "status": "Done",
+  "output": "ops: records/session-06-team-2026-12-14.md (21 items), records/signal-vs-noise-team-2026-12-14.md (19 items). overnight-2026-12-14 (from main 4d3c1c0): 4 library pack zips (18 skills), run record. 6 form items (orders 2026121411-16). No publishes, no web.",
+  "needsDecision": "Form: Session 6 21 items (before he records Tue); Signal vs. Noise 19 items + ratio wording; library pack swap (4 files); learning; story",
+  "notes": "Morning review Mon Dec 14: 11:56 AM-12:24 PM CT, 12 items, 41 answers; one left blank (Dashboards publish) and answered in chat. Taco post not drafted - it waits for the final Session 6 script.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-14/records/overnight-2026-12-14.md"
+ },
+ {
+  "id": "r68",
+  "night": "2026-12-15",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Tuesday run: Greg's answers and review time; stage Judge the Outcome, Not the Craft library move; fables and bourbon section + Keep AI Beautiful story page (branch only); Thirsty Thursday Dec 17 draft 1; pack check; story card",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",

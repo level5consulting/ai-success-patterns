@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-14-packs",
+ "order": 2026121414,
+ "title": "Pack swap needed - library pack only (4 files)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-14/records/hubspot-packs-2026-12-15/README.md",
+ "linkLabel": "Open what changed",
+ "summary": "**Replace the 4 library pack files in HubSpot.** Dashboards That Answer a Question went into the library at 10:05 PM Monday, after your swap. Until you replace them, the library pack page promises eighteen patterns and the download has seventeen.\n\n**Direct downloads (18 skills each):**\n- [Library pack - Claude](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-14/records/hubspot-packs-2026-12-15/AI-Success-Patterns-Library-Pack-Claude.zip)\n- [Library pack - ChatGPT](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-14/records/hubspot-packs-2026-12-15/AI-Success-Patterns-Library-Pack-ChatGPT.zip)\n- [Library pack - Gemini](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-14/records/hubspot-packs-2026-12-15/AI-Success-Patterns-Library-Pack-Gemini.zip)\n- [Library pack - Copilot](https://github.com/level5consulting/ai-success-patterns/raw/overnight-2026-12-14/records/hubspot-packs-2026-12-15/AI-Success-Patterns-Library-Pack-Copilot.zip)\n\n**Starter pack: leave it alone.** All four starter files match the ones you swapped Monday.\n\n**If you'd rather swap once this week:** Judge the Outcome, Not the Craft is due to publish Wednesday and would change these same 4 files again. Waiting until Thursday means one swap, but the page and the download disagree until then.",
+ "questions": [
+  {
+   "id": "swap",
+   "text": "Library pack files",
+   "choices": [
+    "Replaced all 4",
+    "Wait for Thursday",
+    "Some - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, December 14",
+ "status": "open"
+}

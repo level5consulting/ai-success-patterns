@@ -1,0 +1,201 @@
+{
+ "id": "2026-12-14-signal",
+ "order": 2026121412,
+ "title": "Signal vs. Noise draft 1 - team review (19 items)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/signal-vs-noise-team-2026-12-14.md",
+ "linkLabel": "Open the team review (all four voices)",
+ "summary": "Helen, Victor, Karen and Tom reviewed [draft 1](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/signal-vs-noise-draft-1-2026-12-14.md). No draft 2 until you decide.\n\n**Helen's objection to the premise:** \"If everybody already knew, what does this pattern change?\" She says normal variation is statistics and watermelon projects are people and honesty.\n\n**Worth knowing before you start:**\n- Item 1 pulls against your decision to keep watermelon projects inside the noise, and item 5 against your \"Deterministic AI\" wording. They're listed so you can reject them.\n- Item 11: draft 1 still says Honeywell sorts \"false positives and negatives out of millions of monitor signals worldwide\". Monday's check confirmed false positives from sensors and field devices, and operators' answers training the model - not the millions, and not the negatives.\n- Item 15: the ERP story gives the dollar amount, the merger and a description of the leader. Karen thinks people could work out who it is. The draft, the interview and this review already sit in the public repo, so if that bothers you, say so and it gets moved.\n\n**One seat was missing:** your standing rule puts Renee Calloway (\"who carries this?\") on every new pattern's team. She wasn't on the team you confirmed, so she didn't speak.\n\nEach item is its own question, persona in brackets, no recommendations.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Split the two problems, or say which one the page is about: normal variation is statistics, watermelon projects are people and honesty (Dr. Helen Marsh)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Answer on the page: if everyone already knew the ERP project was a stretch, what does this pattern change? (Dr. Helen Marsh)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Say how a rule tells normal movement from a real change - limits drawn from the process's own history (Dr. Helen Marsh)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Add a plain line that a false alarm and a missed signal are two different errors, and fixing one can make more of the other (Dr. Helen Marsh)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Call them fixed rules, not \"deterministic AI\" (Dr. Helen Marsh)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Name who owns the rules - who changes one and who deletes one (Victor Osei)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Say what actually changes when a person marks something as noise - fixed rules don't learn, and the LLM only knows what's kept in a record (Victor Osei)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Protect against wrong feedback: marking something as noise needs a name, a reason and an end date (Victor Osei)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Have the LLM lay out evidence for and against, not an explanation that closes the flag (Victor Osei)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Give every rule an action and an owner, or don't have the rule (Victor Osei)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Fix the Honeywell line to only what was verified (Victor Osei)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Say who sees a flag first (Karen Liu)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Set the rules with the leader on day one, before anyone is afraid (Karen Liu)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Say what the leader does the first time something turns red (Karen Liu)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. Change the ERP story's details so the company and the leader can't be worked out - or decide you're comfortable with them as they are (Karen Liu)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c16",
+   "text": "16. Take the baseline backward: for projects that failed or reset, count the weeks they reported green first (Tom Reddick)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c17",
+   "text": "17. Say that red should go up at first (Tom Reddick)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c18",
+   "text": "18. Say where the scope number comes from and what it's compared to (Tom Reddick)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c19",
+   "text": "19. Add the cost: hours spent reviewing flags next to what a missed one cost - the reader's own numbers (Tom Reddick)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "renee",
+   "text": "Renee Calloway - the standing \"who carries this?\" seat",
+   "choices": [
+    "Run her tonight, before draft 2",
+    "Skip her on this one"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, December 14",
+ "status": "open"
+}

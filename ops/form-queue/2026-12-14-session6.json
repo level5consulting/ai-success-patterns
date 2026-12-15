@@ -1,0 +1,219 @@
+{
+ "id": "2026-12-14-session6",
+ "order": 2026121411,
+ "title": "Session 6: Dan's Ops Review - team review (21 items, before you record)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/session-06-team-2026-12-14.md",
+ "linkLabel": "Open the team review (all four voices)",
+ "summary": "**You record today, so this one comes first.** Walt, Lena, Priya and Marcus reviewed [draft 2](https://github.com/level5consulting/ai-success-patterns/blob/session-06/sessions/session-06/webinar-session-06.md). Draft 3 and the deck get built in chat after you decide - nothing was built tonight.\n\n**Three things in the files that don't line up** (they sit behind items 16, 19 and 4):\n- **Timeline:** the first review takes an hour and Dan stops the meeting after the second, but Act V says the three-hour meeting \"ends in one\". A week has to pass, and the script doesn't say so.\n- **The live demo:** the Give the Meeting a Facilitator skill asks one question at a time, starting with permission, which meeting, and whether it should exist. It has no presenter interview - that is Avoid AI Slop with an LLM Interview. What you type on screen won't jump straight to a format.\n- **Four hours to one:** in your interview it was done by hand, then automated with a tool you already had. The script could leave people thinking AI did it.\n\n**Walt's objection to the premise:** \"He helped break it. If he doesn't say that out loud, every plant manager watching will say it for him.\"\n\n**Only you can write these (still open in draft 2):** your opener, the Act I button, the evidence line if you want one, the reveal, and the taco callback.\n\nEach item is its own question, persona in brackets, no recommendations. The Taco post comes after the script is final, so there is no post draft tonight.",
+ "questions": [
+  {
+   "id": "c1",
+   "text": "1. Have Dan own his part out loud - he sat through this meeting multi-tasking before it was his (Walt Brezinski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "2. Say who runs the hour - add running the meeting to what the people own (Walt Brezinski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "3. Give Dan a readiness rule: a review that isn't ready, or needs nothing from the room, doesn't get a slot (Walt Brezinski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "4. Say on camera that the real four-hours-to-one was done by hand and then with a tool you already had, not AI - before or with the reveal (Walt Brezinski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "5. Have Dan ask whether the meeting should exist, or who could send a page instead (Walt Brezinski)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c6",
+   "text": "6. Add one sentence so \"This is broken\" lands on the meeting, not on the two people who just presented (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "7. Show the phones as people coping with material they can't follow, not as bad behavior (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c8",
+   "text": "8. Change how engagement is measured: count the asks for help and the answers, not closed laptops (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c9",
+   "text": "9. Show one presenter using the \"Where I need help\" section and Dan answering it well (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "10. Say who can read a presenter's interview answers (Dr. Lena Ortiz)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "11. Have the presenter do her own interview - or say on camera that Dan is only standing in for her (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c12",
+   "text": "12. Let the presenter approve her one page before anyone else sees it (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c13",
+   "text": "13. Say where the cut material goes, so nobody keeps a second deck (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c14",
+   "text": "14. Count the presenters' prep time in the hours measure, not only the time in the room (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c15",
+   "text": "15. Have Dan say something about people putting the deck into the AI on their own phones (Priya Nandakumar)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c16",
+   "text": "16. Say the one-hour meeting is the next Monday, not the one Dan stopped (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c17",
+   "text": "17. Show what holds the hour past week four: an owner, what happens to a forty-slide deck, and a calendar block changed to one hour (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c18",
+   "text": "18. Say who decides what gets added to the standard format, and that things come off it too (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c19",
+   "text": "19. Make the live demo match the skill: it asks one question at a time, and the presenter interview is Avoid AI Slop with an LLM Interview (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c20",
+   "text": "20. Cut Act III to fit its five minutes - it holds the story, the two columns, the setup and the interview (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "c21",
+   "text": "21. Take a baseline for both measures before the first one-hour meeting (Marcus Bell)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "lines",
+   "text": "Your five open lines (opener, Act I button, evidence line, reveal, taco callback)",
+   "choices": [
+    "In the note",
+    "I'll do them in chat"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, December 14",
+ "status": "open"
+}

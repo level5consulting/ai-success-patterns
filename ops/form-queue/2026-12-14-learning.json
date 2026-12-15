@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-14-learning",
+ "order": 2026121415,
+ "title": "Learning - 15 minutes",
+ "link": "https://learn.microsoft.com/en-us/training/modules/explore-prebuilt-microsoft-365-copilot-agents/12-summary#completion",
+ "linkLabel": "Open where you finished module 2 (Microsoft Learn)",
+ "summary": "**Module 2 is done - all of it, not just the first 15 minutes.** Your notes comparing the Copilot coaches with the patterns are saved.\n\n**Today: Copilot agents course (Microsoft Learn MS-4019) - module 3, first 15 minutes.** The link opens the page where you finished module 2; go on to the next module in the path from there. I didn't open the web tonight, so I don't have module 3's name or length. Put both in the note and I'll size the next cards.\n\nYour big win is still finishing the MS-4019 path.",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "night": "Monday, December 14",
+ "status": "open"
+}

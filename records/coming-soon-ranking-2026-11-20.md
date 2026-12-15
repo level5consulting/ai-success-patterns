@@ -48,6 +48,8 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 - 2026-12-03: Pace rule (Greg, Dec 3 form 2026-12-02-schedule): the next new pattern starts "When Think Together reaches In Review". Think Together, Not Alone and Time Saved Is Not a Measure both reached In Review Dec 3 (published in chat). Build for the Room started Dec 3 night (prep only).
 - 2026-12-03: Picture the Idea First In Review Dec 2; Think Together, Not Alone In Review Dec 3 (draft 3, all 14 changes accepted, S1-S5 confirmed); Time Saved Is Not a Measure In Review Dec 3 (draft 3).
 
+- 2026-12-14: Signal vs. Noise team review run (team confirmed in chat: Helen Marsh adversarial, Victor Osei, Karen Liu, Tom Reddick) - records/signal-vs-noise-team-2026-12-14.md, 19 items and the ratio wording to Greg (forms 2026-12-14-signal, -signal-ratio). Draft 2 after he decides.
+
 ## Next (start one new pattern per run night, in order)
 | Night | Starts |
 |---|---|

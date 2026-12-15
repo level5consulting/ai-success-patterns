@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-14-signal-ratio",
+ "order": 2026121413,
+ "title": "Signal vs. Noise - does the ratio go up or down?",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/signal-vs-noise-draft-1-2026-12-14.md",
+ "linkLabel": "Open draft 1",
+ "summary": "You said: \"They need to have a base line for signal to noise ratio and they need to see it going down as the AI learns. IE less watermelon projects\"\n\nA signal-to-noise ratio gets **better when it goes up** (more signal for each bit of noise). What goes down is the noise: false alarms and watermelon projects.\n\n**Suggested line for the page:** \"Take a baseline of your signal-to-noise ratio. As the feedback builds up, the ratio goes up and the noise goes down - fewer false alarms, fewer watermelon projects.\"\n\nYour quote itself stays as you said it in the interview record.",
+ "questions": [
+  {
+   "id": "ratio",
+   "text": "The wording on the page",
+   "choices": [
+    "Use the suggested line",
+    "Change - see note",
+    "Keep my wording"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, December 14",
+ "status": "open"
+}
