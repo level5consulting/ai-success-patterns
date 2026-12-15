@@ -10,3 +10,10 @@ Source: records/signal-vs-noise-interview-2026-12-14.md. Greg's words where quot
 **People.** A person reviews what the rules flag - most of all a number that keeps quietly growing, like scope - because that's where intentional and unintentional misdirection hide: "That is where an AI and human can have the most impact." And the loop closes: "as the person continues to investigate the noise they need to give the AI feedback as to what the noise was so it can learn what is real and what is not."
 
 **Measure.** Greg: "They need to have a base line for signal to noise ratio and they need to see it going down as the AI learns. IE less watermelon projects." (Wording note for the page: the ratio goes UP; the noise - false alarms and watermelon projects - goes down. Greg to confirm.) Value realized from pattern usage: insert your own numbers.
+
+## Honeywell check (Dec 14, in chat)
+Episode: "See, Think, Act, and Learn With AI: Honeywell Technologies's Suresh Venkatarayalu" - Me, Myself, and AI, Oct 27, 2026 (SVP & CTO, Honeywell Technologies). Verified from the transcript page (https://podscan.fm/e/ep_wabyjg488w54j3vd, first part only):
+- Earlier systems "built around deterministic models, heuristic models" (safety-critical); newer ones probabilistic; Honeywell layers probabilistic models on top of deterministic ones (~2:52-3:47).
+- "20 to 60% of false positive coming from sensor inputs or from field devices"; AI can eliminate those (~4:44).
+- Building example (~6:11): the system asks operators whether an alert is a false positive, and their answers train the model - same as Greg's feedback loop.
+NOT verified (from ChatGPT): the "85% accurate" figure and the 18:56 timestamp - not in the visible transcript. Don't use them unless Greg hears them in the episode.
