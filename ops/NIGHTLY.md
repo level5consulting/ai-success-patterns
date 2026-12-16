@@ -702,3 +702,15 @@ Done: Greg's answers and review time (9:33-10:23 AM CT, 12 items, 78 answers, no
 - **Session 6 PUBLISHED Tue Dec 15, 8:23 PM (Greg: "publish"):** video sessions/media/session-06-dans-ops-review.mp4 (9:40), poster = title slide, card on sessions/ (Give the Meeting a Facilitator + Avoid AI Slop). Greg posts the Taco post tonight (link in the first comment). Board bio + Five board questions interview moved to Wed Dec 16 afternoon.
 - **Judge the Outcome, Not the Craft PUBLISHED to the library Wed Dec 16, 12:06 PM (Greg: "publish")** - 10c28ba cherry-picked, Greg's image (og:image + figure), records off main; deploy needed one rerun (the usual artifact hiccup). Library pack now 19 - Thursday's pack card.
 - **Wed Dec 16:** Starter Pack post went up ~12:15 PM (Greg). Second post ("Do 2 today") = the intellectual debt repost, done in chat at 4 PM with Greg - re-read the Noema PDF (customers sources/) for the points; don't rebuild them from memory. Thirsty Thursday (Louisville last trip: Buffalo Trace, Eagle Rare 10, Blanton's) still to draft in chat. Board interview moved again - Greg's call.
+- **TONIGHT - Thirsty Thursday Dec 17 card (built in chat Wed Dec 16; Greg confirms on tomorrow's form):** put this on the form as a card with Approve / Change, plus an image card with `upload: true`. Greg: "put all of this in the night shift to be confirmed tomorrow". Do NOT rewrite it.
+  POST (no links - links in the first comment only, Greg Dec 16):
+  "This week I've been all about making meetings shorter. In Tuesday's Taco 'bout AI, Dan took a three hour ops review down to one.
+
+  Last weekend I had a meeting I never wanted to end.
+
+  I took my last trip to Louisville. My son is moving away, so it is a sad time. I did get one each of my favorites. Buffalo Trace, Eagle Rare 10 year and Blanton's. #Bourbon
+
+  No agenda. No facilitator. No action items. Some meetings you give to AI so you have more time for the ones you never would. #ThirstyThursday #AI"
+  FIRST COMMENT: "https://aisuccesspatterns.com" (Greg: the main site, not the sessions page).
+  On the card, mark what is Greg's words (the Louisville paragraph, from his Dec 15 form note + "my son is moving away" Dec 16) vs. Claude's framing (opening two lines and the closing paragraph) - Greg hasn't confirmed the closing line yet.
+  IMAGE PROMPT (Greg: "Make the picture a moving truck"): "Photo-realistic image, 16:9, late afternoon. A rental moving truck backed up to a brick house on a tree-lined Louisville street, back door rolled up, a few boxes and a lamp inside. On the porch step in the foreground, three bourbon bottles sit side by side with their labels turned away. Warm autumn light, long shadows. No people, no logos, no readable text." Greg's upload = approval.
