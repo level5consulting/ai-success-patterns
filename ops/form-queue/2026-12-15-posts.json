@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-15-posts",
+ "title": "Fables and bourbon section - built, for your review",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/fables-and-bourbon-landing.jpg",
+ "linkLabel": "Open the landing page screenshot",
+ "summary": "**A new section with six of your posts, each on its own page.** It's on a branch, not live. It has a link in the left menu, the pattern behind each post, and a starter or library pack box on most pages.\n\nScreenshots: [landing page](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/fables-and-bourbon-landing.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/fables-and-bourbon-phone.jpg) - [a fable](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/fable-page.jpg) - [a bourbon post](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/bourbon-page.jpg) - [one with no image](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/bourbon-page-no-image.jpg)\n\n| Post | Date | What I need |\n|---|---|---|\n| The Endless Scroll | Dec 11 | Nothing on file says it was posted - confirm |\n| The Wizard Who Asked First | Dec 5 | Your opener: I only have \"I'm starting a fable series\" |\n| Knob Creek 12 Year, at Costco | Dec 10 | Nothing |\n| Build Your Own Blend (Big Bat) | Dec 3 | Nothing |\n| No Pour This Week (Louisville) | Nov 20 | Confirm it was posted; no image on file |\n| Three Ages, One Lesson (flight) | Nov 6 | You had changes I don't have; no image on file |\n| **Blanton's - not built** | Nov 13 | The final text was only in chat. Paste it and I'll add the page |\n\n**My picks, change any:** the page titles, the one-line blurbs, and the patterns behind Three Ages (Test Adversarially, Ghost in the Workflow, Models Are Not Good at Everything). Post text is as I have it on file, old tagline and hashtags included.",
+ "questions": [
+  {
+   "id": "reads",
+   "text": "Does the section read right?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "name",
+   "text": "Name for the section",
+   "choices": [
+    "Fables and Bourbon",
+    "Other - see note"
+   ]
+  },
+  {
+   "id": "out",
+   "text": "Anything to leave out?",
+   "choices": [
+    "Keep all six",
+    "Leave some out - see note"
+   ]
+  },
+  {
+   "id": "text",
+   "text": "Posted text that needs fixing (paste in the note)",
+   "choices": [
+    "Text as built is right",
+    "Fixes in the note",
+    "I'll paste them in chat"
+   ]
+  },
+  {
+   "id": "pub",
+   "text": "Publish the section?",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121515,
+ "night": "Tuesday, December 15",
+ "status": "open"
+}

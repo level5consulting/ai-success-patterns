@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-15-signal",
+ "title": "Signal vs. Noise - draft 2, and Renee's 5 items",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/signal-vs-noise-draft-2-2026-12-15.md",
+ "linkLabel": "Open draft 2",
+ "summary": "**Draft 2 is written from your 19 decisions.** [Renee's review](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/signal-vs-noise-team-2-2026-12-15.md) ran first, on the same draft the others read. **Her 5 items are not in draft 2** - they're yours to decide below.\n\n**Her main point:** the draft says \"a person\" does the work, and that person is her. \"So first, tell me what I stop doing.\"\n\n**Two spots where I had to choose:**\n- **Who sees a flag first** (item 12). You accepted saying it, but not who. I wrote: the person who owns the work sees it first and can add a note, then the meeting owner sees it.\n- **What learns** (items 5 and 7). Deterministic AI stays, in your words. The page says those rules don't change by themselves: the LLM learns from the written record, and the meeting owner changes the rules.\n\nThe Honeywell line stays as you verified it. The ERP story keeps its details. Your quotes still have their typos.",
+ "questions": [
+  {
+   "id": "r20",
+   "text": "20. Say what comes off the coordinator's plate - chasing people for a color when the rules can read the numbers at the source (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "r21",
+   "text": "21. Say when the old status report stops, so nobody builds two (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "r22",
+   "text": "22. The person who knows the work marks something as noise, not the person who builds the report (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "r23",
+   "text": "23. Put the rule's name and owner on every flag, so the person who sends the report doesn't have to answer for it (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "r24",
+   "text": "24. Start with one project and a couple of rules (Renee Calloway)",
+   "choices": [
+    "Accept",
+    "Change - see note",
+    "Reject"
+   ]
+  },
+  {
+   "id": "first",
+   "text": "Who sees a flag first: the owner of the work, then the meeting owner",
+   "choices": [
+    "Right",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "learn",
+   "text": "What learns: the LLM from the record, with the meeting owner changing the rules",
+   "choices": [
+    "Right",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "reads",
+   "text": "Does draft 2 read right?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "next",
+   "text": "After your answers",
+   "choices": [
+    "Draft 3, then build the In Review page",
+    "Draft 3 only",
+    "Hold"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121514,
+ "night": "Tuesday, December 15",
+ "status": "open"
+}

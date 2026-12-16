@@ -861,11 +861,34 @@
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-14/records/overnight-2026-12-14.md"
  },
  {
+  "id": "mr-2026-12-15",
+  "night": "2026-12-15",
+  "time": "10:23 AM",
+  "workstream": "Morning review",
+  "item": "Finished 10:23 AM CT (started 9:33): 12 items, 78 answers, 0 left open",
+  "status": "MorningReview",
+  "output": "",
+  "needsDecision": "",
+  "notes": ""
+ },
+ {
   "id": "r68",
   "night": "2026-12-15",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Tuesday run: Greg's answers and review time; stage Judge the Outcome, Not the Craft library move; fables and bourbon section + Keep AI Beautiful story page (branch only); Thirsty Thursday Dec 17 draft 1; pack check; story card",
+  "item": "Tuesday run: Greg's answers and review time; Signal vs. Noise - Renee Calloway's review, then draft 2; Judge the Outcome, Not the Craft staged; fables and bourbon section + Keep AI Beautiful page (branch only); Thirsty Dec 17 draft 1; Starter Pack post draft 2; pack check; learning and story cards",
+  "status": "Done",
+  "output": "overnight-2026-12-15 (from main 59fd5d0): Judge the Outcome library move (10c28ba), fables and bourbon section (a26c0c8). ops: Signal vs. Noise review and draft 2, Thirsty draft 1, move record, screenshots, section builder. 8 form items (orders 2026121511-18). No publishes, no web.",
+  "needsDecision": "Form: Judge the Outcome Publish / Hold + image; Thirsty bourbon and notes; Starter Pack post day; Signal vs. Noise 5 items + 2 spots; fables and bourbon section; Keep AI Beautiful posted text; learning; story",
+  "notes": "Morning review Tue Dec 15: 9:33-10:23 AM CT, 12 items, 78 answers, nothing open. No bourbon pick on file. Posted text missing for Nov 13, Dec 14 and the Dec 5 opener. Pack check: library changed Dec 14 (Dashboards), card waits for Thursday as Greg asked.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-15.md"
+ },
+ {
+  "id": "r69",
+  "night": "2026-12-16",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Wednesday run: Greg's answers and review time; library pack zips and the Thursday pack card; Thirsty clean copy; Fable Friday Dec 18 The Friendly Crystal clean copy; Signal vs. Noise draft 3 if decided; posts section fixes; story card",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",

@@ -11,7 +11,7 @@ With dates, only the weeks containing those dates are written; without, every we
 """
 import json, glob, os, re, sys, datetime as dt
 
-PRIVATE_ID = re.compile(r'mkt-|story|board|five$|outreach|upd-|maribeth|nysa|scott-baker|unger|parsons|resume|handout|comments|-lens$')
+PRIVATE_ID = re.compile(r'mkt-|story|starterpost|board|five$|outreach|upd-|maribeth|nysa|scott-baker|unger|parsons|resume|handout|comments|-lens$')
 PRIVATE_TEXT = re.compile(r'HubSpot|story bank|story-bank|customers repo', re.I)
 UTC_TO_CT = dt.timedelta(hours=-6)  # CST; good enough for Oct-Mar. CDT (-5) before Nov 1.
 
@@ -104,7 +104,9 @@ def main():
         name = f'week-of-{monday.isoformat()}.md'
         open(os.path.join(full_dir, name), 'w').write(render(monday, docs, False))
         pub = [x for x in docs if not is_private(*x)]
-        open(os.path.join(pub_dir, name), 'w').write(render(monday, pub, True))
+        # stories Greg mentions in a note stay out of the public copy (Dec 15)
+        text = re.sub(r'I should tell you a story[^"\n]*', '[story kept for the private bank]', render(monday, pub, True))
+        open(os.path.join(pub_dir, name), 'w').write(text)
         print(name, len(docs), 'items,', len(pub), 'public')
 
 

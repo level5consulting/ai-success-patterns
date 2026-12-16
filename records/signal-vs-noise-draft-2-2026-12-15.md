@@ -56,7 +56,7 @@ Scope is the example. Say where the number comes from and what it's compared to:
 ### Step 6 - Feed back what was noise
 "as the person continues to investigate the noise they need to give the AI feedback as to what the noise was so it can learn what is real and what is not."
 
-**What actually changes (item 7):** "The LLM needs to use the Chat is not your memory to actually learn" - and that record is the point. [Synthesized] Each decision goes in a written record the LLM reads before it looks at the next flag. The deterministic rules don't change on their own - the meeting owner changes them, using that record.
+**What actually changes (item 7):** "The LLM needs to use the Chat is not your memory to actually learn". [Synthesized] Each decision goes in a written record the LLM reads before it looks at the next flag. The deterministic rules don't change on their own - the meeting owner changes them, using that record.
 
 **Guard against wrong feedback (item 8) [Synthesized]:** marking something as noise takes a name, a reason and an end date. On that date it comes back on by itself.
 

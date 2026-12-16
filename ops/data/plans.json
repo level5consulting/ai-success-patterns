@@ -77,10 +77,10 @@
   "plan": "AI learning - Claude, Copilot, ChatGPT",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "MS-4019 module 2 finished Mon Dec 14. Tuesday card = module 3, first 15 minutes. Big-win milestone = finish the MS-4019 path (private)",
+  "nextStep": "Another MS-4019 module finished Tue Dec 15 (no-code Copilot agent in SharePoint). Wednesday's card = the next module, first 15 minutes. Big-win milestone = finish the MS-4019 path",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-14-learning"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-learning"
  },
  {
   "id": "P36",
@@ -121,8 +121,8 @@
   "plan": "Board bio - Assemble the Team",
   "horizon": "Later",
   "status": "Planned",
-  "nextStep": "Tue Dec 15 afternoon in chat (you confirmed Fri)",
-  "due": "2026-12-15",
+  "nextStep": "Moved to Wed Dec 16 afternoon in chat",
+  "due": "2026-12-16",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-weekplan"
  },
@@ -132,8 +132,8 @@
   "plan": "Five questions every board should ask about AI",
   "horizon": "Later",
   "status": "Planned",
-  "nextStep": "Tue Dec 15 afternoon with the board bio (you confirmed Fri)",
-  "due": "2026-12-15",
+  "nextStep": "Wed Dec 16 afternoon in chat",
+  "due": "2026-12-16",
   "owner": "Greg",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/4pm-checks-2026-11-12.md"
  },
@@ -165,10 +165,10 @@
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Skipped Mon; same two open questions on Tuesday's card",
+  "nextStep": "Skipped Tue; three open questions on Wednesday's card",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-14-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-story"
  },
  {
   "id": "P106",
@@ -198,11 +198,11 @@
   "workstream": "Operations",
   "plan": "Weekly HubSpot pack files (Thursdays) - first swap Thu Dec 10",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "All 8 swapped Mon Dec 14. Then Dashboards joined the library pack, so its 4 files need replacing again - starter pack unchanged. Links on Tuesday's card",
-  "due": "2026-12-15",
+  "status": "On track",
+  "nextStep": "You said wait for Thursday. Wednesday night builds the 4 library files and lists what changed: Dashboards That Answer a Question, plus Judge the Outcome if it publishes. Starter pack: no changes",
+  "due": "2026-12-17",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-14-packs"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  },
  {
   "id": "P111",
@@ -257,11 +257,11 @@
   "workstream": "Patterns library",
   "plan": "Library moves week of Dec 14: Dashboards That Answer a Question (Mon), Judge the Outcome, Not the Craft (Wed)",
   "horizon": "This week",
-  "status": "On track",
-  "nextStep": "Dashboards That Answer a Question is live in the library (Mon Dec 14, 10:05 PM, your image). Judge the Outcome, Not the Craft gets staged Tue night for Wed",
+  "status": "Needs Greg",
+  "nextStep": "Dashboards is live. Judge the Outcome, Not the Craft is staged for today - Publish / Hold and the image on the form",
   "due": "2026-12-16",
   "owner": "Both",
-  "link": "https://aisuccesspatterns.com/patterns/24-dashboards-that-answer-a-question.html"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-judge"
  },
  {
   "id": "P116",
@@ -279,11 +279,12 @@
   "workstream": "Sessions and content",
   "plan": "Taco 'bout AI Tuesday (Dec 15) - Give the Meeting a Facilitator",
   "horizon": "This week",
-  "status": "Waiting",
-  "nextStep": "Waits for the final Session 6 script - the post is written in chat after that. No draft written Mon night",
+  "status": "Done",
+  "nextStep": "Posted Tue Dec 15 with the Session 6 title slide",
   "due": "2026-12-15",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-14-session6"
+  "link": "https://aisuccesspatterns.com/sessions/",
+  "doneDate": "2026-12-15"
  },
  {
   "id": "P118",
@@ -291,20 +292,65 @@
   "plan": "Pattern cadence: Signal vs. Noise",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Interview and draft 1 done in chat Mon; team review ran Mon night - 19 items to decide, plus the ratio wording. Draft 2 after that",
-  "due": "2026-12-15",
+  "nextStep": "Draft 2 written from your 19 decisions. Renee reviewed first: 5 items to decide, plus two spots to confirm",
+  "due": "2026-12-16",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-14-signal"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-signal"
  },
  {
   "id": "P119",
   "workstream": "Sessions and content",
   "plan": "Session 6 (Tue Dec 15) - Dan's Ops Review",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Team review ran Mon night - 21 items to decide before you record. Then draft 3 and the deck get built in chat",
+  "status": "Done",
+  "nextStep": "Recorded and published Tue Dec 15, 8:23 PM (Dan's Ops Review, 9:40)",
   "due": "2026-12-15",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-14-session6"
+  "link": "https://aisuccesspatterns.com/sessions/",
+  "doneDate": "2026-12-15"
+ },
+ {
+  "id": "P120",
+  "workstream": "Sessions and content",
+  "plan": "Thirsty Thursday (Dec 17)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Draft 1 ties to meeting optimization. Needs your bourbon and tasting notes",
+  "due": "2026-12-16",
+  "owner": "Both",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-thirsty"
+ },
+ {
+  "id": "P121",
+  "workstream": "Site",
+  "plan": "Fables and bourbon section",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Built on a branch: 6 posts, each on its own page. Confirm the posted text, the name and Publish / Hold",
+  "due": "2026-12-16",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-posts"
+ },
+ {
+  "id": "P122",
+  "workstream": "Site",
+  "plan": "Keep AI Beautiful story page (four panels)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Built on a branch. Needs the final text you posted on LinkedIn",
+  "due": "2026-12-16",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-story-page"
+ },
+ {
+  "id": "P123",
+  "workstream": "LinkedIn",
+  "plan": "Starter Pack post",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Draft 2 with an image prompt. Pick the day - the repost is also aimed at Wednesday",
+  "due": "2026-12-16",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-starterpost"
  }
 ]

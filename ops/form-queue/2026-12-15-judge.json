@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-15-judge",
+ "title": "Judge the Outcome, Not the Craft - ready for the library (today's move)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/judge-library.jpg",
+ "linkLabel": "Open the library card screenshot",
+ "summary": "**Staged, not published.** Say \"publish\" here or in chat and it goes live: In Review tag off, library entry on (Governance, Leadership - the level the page already has), and a new skill in the library pack for Claude, ChatGPT, Gemini and Copilot. That makes 25 published patterns and 19 library skills. The page text didn't change.\n\nScreenshots: [library card](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/judge-library.jpg) - [page top](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/judge-page-top.jpg) - [Use this pattern box](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/judge-use-this-pattern.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/judge-phone.jpg). New tonight, worth a read: [the skill](https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-15/starter-packs/library/claude/skills/judge-the-outcome-not-the-craft/SKILL.md).\n\n**Image prompt (photo-realistic):**\nPhoto-realistic image, 16:9, warm natural-light office. A plant manager in her 50s, business casual, stands at a light wood table and runs her hand over a finished, precisely machined metal part, checking it against a single-page checklist with a few ticked boxes. Beside her, an engineer in his 40s with reading glasses pushed up on his head leans in to point at one spot on the part. Behind them, slightly out of focus, a laptop shows dense lines of code that neither of them is looking at. A green plant, a brass desk lamp, warm off-white walls, soft window light from the left, soft shadows, calm and focused expressions. No logos, no brand names, no readable text.\n\n**Packs:** no swap card today. You said Thursday, so Wednesday night I build the 4 library files and list what changed: Dashboards That Answer a Question, plus this one if you publish it. Starter pack: no changes.",
+ "questions": [
+  {
+   "id": "pub",
+   "text": "Library move",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "Image - upload yours here (your upload is your approval)",
+   "choices": [
+    "Use my upload",
+    "Change the prompt - see note",
+    "Publish without an image for now"
+   ],
+   "upload": true
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121511,
+ "night": "Tuesday, December 15",
+ "status": "open"
+}

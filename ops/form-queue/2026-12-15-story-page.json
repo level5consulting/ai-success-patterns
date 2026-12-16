@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-15-story-page",
+ "title": "Keep AI Beautiful - the page with all four panels",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-15/keep-ai-beautiful-page.jpg",
+ "linkLabel": "Open the page screenshot",
+ "summary": "**Built with the four panels in your order:** library, mailroom, lost skill, bridge. Each one sits under the paragraph it goes with. It lives in the Fables and Bourbon section under \"Stories\", and it's not live.\n\n**The words aren't your final post.** The version you put on LinkedIn isn't saved anywhere I can read. This uses the Dec 14 draft plus the two edits I could place: the \"People started noticing\" paragraph is out, and \"I see two destinations\" is in. Your opener and the \"AI bloat\" edit are missing. Paste the posted text and I'll swap it in word for word.\n\n**Also my picks:** the pattern link (Avoid AI Slop with an LLM Interview), and cutting the panels from your stacked image. They're a little smaller than your other images but sharp at this size.",
+ "questions": [
+  {
+   "id": "text",
+   "text": "The posted text",
+   "choices": [
+    "Pasted in the note",
+    "I'll paste it in chat",
+    "Use it as built"
+   ]
+  },
+  {
+   "id": "reads",
+   "text": "The page with the four panels",
+   "choices": [
+    "Looks right",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "pub",
+   "text": "Publish this page?",
+   "choices": [
+    "Publish with the section",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121516,
+ "night": "Tuesday, December 15",
+ "status": "open"
+}

@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-15-thirsty",
+ "title": "Thirsty Thursday (Dec 17) - draft 1: needs your bourbon",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/thirsty-2026-12-17/post-draft-1.md",
+ "linkLabel": "Open draft 1",
+ "summary": "**I have no bourbon pick on file for this week**, so the bottle and the tasting notes are blank spots. Give me those two and the clean copy is ready Wednesday night.\n\nIt ties to this week's theme with your four-hours-to-one meeting. The first two paragraphs and \"AI is not just a transcriber...\" are mostly your Session 6 interview words. The rest is mine.\n\n---\nWe used to have a stage gate review meeting that took 4 hours a week.\n\nLeaders spent their time picking apart the documents rather than focusing on what was important (how they could help). So we gave the presenters a section where they could ask for help. Four hours became one. No AI in it, that was all design.\n\nThat leaves three hours and [GREG: this week's bourbon]. #ThirstyThursday\n\n[GREG: your tasting notes, in your words. Or where you found it.] #Bourbon\n\nThe difference today is how easy it is to start. AI is not just a transcriber and action item taker. That is way too narrow of a scope. Let it own the prep, the one standard format and the notes. You keep the decisions. #AI #AISuccessPatterns\n\nGive the Meeting a Facilitator is a free skill for Claude, ChatGPT, Gemini or Copilot. Check out aisuccesspatterns.com\n\n**First comment:**\nDan's Ops Review, ten minutes: aisuccesspatterns.com/sessions\nThe skill is in the free library pack: aisuccesspatterns.com/library-pack/\n---\n\n**Image prompt, if you don't have your own photo:**\nPhoto-realistic image, 16:9, warm late-afternoon window light from the side. A man in his 50s in a business-casual quarter-zip sweater sits back in a chair at a light wood table in an empty meeting room, relaxed, with a small glass of amber bourbon in front of him. The other chairs are pushed in and empty. On the table, one single sheet of paper lies next to a closed laptop. A plain wall clock behind him, slightly out of focus, a green plant, a brass lamp, warm off-white walls, soft shadows, a calm, satisfied expression. No logos, no bottle labels, no brand names, no readable text.",
+ "questions": [
+  {
+   "id": "bourbon",
+   "text": "This week's bourbon and your tasting notes",
+   "choices": [
+    "In the note",
+    "No pour this week - see note"
+   ]
+  },
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Use as is (with my bourbon)",
+    "Change - see note",
+    "Different idea - see note"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "Image - upload yours here (your upload is your approval)",
+   "choices": [
+    "Use my upload",
+    "Approve the prompt",
+    "Change the prompt - see note"
+   ],
+   "upload": true
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121512,
+ "night": "Tuesday, December 15",
+ "status": "open"
+}
