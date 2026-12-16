@@ -1,6 +1,6 @@
 # AI Success Patterns - Library Pack (ChatGPT)
 
-The rest of the published library, after the five Start here patterns (18 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
+The rest of the published library, after the five Start here patterns (19 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
 
 ## What's inside
 - AI Friction
@@ -11,6 +11,7 @@ The rest of the published library, after the five Start here patterns (18 skills
 - Dashboards That Answer a Question
 - Embed the Expert
 - Give the Meeting a Facilitator
+- Judge the Outcome, Not the Craft
 - Models Are Not Good at Everything
 - Onboard, Don't Program
 - Own the Thinking

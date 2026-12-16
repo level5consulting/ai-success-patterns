@@ -18,14 +18,14 @@
   <a class="brand" href="#top">AI Success Patterns</a>
   <input type="checkbox" id="m" aria-label="Show menu"><label class="mbtn" for="m">Menu</label>
   <div class="navs">
-    <nav aria-label="Main"><a href="index.html#patterns" data-cat="all">All patterns <small>24</small></a></nav>
+    <nav aria-label="Main"><a href="index.html#patterns" data-cat="all">All patterns <small>25</small></a></nav>
     <h4>Start here</h4>
     <nav aria-label="Start here" class="startnav"><a href="patterns/05-avoid-ai-slop.html">Avoid AI Slop</a><a href="patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="patterns/15-the-night-shift.html">The Night Shift</a><a href="patterns/08-assemble-the-team.html">Assemble the Team</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a></nav>
     <h4>Patterns by type</h4>
     <details class="pgroup"><summary>In the chat <small>6</small></summary><nav aria-label="In the chat patterns"><a href="patterns/05-avoid-ai-slop.html">Avoid AI Slop with an LLM Interview</a><a href="patterns/01-begin-with-end-in-mind.html">Begin with the End in Mind</a><a href="patterns/30-celebrate-the-win.html">Celebrate the Win</a><a href="patterns/25-the-chat-is-not-your-memory.html">The Chat Is Not Your Memory</a><a href="patterns/09-compressed-apprenticeship.html">The Compressed Apprenticeship</a><a href="patterns/14-embed-the-expert.html">Embed the Expert</a></nav></details>
     <details class="pgroup"><summary>Runs on its own <small>4</small></summary><nav aria-label="Runs on its own patterns"><a href="patterns/04-ai-operations-manager.html">The AI Operations Manager</a><a href="patterns/08-assemble-the-team.html">Assemble the Team</a><a href="patterns/15-the-night-shift.html">The Night Shift</a><a href="patterns/02-onboard-dont-program.html">Onboard Don't Program</a></nav></details>
     <details class="pgroup"><summary>Accuracy <small>6</small></summary><nav aria-label="Accuracy patterns"><a href="patterns/18-avoid-the-naughty-list.html">Avoid the Naughty List</a><a href="patterns/28-the-expertise-bridge.html">The Expertise Bridge</a><a href="patterns/10-models-are-not-good-at-math.html">Models Are Not Good at Everything</a><a href="patterns/07-own-the-thinking.html">Own the Thinking</a><a href="patterns/17-right-tool-right-job.html">Right Tool, Right Job</a><a href="patterns/03-test-adversarially.html">Test Adversarially</a></nav></details>
-    <details class="pgroup"><summary>Governance <small>8</small></summary><nav aria-label="Governance patterns"><a href="patterns/23-ai-friction.html">AI Friction</a><a href="patterns/13-automate-the-invisible.html">Automate the Invisible</a><a href="patterns/24-dashboards-that-answer-a-question.html">Dashboards That Answer a Question</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a><a href="patterns/29-give-the-meeting-a-facilitator.html">Give the Meeting a Facilitator</a><a href="patterns/11-productivity-to-headcount-trap.html">The Productivity-to-Headcount Trap</a><a href="patterns/21-redesign-the-stream-not-the-role.html">Redesign the Stream, Not the Role</a><a href="patterns/22-ten-people-one-idea.html">Ten People, One Idea</a></nav></details>
+    <details class="pgroup"><summary>Governance <small>9</small></summary><nav aria-label="Governance patterns"><a href="patterns/23-ai-friction.html">AI Friction</a><a href="patterns/13-automate-the-invisible.html">Automate the Invisible</a><a href="patterns/24-dashboards-that-answer-a-question.html">Dashboards That Answer a Question</a><a href="patterns/12-ghost-in-the-workflow.html">Ghost in the Workflow</a><a href="patterns/29-give-the-meeting-a-facilitator.html">Give the Meeting a Facilitator</a><a href="patterns/26-judge-the-outcome-not-the-craft.html">Judge the Outcome, Not the Craft</a><a href="patterns/11-productivity-to-headcount-trap.html">The Productivity-to-Headcount Trap</a><a href="patterns/21-redesign-the-stream-not-the-role.html">Redesign the Stream, Not the Role</a><a href="patterns/22-ten-people-one-idea.html">Ten People, One Idea</a></nav></details>
     <h4>More</h4>
     <nav aria-label="More"><a href="index.html#in-review">In review</a><a href="index.html#backlog">Coming soon</a><a href="index.html#about">About</a><a href="sessions/index.html">Sessions</a><a href="results/index.html">Results</a><a href="services/index.html">Services</a></nav>
     <a class="talk" href="#talk">Talk to Greg</a>
@@ -118,15 +118,6 @@
         <p class="review-title">Iterate to the Destination</p>
         <div class="review-level"><span class="level-chip"><span class="level-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i></span>Practice</span></div>
         <p class="review-lead">Sometimes you can&rsquo;t say what done looks like until you&rsquo;ve seen a few attempts. Write the destination as a guess, rewrite it every round, and lock it inside a time box.</p>
-        <span class="review-link">Read draft ↗</span>
-      </a>
-      <a href="patterns/26-judge-the-outcome-not-the-craft.html" class="review-card">
-        <div class="review-card-top">
-          <span class="review-badge">In Review</span>
-        </div>
-        <p class="review-title">Judge the Outcome, Not the Craft</p>
-        <div class="review-level"><span class="level-chip"><span class="level-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Leadership</span></div>
-        <p class="review-lead">AI can already do work you can't check line by line. Lead it the way managers have long led experts they couldn't replace: own the goal, judge the results, use independent review, keep the business call.</p>
         <span class="review-link">Read draft ↗</span>
       </a>
       <a href="patterns/33-time-saved-is-not-a-measure.html" class="review-card">
@@ -620,6 +611,20 @@ const PATTERNS = [
     note: "Ore is not gold. More charts are ore. A decision someone makes from the dashboard is gold.",
     value: "Decisions made from the dashboard, less to read, numbers you can trust, and dashboards that retire when the question changes.",
     related: "Begin with the End in Mind - the decision sentence is your value statement; Models Are Not Good at Everything - have AI write the code, not the numbers; AI Friction - whether to build it at all."
+  },
+  {
+    num: "26",
+    level: 3,
+    name: "Judge the Outcome, Not the Craft",
+    cat: "gov",
+    catLabel: "Governance",
+    page: "patterns/26-judge-the-outcome-not-the-craft.html",
+    problem: "AI does work you can't do yourself and can't check line by line. So people either redo it by hand or wave it through because it looks finished.",
+    context: "When AI does work you couldn't do or fully check yourself - code, analysis, models, legal or technical drafting. Where failure would be hidden and costly, a person who knows the craft must review it too.",
+    solution: "Own the goal, the limits and the accountability. Decide how you'll know it worked, and check that instead of the method. Get independent review - a person, a test or another model. Ask what it's least sure about. Keep the business call, and write down who reviewed it and who made that call.",
+    note: "Old skill, new worker. This is how managers have always led experts they couldn't replace.",
+    value: "Decisions you can defend, less rework, fewer confident mistakes, and a named person who owns the business call.",
+    related: "Test Adversarially - independent review of the work; Ghost in the Workflow - no single black box; The Chat Is Not Your Memory - the record a second model reads."
   }
 ];
 
