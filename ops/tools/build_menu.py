@@ -50,6 +50,9 @@ def menu(path):
     out.append('    <h4>More</h4>')
     more = [('In review', 'index.html#in-review'), ('Coming soon', 'index.html#backlog'), ('About', 'index.html#about'),
             ('Sessions', 'sessions/index.html'), ('Results', 'results/index.html'), ('Services', 'services/index.html')]
+    # The fables and bourbon section joins the menu only where its pages exist (built Dec 15, held for Greg's publish)
+    if os.path.exists(os.path.join(root, 'posts', 'index.html')):
+        more.insert(4, ('Fables and bourbon', 'posts/index.html'))
     links = ''.join(f'<a href="{up}{h}"{cur if h == here else ""}>{t}</a>' for t, h in more)
     out.append(f'    <nav aria-label="More">{links}</nav>')
     out.append(f'    {talk}')
