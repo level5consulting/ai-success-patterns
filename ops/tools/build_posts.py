@@ -111,7 +111,7 @@ Bringing back the past to help our future.
 
 #AI #AISuccessPatterns #ThirstyThursday #Bourbon #Leadership'''),
  dict(id='no-pour-this-week', kind='bourbon', title='No Pour This Week', date='November 20, 2026',
-  img=None, alt='', blurb="Louisville, the Bourbon Trail, and not a single bottle bought.", links=[], pack=None,
+  img='no-pour-this-week.jpg', alt='A small-town bottle shop glowing at dusk, seen past the open door of a car with a folded blanket and an overnight bag on the seat.', blurb="Louisville, the Bourbon Trail, and not a single bottle bought.", links=[], pack=None,
   text='''Bourbon Friday.
 
 No pour this week.
@@ -130,7 +130,7 @@ Bringing back the past to help our future.
 
 #BourbonFriday #Bourbon #Family #Louisville'''),
  dict(id='three-ages-one-lesson', kind='bourbon', title='Three Ages, One Lesson', date='November 6, 2026',
-  img=None, alt='', blurb='2 years, 10 years and 23 years in the barrel. Age alone is not the point.',
+  img='three-ages-one-lesson.jpg', alt='Three tasting glasses of bourbon from pale gold to deep copper, with handwritten cards reading 2, 10 and 23.', blurb='2 years, 10 years and 23 years in the barrel. Age alone is not the point.',
   links=[(P+'03-test-adversarially.html', 'Test Adversarially', 'Test it'), (P+'12-ghost-in-the-workflow.html', 'Ghost in the Workflow', 'Document it'),
          (P+'10-models-are-not-good-at-math.html', 'Models Are Not Good at Everything', "Know when it's wrong")], pack='library',
   text='''Bourbon Friday. \U0001F943 This week's flight: three ages, one lesson.
