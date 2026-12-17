@@ -61,6 +61,17 @@ The queen read nine scrolls. She remembered one.
 And that's why we say: Avoid AI Slop - start with the interview.
 
 The interview is a free skill now for Claude, ChatGPT, Gemini or Copilot. Check out aisuccesspatterns.com #AI #AISuccessPatterns'''),
+ dict(id='last-trip-to-louisville', kind='bourbon', title='My Last Trip to Louisville', date='December 17, 2026',
+  img='last-trip-to-louisville.jpg', alt='A rental moving truck backed up to a brick house on a tree-lined street, with three bourbon bottles on the porch step.',
+  blurb='Some meetings you give to AI so you have more time for the ones you never would.',
+  links=[(P+'29-give-the-meeting-a-facilitator.html', 'Give the Meeting a Facilitator', 'The pattern behind the pour')], pack='starter',
+  text='''This week I've been all about making meetings shorter. In Tuesday's Taco 'bout AI, Dan took a three hour ops review down to one.
+
+Last weekend I had a meeting I never wanted to end.
+
+I took my last trip to Louisville. My son is moving away, so it is a sad time. I did get one each of my favorites. Buffalo Trace, Eagle Rare 10 year and Blanton's. #Bourbon
+
+No agenda. No facilitator. No action items. Some meetings you give to AI so you have more time for the ones you never would. #ThirstyThursday #AI'''),
  dict(id='knob-creek-12-at-costco', kind='bourbon', title='Knob Creek 12 Year, at Costco', date='December 10, 2026',
   img='knob-creek-12-at-costco.jpg', alt='A man in a quarter-zip sweater stands by a loaded cart in a warehouse store, holding up a bottle of bourbon with a pleased half-smile.',
   blurb='Sometimes things show up in places you would least expect.',
