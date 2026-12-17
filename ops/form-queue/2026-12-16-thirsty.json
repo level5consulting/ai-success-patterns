@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-16-thirsty",
+ "title": "Thirsty Thursday - goes out today",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/thirsty-2026-12-17/post-draft-2.md",
+ "linkLabel": "Open the post",
+ "summary": "**Exactly as you and I built it in chat Wednesday.** Nothing was rewritten overnight.\n\n---\nThis week I've been all about making meetings shorter. In Tuesday's Taco 'bout AI, Dan took a three hour ops review down to one.\n\nLast weekend I had a meeting I never wanted to end.\n\nI took my last trip to Louisville. My son is moving away, so it is a sad time. I did get one each of my favorites. Buffalo Trace, Eagle Rare 10 year and Blanton's. #Bourbon\n\nNo agenda. No facilitator. No action items. Some meetings you give to AI so you have more time for the ones you never would. #ThirstyThursday #AI\n\n**First comment:**\nhttps://aisuccesspatterns.com\n---\n\n**Whose words:** the Louisville paragraph is yours. The first two paragraphs and the last one are my framing, and you haven't confirmed the closing line yet (\"Some meetings you give to AI so you have more time for the ones you never would.\").\n\n**Image prompt (your moving truck):**\nPhoto-realistic image, 16:9, late afternoon. A rental moving truck backed up to a brick house on a tree-lined Louisville street, back door rolled up, a few boxes and a lamp inside. On the porch step in the foreground, three bourbon bottles sit side by side with their labels turned away. Warm autumn light, long shadows. No people, no logos, no readable text.",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Approve",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "close",
+   "text": "The closing line",
+   "choices": [
+    "Keep",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "Image - upload yours here (your upload is your approval)",
+   "choices": [
+    "Use my upload",
+    "Approve the prompt",
+    "Change the prompt - see note"
+   ],
+   "upload": true
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121611,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

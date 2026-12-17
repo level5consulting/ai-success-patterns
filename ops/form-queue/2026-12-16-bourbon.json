@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-16-bourbon",
+ "title": "Bourbon - its own page (Publish / Hold)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/bourbon.jpg",
+ "linkLabel": "Open the page screenshot",
+ "summary": "**On this page:** Knob Creek 12 Year (Dec 10), Build Your Own Blend (Dec 3), No Pour This Week (Nov 20) and Three Ages, One Lesson (Nov 6). Today's Louisville post joins after it goes out.\n\nScreenshots: [page](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/bourbon.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/bourbon-phone.jpg)\n\n**Still missing:** the Blanton's post (Nov 13) has no page because I don't have the text. The Nov 20 and Nov 6 posts have no image, so their cards show the title on a plain color. If you have any of these, add them in chat.\n\n**My wording:** \"Greg Stellflue's bourbon posts, kept in one place, most with the pattern behind the pour.\"",
+ "questions": [
+  {
+   "id": "reads",
+   "text": "Does the page read right?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "pub",
+   "text": "Publish Bourbon?",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121616,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

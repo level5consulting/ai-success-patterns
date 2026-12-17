@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-16-packs",
+ "title": "HubSpot pack swap - 4 library files (Thursday)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/hubspot-packs-2026-12-17/README.md",
+ "linkLabel": "Open what changed",
+ "summary": "**Replace the 4 library pack files in HubSpot. Leave the 4 starter pack files alone.**\n\n**What changed since your Dec 14 swap - two skills added:**\n- Dashboards That Answer a Question\n- Judge the Outcome, Not the Craft\n\n**Direct downloads (19 skills each):**\n- [Library pack - Claude](https://github.com/level5consulting/ai-success-patterns/raw/ops/records/hubspot-packs-2026-12-17/AI-Success-Patterns-Library-Pack-Claude.zip)\n- [Library pack - ChatGPT](https://github.com/level5consulting/ai-success-patterns/raw/ops/records/hubspot-packs-2026-12-17/AI-Success-Patterns-Library-Pack-ChatGPT.zip)\n- [Library pack - Gemini](https://github.com/level5consulting/ai-success-patterns/raw/ops/records/hubspot-packs-2026-12-17/AI-Success-Patterns-Library-Pack-Gemini.zip)\n- [Library pack - Copilot](https://github.com/level5consulting/ai-success-patterns/raw/ops/records/hubspot-packs-2026-12-17/AI-Success-Patterns-Library-Pack-Copilot.zip)\n\n**Why today:** the library pack page promises nineteen patterns, and the files in HubSpot still have seventeen. Skip the Dec 15 downloads from Tuesday's card; these replace them.",
+ "questions": [
+  {
+   "id": "swap",
+   "text": "Library pack files",
+   "choices": [
+    "Replaced all 4",
+    "Not yet",
+    "Some - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121612,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

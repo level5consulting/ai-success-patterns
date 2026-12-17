@@ -136,7 +136,7 @@
   "needsDecision": "Next morning",
   "notes": "Up to 5 a week into In Review; 2 a week to Published",
   "may": "Works on branches; writes the form and trackers. Never merges, emails or posts",
-  "lastRun": "Dec 14, 11:21 PM",
+  "lastRun": "Dec 16, 11:21 PM",
   "lastResult": "Finished about 11:35 PM, no stall",
   "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
@@ -884,11 +884,34 @@
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-15.md"
  },
  {
+  "id": "mr-2026-12-16",
+  "night": "2026-12-16",
+  "time": "11:19 AM",
+  "workstream": "Morning review",
+  "item": "Finished 11:19 AM CT (started 10:14): 12 items, 49 answers, 0 left open",
+  "status": "MorningReview",
+  "output": "",
+  "needsDecision": "",
+  "notes": ""
+ },
+ {
   "id": "r69",
   "night": "2026-12-16",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Wednesday run: Greg's answers and review time; library pack zips and the Thursday pack card; Thirsty clean copy; Fable Friday Dec 18 The Friendly Crystal clean copy; Signal vs. Noise draft 3 if decided; posts section fixes; story card",
+  "item": "Wednesday run: Greg's answers and review time; board questions team review (private); library pack zips and the Thursday swap card; Signal vs. Noise draft 3 and In Review page; Fables, Bourbon and Stories as three separate pages; Thirsty card; Fable Friday Dec 18 clean copy; next-pattern, learning and story cards",
+  "status": "Done",
+  "output": "overnight-2026-12-16 (from main 5c9868f): link preview fix (b406356), Signal vs. Noise In Review page (c16951c), Fables (8e61f65), Bourbon (00e528c), Stories (24c9f32), menu (bad6345). ops: draft 3, 4 library zips, pack builder, post copies, screenshots. Team review in the private repo. 11 form items (orders 2026121611-21). No publishes, no web.",
+  "needsDecision": "Form: Thirsty post (today), pack swap (today), Fable Friday, Signal vs. Noise Publish / Hold, Fables, Bourbon and Stories Publish / Hold, next pattern, board questions review, learning, story",
+  "notes": "Morning review Wed Dec 16: 10:14-11:19 AM CT, 12 items, 49 answers, nothing open. Two live pages had the wrong web address in their link previews - fix staged.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-16.md"
+ },
+ {
+  "id": "r70",
+  "night": "2026-12-17",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Thursday run: Greg's answers and review time; week of Dec 21 plan (runs Sun-Tue only); library moves Research Partner and The Staged Journey planned; agent feedback card; candidate-lines card; story card",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",

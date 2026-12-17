@@ -664,7 +664,8 @@ Done: Greg's answers and review time (9:33-10:23 AM CT, 12 items, 78 answers, no
 3. Board work is in chat (bio + Five board questions) - nothing from it goes into the public repo, form-queue files or tracker notes.
 4. Story-bank card.
 
-## Wednesday, December 16
+## Wednesday, December 16 - DONE (records/overnight-2026-12-16.md on ops; started 11:21 PM, no web)
+Done: Greg's answers and review time (10:14-11:19 AM CT, 12 items, 49 answers, nothing open); board questions team review (private repo, 18 items); library pack zips (records/hubspot-packs-2026-12-17/, 19 skills; starter unchanged); Signal vs. Noise draft 3 and In Review page (c16951c); Fables / Bourbon / Stories as three sections (8e61f65, 00e528c, 24c9f32; menu bad6345); link preview fix on two live pages (b406356); Thirsty card as built in chat; Fable Friday Dec 18 clean copy; next-pattern, learning and story cards. Form items 2026-12-16-thirsty, -packs, -fable, -signal, -fables, -bourbon, -stories, -next-pattern, -learning, -story, -board-team (orders 2026121611-21). Nothing published.
 - **From Tuesday night (read Greg's answers on 2026-12-15-* first):**
   - judge - publish only on "publish" (in chat): cherry-pick 10c28ba onto main, add his image as og:image + figure (as Dashboards 4d3c1c0), keep records off main. On its own it needs nothing else; if the posts section publishes too, rerun build_menu.py on main.
   - posts / story-page - publish only on "publish": cherry-pick a26c0c8. Corrected text goes into the POSTS list in ops/tools/build_posts.py word for word, then run build_posts.py and build_menu.py on the site. Blanton's (Nov 13) gets a page once he pastes the text. If he gives images for Nov 6 or Nov 20, add them. New Thirsty and Fable posts join the list after he posts them.
@@ -680,6 +681,15 @@ Done: Greg's answers and review time (9:33-10:23 AM CT, 12 items, 78 answers, no
 4. Story-bank card.
 
 ## Thursday, December 17
+- **From Wednesday night (read Greg's answers on 2026-12-16-* first):**
+  - signal / fables / bourbon / stories - publish only on "publish" (in chat): cherry-pick the commits he approved (previews b406356, Signal c16951c, Fables 8e61f65, Bourbon 00e528c, Stories 24c9f32), then run ops/tools/build_menu.py on the site; never cherry-pick bad6345 if only some publish. Signal: set the level he picked; mark CS-09 In Review.
+  - Add posted Thirsty (Dec 17) and, after Friday, Fable (Dec 18) posts to the POSTS list in ops/tools/build_posts.py with his approved images, once he says they're posted.
+  - packs - "Replaced all 4" = last swapped LIBRARY build becomes records/hubspot-packs-2026-12-17/ (starter stays Dec 9); mark P110 Done. Nightly check: python3 ops/tools/build_packs.py <site> <out> <last swapped dir>.
+  - fable - clean copy changes only from his answers; he posts it Friday.
+  - next-pattern - his pick and interview day; nothing is drafted before the interview. Propose a team on the form only after there is a draft 1.
+  - board-team - his decisions stay in the PRIVATE repo. Draft 3 only when all 18 are decided and he asks for it; if some are open, carry them.
+  - learning - Done = next 15 minutes, linked from the module name in his note. story - an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
+- The board bio is still open (moved again Wed) - Greg's call, in chat.
 0. Greg's answers; apply; review time.
 1. Pattern cadence (as Monday) - team review only with a team Greg confirmed.
 2. **Week of Dec 21 plan and sections** (Christmas week - **runs Sun-Tue only: Sun Dec 20, Mon Dec 21, Tue Dec 22** (Greg, Dec 11 form); no runs Wed Dec 23 or Thu Dec 24, so Tuesday night writes the week of Dec 28 plan, or ask Greg; no Fable Friday Dec 25; library Research Partner and The Staged Journey). Trust the Detour fable Fri Jan 8.

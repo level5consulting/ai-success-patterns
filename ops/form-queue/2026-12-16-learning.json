@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-16-learning",
+ "title": "Learning - 15 minutes",
+ "link": "https://learn.microsoft.com/en-us/training/modules/build-manage-no-code-copilot-agent-sharepoint/12-summary#completion",
+ "linkLabel": "Open the last page you sent (Microsoft Learn)",
+ "summary": "**Wednesday is marked Done.** The link in your note is the same page you finished Tuesday, so I can't tell which module you did Wednesday.\n\n**Today: Copilot agents course (Microsoft Learn MS-4019) - the next module you haven't finished, first 15 minutes.** Put its name in the note and I'll link straight to the right page tomorrow.\n\nYour big win is still finishing the MS-4019 path.",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "order": 2026121619,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

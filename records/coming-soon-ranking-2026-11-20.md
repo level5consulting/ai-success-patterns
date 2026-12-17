@@ -65,6 +65,8 @@ Not in the ranking: Draw the Number, Don't Guess It and Prove the Delta (already
 | Wed Dec 9 | The Intelligence Layer - STARTED Dec 9: interview + draft 1 + product check in chat (records/intelligence-layer-interview-2026-12-09.md, interviewer Raj Venkataraman, field expert); team review that night (records/intelligence-layer-team-2026-12-09.md, confirmed team, 18 changes to Greg on form 2026-12-09-intel) |
 | Mon Dec 14 | The Intelligence Layer - PUBLISHED In Review (Greg: "publish", 10:01 PM; level Leadership for the library move later) |
 | Mon Dec 14 | Signal vs. Noise - STARTED: interview in chat 9:35 PM (records/signal-vs-noise-interview-2026-12-14.md, Dr. Ray Halvorsen); draft 1 in chat |
+| Wed Dec 16 | Signal vs. Noise - draft 3 and the In Review page built (patterns/35-signal-vs-noise.html on overnight-2026-12-16); waits for Greg's "publish" |
+| Next | The Model Velocity Excuse, or Greg's curmudgeon idea - he picks, with the interview day, on form 2026-12-16-next-pattern. Nothing drafted before the interview |
 | Sun Dec 6 onward | Signal vs. Noise, The Model Velocity Excuse, The Commodity Assumption, then Serendipity Is Not a Plan and The Observability Trap (Speed Is Not a Value Statement folded into Time Saved Is Not a Measure), then Draw the Number / Design the Visual (last) |
 
 - 2026-11-29: Picture the Idea First started (prep only; no draft before Greg's Monday 4 PM interview). Bottom-three question asked on the form (2026-11-29-bottom3).

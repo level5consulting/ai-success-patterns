@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-16-signal",
+ "title": "Signal vs. Noise - In Review page built (Publish / Hold)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/signal-page.jpg",
+ "linkLabel": "Open the full-page screenshot",
+ "summary": "**Draft 3 has all five of Renee's items, and the page is built from it.** It's on a branch, not live. Publishing puts it under In review on the home page and takes it off Coming soon.\n\nScreenshots: [full page](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/signal-page.jpg) - [home card](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/signal-home-card.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/signal-phone.jpg). Text: [draft 3](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/signal-vs-noise-draft-3-2026-12-16.md).\n\n**Check these before you publish:**\n- **The ERP story goes public.** You kept the details Tuesday: $200M, the charismatic leader, the merger. The page says \"a former employer of mine\".\n- **Honeywell is named** with the podcast and date, as you verified it.\n- **Spelling fixed inside your quotes**, words unchanged: suppression, consolidation, emperor's, \"faster than gas in a vacuum\", mysteriously, later, assistants, \"and rosy\", LLMs, prompts. \"(I am not a watermelon fan so the nasty is my personal add-in)\" is left off, as in the drafts.\n- **No level yet.** You haven't said which one.\n\n**Also found:** two live pages carry the wrong web address behind the scenes. Share Time Saved Is Not a Measure and the preview shows the Think Together, Not Alone text. The Intelligence Layer tells search engines it's Think Together too. The fix is ready and changes nothing you can see on the pages.",
+ "questions": [
+  {
+   "id": "pub",
+   "text": "In Review page",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "spell",
+   "text": "Spelling inside your quotes",
+   "choices": [
+    "Keep the fixes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "level",
+   "text": "Level",
+   "choices": [
+    "Leadership",
+    "Practice",
+    "Foundation"
+   ]
+  },
+  {
+   "id": "fix",
+   "text": "The link preview fix on the two live pages",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121614,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

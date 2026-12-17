@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-16-stories",
+ "title": "Stories - its own page (Publish / Hold)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/stories.jpg",
+ "linkLabel": "Open the page screenshot",
+ "summary": "**On this page:** Keep AI Beautiful with your four panels, used as built, as you said Wednesday. It's the only story so far.\n\nScreenshots: [page](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/stories.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/stories-phone.jpg) - [Keep AI Beautiful](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/keep-ai-beautiful-page.jpg)\n\n**My wording:** \"Stories told in pictures, with the pattern behind them.\"",
+ "questions": [
+  {
+   "id": "reads",
+   "text": "Does the page read right?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "pub",
+   "text": "Publish Stories?",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121617,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

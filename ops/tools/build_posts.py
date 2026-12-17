@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""Build the fables and bourbon section (posts/) from the POSTS list below.
-Usage: python3 ops/tools/build_posts.py <site_root>   then run build_menu.py <site_root>.
-Post text goes in word for word as posted. Images live in <site_root>/posts/images/ and need Greg's approval first.
+"""Build the three post sections - fables/, bourbon/ and stories/ - from the POSTS list below.
+Greg, Dec 16: "This will get huge, I would like a page for each of the 3 items" (names: Fables; Bourbon; Stories).
+Usage: python3 ops/tools/build_posts.py <site_root> [fable bourbon story]   then run build_menu.py <site_root>.
+Name the kinds to build only those sections (each is published on its own "publish").
+Post text goes in word for word as posted. Images live in <site_root>/<section>/images/ and need Greg's approval first.
 The page shell (head, styles, menu, footer) is taken from sessions/index.html so the section always matches the site.
 Nothing here links to GitHub and no page carries a copy-paste prompt (Greg, Dec 2)."""
 import html, os, re, sys
 
 root = sys.argv[1]
-SECTION = 'Fables and Bourbon'
-LEAD = 'Fables on Fridays, bourbon on Thursdays. The posts Greg Stellflue writes on LinkedIn, kept in one place, most with the pattern behind them.'
-SITE = 'https://aisuccesspatterns.com/posts/'
+# kind -> folder, name, lead line, share image
+SECTIONS = {
+ 'fable': ('fables', 'Fables', 'Wizards, scrolls and magic mirrors. Short fables Greg Stellflue posts on Fridays, each with the pattern behind it.', 'the-endless-scroll.jpg'),
+ 'bourbon': ('bourbon', 'Bourbon', "Greg Stellflue's bourbon posts, kept in one place, most with the pattern behind the pour.", 'knob-creek-12-at-costco.jpg'),
+ 'story': ('stories', 'Stories', 'Stories told in pictures, with the pattern behind them.', 'keep-ai-beautiful-4.jpg'),
+}
+want = sys.argv[2:] or list(SECTIONS)
 P = '../patterns/'
 
 POSTS = [
@@ -156,7 +162,6 @@ If you haven't created a set of writing and talking techniques for your AI, I su
 
 Shorter is better. Get to the point.'''),
 ]
-KINDS = [('fable', 'Fables', 'Fable Friday'), ('bourbon', 'Bourbon', None), ('story', 'Stories', None)]
 PACK = {'starter': ('../starter-pack/', 'Get the starter pack - free', 'Five patterns as ready-to-load skills for Claude, ChatGPT, Gemini or Copilot. Tell us where to send it and we\'ll email you the download.'),
         'library': ('../library-pack/', 'Get the library pack - free', 'The rest of the library as ready-to-load skills for Claude, ChatGPT, Gemini or Copilot. Tell us where to send it and we\'ll email you the download.')}
 
@@ -208,16 +213,16 @@ def para(t):
     return '      <p>' + re.sub(r'(#[A-Za-z]+)', r'<span class="ht">\1</span>', t) + '</p>'
 
 
-os.makedirs(os.path.join(root, 'posts'), exist_ok=True)
-cards = []
-for k, label, _ in KINDS:
-    items = [p for p in POSTS if p['kind'] == k]
-    cards.append(f'  <section class="post-group" aria-labelledby="g-{k}">\n    <h2 id="g-{k}">{label}</h2>\n    <div class="post-grid">')
-    for p in items:
+for k in want:
+    folder, SECTION, LEAD, share = SECTIONS[k]
+    SITE = f'https://aisuccesspatterns.com/{folder}/'
+    os.makedirs(os.path.join(root, folder), exist_ok=True)
+    cards = ['  <section class="post-group" aria-label="Posts">\n    <div class="post-grid">']
+    for p in [p for p in POSTS if p['kind'] == k]:
         im = f'<img src="images/{p["img"]}" alt="" loading="lazy" width="1672" height="941">' if p['img'] else f'<span class="noimg" aria-hidden="true">{esc(p["title"])}</span>'
         cards.append(f'      <a class="post-card" href="{p["id"]}.html">{im}<div><span class="post-date">{p["date"]}</span><span class="t">{esc(p["title"])}</span><span class="b">{esc(p["blurb"])}</span></div></a>')
     cards.append('    </div>\n  </section>')
-body = f'''<main class="page-wrap">
+    body = f'''<main class="page-wrap">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="../index.html">Library</a>
     <span class="sep">›</span>
@@ -226,14 +231,16 @@ body = f'''<main class="page-wrap">
 
   <header class="pattern-header">
     <h1 class="pattern-title">{SECTION}</h1>
-    <p class="pattern-lead">{LEAD}</p>
+    <p class="pattern-lead">{esc(LEAD)}</p>
   </header>
 
 ''' + '\n'.join(cards) + '\n</main>'
-open(os.path.join(root, 'posts/index.html'), 'w', encoding='utf-8').write(
-    page(f'{SECTION} - AI Success Patterns', LEAD, SITE, SITE + 'images/the-endless-scroll.jpg', body))
+    open(os.path.join(root, folder, 'index.html'), 'w', encoding='utf-8').write(
+        page(f'{SECTION} - AI Success Patterns', LEAD, SITE, SITE + 'images/' + share, body))
 
-for p in POSTS:
+for p in [p for p in POSTS if p['kind'] in want]:
+    folder, SECTION, _, _ = SECTIONS[p['kind']]
+    SITE = f'https://aisuccesspatterns.com/{folder}/'
     same = [q for q in POSTS if q['kind'] == p['kind']]
     i = same.index(p)
     prev = same[i + 1] if i + 1 < len(same) else None
@@ -274,7 +281,7 @@ for p in POSTS:
     </div>
   </aside>
 '''
-    more = f'  <nav class="post-more" aria-label="More posts"><span>' + (f'Earlier: <a href="{prev["id"]}.html">{esc(prev["title"])}</a>' if prev else f'<a href="index.html">All of {SECTION}</a>') + '</span><span>' + (f'Next: <a href="{nxt["id"]}.html">{esc(nxt["title"])}</a>' if nxt else '') + '</span></nav>\n'
+    more = f'  <nav class="post-more" aria-label="More posts"><span>' + (f'Earlier: <a href="{prev["id"]}.html">{esc(prev["title"])}</a>' if prev else f'<a href="index.html">All {SECTION.lower()}</a>') + '</span><span>' + (f'Next: <a href="{nxt["id"]}.html">{esc(nxt["title"])}</a>' if nxt else '') + '</span></nav>\n'
     body = f'''<main class="page-wrap{'' if hero else ' no-hero'}">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="../index.html">Library</a>
@@ -292,6 +299,6 @@ for p in POSTS:
 {hero}  <article class="post-text">
 ''' + '\n'.join(out) + f'\n  </article>\n{pack}{rel}\n{more}</main>'
     img = SITE + 'images/' + p['img'] if p['img'] else 'https://aisuccesspatterns.com/assets/share/default.jpg'
-    open(os.path.join(root, f'posts/{p["id"]}.html'), 'w', encoding='utf-8').write(
+    open(os.path.join(root, folder, f'{p["id"]}.html'), 'w', encoding='utf-8').write(
         page(p['title'], p['blurb'], SITE + p['id'] + '.html', img, body))
-print(len(POSTS), 'posts')
+print(', '.join(f"{SECTIONS[k][1]}: {sum(p['kind'] == k for p in POSTS)}" for k in want))

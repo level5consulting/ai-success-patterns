@@ -77,10 +77,10 @@
   "plan": "AI learning - Claude, Copilot, ChatGPT",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "Another MS-4019 module finished Tue Dec 15 (no-code Copilot agent in SharePoint). Wednesday's card = the next module, first 15 minutes. Big-win milestone = finish the MS-4019 path",
+  "nextStep": "Wednesday marked Done, with the same page link as Tuesday. Thursday's card asks which module is next",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-learning"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-learning"
  },
  {
   "id": "P36",
@@ -121,7 +121,7 @@
   "plan": "Board bio - Assemble the Team",
   "horizon": "Later",
   "status": "Planned",
-  "nextStep": "Moved to Wed Dec 16 afternoon in chat",
+  "nextStep": "Not done Wed Dec 16. The board questions went first; the day is your call",
   "due": "2026-12-16",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-10-weekplan"
@@ -130,12 +130,12 @@
   "id": "P71",
   "workstream": "Board",
   "plan": "Five questions every board should ask about AI",
-  "horizon": "Later",
-  "status": "Planned",
-  "nextStep": "Wed Dec 16 afternoon in chat",
-  "due": "2026-12-16",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Interview and draft 2 done Wed Dec 16. The team review is on the form",
+  "due": "2026-12-17",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/4pm-checks-2026-11-12.md"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-board-team"
  },
  {
   "id": "P73",
@@ -165,10 +165,10 @@
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Skipped Tue; three open questions on Wednesday's card",
+  "nextStep": "Skipped Wed; three open questions on Thursday's card",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-story"
  },
  {
   "id": "P106",
@@ -198,11 +198,11 @@
   "workstream": "Operations",
   "plan": "Weekly HubSpot pack files (Thursdays) - first swap Thu Dec 10",
   "horizon": "This week",
-  "status": "On track",
-  "nextStep": "You said wait for Thursday. Wednesday night builds the 4 library files and lists what changed: Dashboards That Answer a Question, plus Judge the Outcome if it publishes. Starter pack: no changes",
+  "status": "Needs Greg",
+  "nextStep": "Replace the 4 library files: Dashboards That Answer a Question and Judge the Outcome, Not the Craft added (19 skills). Starter pack: no changes",
   "due": "2026-12-17",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-packs"
  },
  {
   "id": "P111",
@@ -257,22 +257,23 @@
   "workstream": "Patterns library",
   "plan": "Library moves week of Dec 14: Dashboards That Answer a Question (Mon), Judge the Outcome, Not the Craft (Wed)",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Dashboards is live. Judge the Outcome, Not the Craft is staged for today - Publish / Hold and the image on the form",
+  "status": "Done",
+  "nextStep": "Both live: Dashboards That Answer a Question Mon Dec 14, Judge the Outcome, Not the Craft Wed Dec 16",
   "due": "2026-12-16",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-judge"
+  "link": "https://aisuccesspatterns.com/patterns/26-judge-the-outcome-not-the-craft.html",
+  "doneDate": "2026-12-16"
  },
  {
   "id": "P116",
   "workstream": "Sessions and content",
   "plan": "Fable Friday (Dec 18) - The Friendly Crystal",
-  "horizon": "Next week",
-  "status": "Planned",
-  "nextStep": "Clean copy Wed Dec 16 night (kept Nov 15 version, word for word); image yours or a storybook prompt",
-  "due": "2026-12-18",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Clean copy and a storybook image prompt on the form",
+  "due": "2026-12-17",
   "owner": "Both",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-14.md"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-fable"
  },
  {
   "id": "P117",
@@ -292,10 +293,10 @@
   "plan": "Pattern cadence: Signal vs. Noise",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Draft 2 written from your 19 decisions. Renee reviewed first: 5 items to decide, plus two spots to confirm",
-  "due": "2026-12-16",
+  "nextStep": "Draft 3 done and the In Review page is built. Publish / Hold on the form",
+  "due": "2026-12-17",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-signal"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-signal"
  },
  {
   "id": "P119",
@@ -315,42 +316,66 @@
   "plan": "Thirsty Thursday (Dec 17)",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Draft 1 ties to meeting optimization. Needs your bourbon and tasting notes",
-  "due": "2026-12-16",
+  "nextStep": "Your Louisville post from Wednesday. Confirm the closing line and upload the image",
+  "due": "2026-12-17",
   "owner": "Both",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-thirsty"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-thirsty"
  },
  {
   "id": "P121",
   "workstream": "Site",
-  "plan": "Fables and bourbon section",
+  "plan": "Fables page and Bourbon page",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Built on a branch: 6 posts, each on its own page. Confirm the posted text, the name and Publish / Hold",
-  "due": "2026-12-16",
+  "nextStep": "Now separate pages, as you asked. Each has its own Publish / Hold",
+  "due": "2026-12-17",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-posts"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-fables"
  },
  {
   "id": "P122",
   "workstream": "Site",
-  "plan": "Keep AI Beautiful story page (four panels)",
+  "plan": "Stories page (Keep AI Beautiful, four panels)",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Built on a branch. Needs the final text you posted on LinkedIn",
-  "due": "2026-12-16",
+  "nextStep": "Its own page, text used as built. Publish / Hold",
+  "due": "2026-12-17",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-story-page"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-stories"
  },
  {
   "id": "P123",
   "workstream": "LinkedIn",
   "plan": "Starter Pack post",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Draft 2 with an image prompt. Pick the day - the repost is also aimed at Wednesday",
+  "status": "Done",
+  "nextStep": "Posted Wed Dec 16 with your image",
   "due": "2026-12-16",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-15-starterpost"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-16.md",
+  "doneDate": "2026-12-16"
+ },
+ {
+  "id": "P124",
+  "workstream": "LinkedIn",
+  "plan": "Intellectual debt repost (Noema)",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Posted Wed Dec 16, second post of the day",
+  "due": "2026-12-16",
+  "owner": "Greg",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/intellectual-debt-points-2026-12-16.md",
+  "doneDate": "2026-12-16"
+ },
+ {
+  "id": "P125",
+  "workstream": "Patterns",
+  "plan": "Pattern cadence: the next new pattern",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Pick The Model Velocity Excuse or the curmudgeon idea, and an interview day",
+  "due": "2026-12-17",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-16-next-pattern"
  }
 ]

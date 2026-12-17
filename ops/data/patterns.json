@@ -211,7 +211,7 @@
   "level": "",
   "redTeam": "",
   "record": "",
-  "nextStep": "Not scheduled",
+  "nextStep": "Next in the ranking. Greg picks this or the curmudgeon idea, and the interview day (form 2026-12-16-next-pattern)",
   "queue": "",
   "useThisPattern": ""
  },
@@ -257,9 +257,9 @@
   "status": "Coming Soon",
   "category": "Accuracy",
   "level": "",
-  "redTeam": "Ran Mon Dec 14 night (confirmed team): Dr. Helen Marsh adv., Victor Osei, Karen Liu, Tom Reddick - 19 items decided Dec 15. Renee Calloway ran Tue Dec 15 night - 5 items to Greg",
-  "record": "records/signal-vs-noise-interview-2026-12-14.md; draft 1 records/signal-vs-noise-draft-1-2026-12-14.md; team review records/signal-vs-noise-team-2026-12-14.md; records/signal-vs-noise-team-2-2026-12-15.md; draft 2 records/signal-vs-noise-draft-2-2026-12-15.md (ops)",
-  "nextStep": "Greg decides 5 items and 2 spots (form 2026-12-15-signal); then draft 3",
+  "redTeam": "Ran Mon Dec 14 night (confirmed team): Dr. Helen Marsh adv., Victor Osei, Karen Liu, Tom Reddick - 19 items decided Dec 15. Renee Calloway ran Tue Dec 15 night - 5 items, all accepted Dec 16",
+  "record": "records/signal-vs-noise-interview-2026-12-14.md; draft 1 records/signal-vs-noise-draft-1-2026-12-14.md; team review records/signal-vs-noise-team-2026-12-14.md; records/signal-vs-noise-team-2-2026-12-15.md; draft 2 records/signal-vs-noise-draft-2-2026-12-15.md (ops); draft 3 records/signal-vs-noise-draft-3-2026-12-16.md (ops)",
+  "nextStep": "In Review page built Wed Dec 16 night (overnight-2026-12-16, c16951c) - waits for Greg's \"publish\" and a level (form 2026-12-16-signal)",
   "queue": "",
   "useThisPattern": ""
  },
@@ -480,13 +480,13 @@
   "category": "Governance"
  },
  {
-  "status": "In Review",
+  "status": "Published",
   "level": "Leadership",
   "redTeam": "Overnight Nov 3 - 10 findings; 8 accepted, 2 rejected Nov 4; applied",
   "record": "Yes",
-  "nextStep": "Library move staged Tue Dec 15 night (overnight-2026-12-15, 10c28ba) - waits for Greg's image and \"publish\"",
+  "nextStep": "Published to the library Wed Dec 16, 12:06 PM (Greg: \"publish\")",
   "queue": "",
-  "useThisPattern": "Skill ready for the library pack",
+  "useThisPattern": "Skill in the library pack",
   "id": "26",
   "pattern": "Judge the Outcome, Not the Craft",
   "category": "Governance"

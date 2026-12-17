@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-16-next-pattern",
+ "title": "Next new pattern - which one, and when do we talk?",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/coming-soon-ranking-2026-11-20.md",
+ "linkLabel": "Open your ranking",
+ "summary": "**Signal vs. Noise is ready for In Review, so the next pattern can start.** It starts with your interview; nothing gets drafted before that.\n\n- **The Model Velocity Excuse** is next in your Nov 20 ranking. The Coming soon line: \"Using the pace of AI development as a reason not to build disciplined practices.\"\n- **Every AI rollout needs a curmudgeon** is your idea from Wednesday. It isn't in the ranking.\n\n**Proposed interviewer for The Model Velocity Excuse:** an engineering standards lead who kept written practices alive while the tools under them kept changing.\n\n**Christmas week:** the night run works Sunday to Tuesday only (Dec 20-22).",
+ "questions": [
+  {
+   "id": "which",
+   "text": "Which one first?",
+   "choices": [
+    "The Model Velocity Excuse",
+    "Every AI rollout needs a curmudgeon",
+    "Neither until January"
+   ]
+  },
+  {
+   "id": "day",
+   "text": "Interview day",
+   "choices": [
+    "Thu Dec 17, 4 PM",
+    "Mon Dec 21, 4 PM",
+    "January - see note"
+   ]
+  },
+  {
+   "id": "who",
+   "text": "Interviewer for The Model Velocity Excuse",
+   "choices": [
+    "Yes",
+    "Someone else - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121618,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-16-fables",
+ "title": "Fables - its own page (Publish / Hold)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/fables.jpg",
+ "linkLabel": "Open the page screenshot",
+ "summary": "**You asked for a page for each of the three, so the combined section is gone.** Fables, Bourbon and Stories each have a page and a link in the left menu. Each can go live on its own.\n\n**On this page:** The Endless Scroll (Dec 11) and The Wizard Who Asked First (Dec 5), text as you approved it Wednesday. The Friendly Crystal joins after you post it.\n\nScreenshots: [page](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/fables.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/fables-phone.jpg) - [a fable](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-16/endless.jpg)\n\n**My wording:** \"Wizards, scrolls and magic mirrors. Short fables Greg Stellflue posts on Fridays, each with the pattern behind it.\"",
+ "questions": [
+  {
+   "id": "reads",
+   "text": "Does the page read right?",
+   "choices": [
+    "Yes",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "pub",
+   "text": "Publish Fables?",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121615,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}

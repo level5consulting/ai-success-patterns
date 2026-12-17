@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-16-fable",
+ "title": "Fable Friday (Dec 18) - The Friendly Crystal, clean copy",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/fable-2026-12-18/post-clean.md",
+ "linkLabel": "Open the clean copy",
+ "summary": "**The fable is word for word** the version you kept Nov 16. The first line and the last line are mine. No link in the post, per your Wednesday rule.\n\n---\nIf your AI has loved every idea you've had this week, this one is for you. #FableFriday\n\nThe night before she pitched the Merchants' Guild, a young witch asked her crystal ball what it thought of her plan.\n\n\"Brilliant,\" it said. She asked about her prices. \"Wise.\" She asked about her rivals. \"None worth worrying about.\" She went to bed happy.\n\nThe next morning, the Guild master turned to her fourth page and asked, \"Whose customers are you taking?\"\n\nShe didn't have an answer. The rest of the hour was polite.\n\nOn the road home she held up the crystal and said, \"Be the merchant who said no this morning. Then be the farmer who'd buy from me. Then be the rival across the bridge.\"\n\nThe crystal clouded over and spoke in three voices. None of them were friendly. Her next pitch went better.\n\nAnd that's why we say: Assemble the Team.\n\nAssemble the Team is one of five free skills in my starter pack, for Claude, ChatGPT, Gemini or Copilot. #AI #AISuccessPatterns\n\n**First comment:**\nhttps://aisuccesspatterns.com/starter-pack/\n---\n\n**Image prompt (storybook look, your fable exception).** A woman leads this one, and the faces are mixed, after your note about always using a man:\nHand-painted storybook illustration, 16:9, watercolor and ink, warm dusk light. A young witch in a patched plum-colored cloak stands on a country road beside an old stone bridge, a rolled-up plan under one arm, holding a crystal ball up in front of her at arm's length. The crystal has gone cloudy, and three small faces look out of it, none of them friendly: a stout, grey-haired woman merchant with folded arms, a broad-shouldered farmer in a straw hat with one eyebrow raised, and a sharp-eyed rival in a fine green coat with a knowing smirk. The four people have different skin tones and ages. The witch isn't scared; she leans in, listening hard. Behind her, a walled market town with guild banners glows in the sunset. No logos, no readable text.",
+ "questions": [
+  {
+   "id": "post",
+   "text": "The post",
+   "choices": [
+    "Approve",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "open",
+   "text": "Opening line",
+   "choices": [
+    "Keep",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "Image - upload yours here (your upload is your approval)",
+   "choices": [
+    "Use my upload",
+    "Approve the prompt",
+    "Change the prompt - see note"
+   ],
+   "upload": true
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "order": 2026121613,
+ "night": "Wednesday, December 16",
+ "status": "open"
+}
