@@ -732,3 +732,4 @@ Done: Greg's answers and review time (10:14-11:19 AM CT, 12 items, 49 answers, n
 - **Published on Greg's "publish" (c96cf22 on main):** Fables, Bourbon and Stories sections, Signal vs. Noise In Review page + home card, link preview fix; menu rebuilt; old combined posts/ folder removed. Deploy green.
 - **Library pack zips (19 skills) sent in chat; Greg swapped them ("done").** Only change since Dec 14: Judge the Outcome, Not the Craft added.
 - **Thirsty Thursday Dec 17 POSTED** (draft 2 as is, Greg's moving-truck image, form assetId e523d1c1da1d3cc3bc0b2cc1c6233b9c). Post link: https://lnkd.in/p/gfFV-tqA. Tonight: add it to the POSTS list in ops/tools/build_posts.py with that image, build the Bourbon page update on a branch, Publish / Hold card (waits for "publish").
+- **Mon Dec 21 "AIs Need Correction Too" interview STAYS ON (Greg, Dec 17: "yes").** The form's "Neither until January" covers new patterns past this one; this interview still runs Monday in chat.
