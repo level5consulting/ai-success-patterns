@@ -12,3 +12,9 @@ Source: James O'Sullivan, "Intellectual Debt After Generative AI", Noema, Dec 3,
 10. Lancet: endoscopists' detection rate fell from 28.4% to 22.4% after routine AI help (Bainbridge, "Ironies of Automation"). -> The Expertise Bridge
 11. Debt compounds unnoticed until it's too late (the PHP2Shell example). -> Avoid the Naughty List
 12. Institutions must budget time to check AI-assisted work, protect junior staff's time to solve problems, and own what they put their name to. -> Begin with the End in Mind
+
+## Greg's picks (Dec 16, in chat)
+- Point 4 (Turkish students; hints, not answers) -> The Compressed Apprenticeship.
+- Point 8 - Greg's correction: it is Ten People, One Idea (not Assemble the Team).
+- Point 12 - Greg's correction: it is Test Adversarially, The Compressed Apprenticeship and Own the Thinking (not Begin with the End in Mind).
+Greg: "I like 4. I like 8 but it is actually 10 people one idea and 12 is actually test, apprentice and own the thinking"
