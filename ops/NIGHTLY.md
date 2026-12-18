@@ -69,6 +69,7 @@ The nightly scheduled task opens this file, finds tonight's section by date (Ame
 - **Never use "botshitting" (or "botshit")** in any of Greg's content - posts, comments, pages, sessions, slides (Greg, November 5, 2026: "harsh and crass and not suitable for our professional environment"). Say "unverified AI work" or "shipping AI work you haven't checked." When citing the Work AI Institute report, name it as "the Work AI Institute's 2026 Work AI Index" rather than quoting its full title. Greg's own words are approved for use (Nov 5): **"botcrap"** (unverified AI work), **"botcrapping"** (shipping it), and **"botwatch"** (the human checking).
 - Rants post on Thursdays (Greg, November 3, 2026); Greg picks the rant on Wednesday morning.
 - No Friday or Saturday runs. Up to 5 patterns into In Review a week. Publishing (Greg, November 4, 2026; **posts superseded from Nov 16 - patterns still publish, no post each**): BOGO Monday - two patterns, one LinkedIn post - and Hump Day Wednesday - one pattern, one post. 3 a week. Stage Monday's two on Sunday night and Wednesday's one on Tuesday night, each with an image prompt and the post, for Greg's one-click Publish.
+- **Session video hosting (Greg, Oct 27 - moved here from BACKLOG.md Dec 17):** sessions are hosted on the site (sessions/media/), not YouTube - one MP4 (H.264/AAC, faststart) per session, well under GitHub's 100 MB per-file limit, poster image from the title slide. Posts link to aisuccesspatterns.com/sessions/.
 - **WHERE RECORDS GO (Greg, Dec 14 - standing, all tools):** Save every handoff record (The Chat Is Not Your Memory) to the ai-success-patterns repo, branch `ops`, folder `records/`. Never commit to `main` - main is the public website and only Greg's word "publish" puts anything there. Records with private details (employer names, story bank text, prospects, customers) go to the private repo level5consulting/customers instead. Never copy private details into the public repo.
 - If a step can't finish, write where it stopped in the run record (records/overnight-YYYY-MM-DD.md) and as a form item, then carry on with the next step.
 - End of every run, in this order (Greg, November 4, 2026 - some of these steps can stop for an approval, so the notification goes first):
@@ -680,7 +681,8 @@ Done: Greg's answers and review time (10:14-11:19 AM CT, 12 items, 49 answers, n
 3. **Fable Friday Dec 18 - The Friendly Crystal** clean copy, POSTING FORMAT: the fable word for word from the version Greg kept Nov 16 (records/morning-review/week-of-2026-11-16.md item 3 / records/fable-styles-2026-11-15.md on overnight-2026-11-15); opener mine (mix it); no [GREG] line unless he asks; image - his own upload or a storybook prompt (records/image-style.md fable exception), `upload: true`.
 4. Story-bank card.
 
-## Thursday, December 17
+## Thursday, December 17 - DONE (records/overnight-2026-12-17.md on ops; started 11:21 PM, no web)
+Done: Greg's answers and review time (9:47-11:41 AM CT, 15 items, 71 answers, nothing open); Signal / Fables / Bourbon / Stories, packs and the Thirsty page were already done in chat - not redone; private team-review decisions saved in the private repo (two items re-asked); **backlog grooming** - BACKLOG.md 781 -> 187 lines, 62 finished sections to BACKLOG-ARCHIVE.md with one line why, curmudgeon off, 20 open items (2 dated), new rule at the top, ranking page https://claude.ai/artifact/U2P3JtuUaErJpWuo9v9aLB; Christmas week plan (records/week-plan-2026-12-21.md) and the sections below; Fable Friday image saved (records/fable-2026-12-18/the-friendly-crystal.png). Pattern cadence: nothing to run (Greg: "Neither until January"; no confirmed team). Form items 2026-12-17-weekplan, -backlog, -agents, -lines, -fable, -board-q7, -learning, -story (orders 2026121711-18). Nothing published.
 - **From Wednesday night (read Greg's answers on 2026-12-16-* first):**
   - signal / fables / bourbon / stories - publish only on "publish" (in chat): cherry-pick the commits he approved (previews b406356, Signal c16951c, Fables 8e61f65, Bourbon 00e528c, Stories 24c9f32), then run ops/tools/build_menu.py on the site; never cherry-pick bad6345 if only some publish. Signal: set the level he picked; mark CS-09 In Review.
   - Add posted Thirsty (Dec 17) and, after Friday, Fable (Dec 18) posts to the POSTS list in ops/tools/build_posts.py with his approved images, once he says they're posted.
@@ -694,6 +696,37 @@ Done: Greg's answers and review time (10:14-11:19 AM CT, 12 items, 49 answers, n
 1. Pattern cadence (as Monday) - team review only with a team Greg confirmed.
 2. **Week of Dec 21 plan and sections** (Christmas week - **runs Sun-Tue only: Sun Dec 20, Mon Dec 21, Tue Dec 22** (Greg, Dec 11 form); no runs Wed Dec 23 or Thu Dec 24, so Tuesday night writes the week of Dec 28 plan, or ask Greg; no Fable Friday Dec 25; library Research Partner and The Staged Journey). Trust the Detour fable Fri Jan 8.
 3. Agent feedback card for Friday; candidate-lines card (skip lines already in voice/talk-techniques.md); story-bank card.
+
+## Christmas week (Dec 20-25) - runs Sun Dec 20, Mon Dec 21, Tue Dec 22 only (Greg, Dec 11) - plan records/week-plan-2026-12-21.md (Greg confirms on 2026-12-17-weekplan)
+Theme (proposed): "AIs need correction too". No runs Wed Dec 23 or Thu Dec 24. No Fable Friday Dec 25. Trust the Detour fable Fri Jan 8.
+
+## Sunday, December 20
+- **From Thursday night (read Greg's answers on 2026-12-17-* first; review time is Fri Dec 18 if he answered then):**
+  - weekplan - apply theme, Taco Dec 22 (session or post or none), Thirsty Dec 24 (post or skip), week of Dec 28 nights (write the answer into the Tuesday section). "Change" = apply his note to records/week-plan-2026-12-21.md.
+  - backlog - put his pasted ranking (order + parked) into the Open items table at the top of BACKLOG.md: ranked items get a "next" order, parked ones say "parked (Dec 18)". Rule: no item without a date or "parked". "Bring some back" = move the named sections back from BACKLOG-ARCHIVE.md (never delete either file's lines). Save the ranking word for word in a new record records/backlog-ranking-2026-12-18.md.
+  - agents - copy answers into the registry rows (r14 preview email, r15 nightly, r40 comment helper, r47 marketing helper) with his words and the date.
+  - lines - Keep = list them for chat (the run never writes the techniques file).
+  - fable - posted + link = add The Friendly Crystal to the POSTS list in ops/tools/build_posts.py (text from records/fable-2026-12-18/post-clean.md plus any change he names; image records/fable-2026-12-18/the-friendly-crystal.png - his upload, approved), build the Fables page on overnight-2026-12-20, Publish / Hold card. Not yet = ask again Sunday.
+  - board-q7 - PRIVATE: answers go to customers board/board-questions-decisions-2026-12-17.md. Draft 3 only if he picked "Write it now" (private repo, from accepted items only; item 8 stays open). Nothing in public files.
+  - learning - Done = next 15 minutes from where his note says he stopped (OpenAI Academy Applied AI Foundations); Not today = same card. Cards Mon/Wed/Fri only - next card Mon Dec 21.
+  - story - an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
+0. Greg's answers; apply; review time. Plans in Motion weekly cleanup (Done before Mon Dec 21 -> archive). Weekly record: finalize the week of Dec 14.
+1. **Stage library move: Research Partner, Not All-Knowing Oracle** on overnight-2026-12-20 from main (In Review tag and card off, home library entry on, build_menu.py, email-wall box to the library pack, skill added to the library pack for all four tools, zip check, screenshots) + photo-realistic image prompt (read records/image-style.md first; mix who is in the picture; card question `upload: true`). Publish / Hold card.
+2. Pack check (standing). Story-bank card.
+
+## Monday, December 21
+- **In chat (Greg): LLM interview for "AIs Need Correction Too"** (Greg, Dec 17: "yes" - it stays on). Load Avoid AI Slop with an LLM Interview; field-expert interviewer; open from Greg's own words (BACKLOG.md item 1 has the three sources and his Morning Review example). Research Partner publishes on "publish".
+0. Greg's answers; apply; review time.
+1. **AIs Need Correction Too draft 1** - only from the interview record (records/ais-need-correction-too-interview-2026-12-21.md, saved in chat); his words exact; if there is no interview record, do NOT draft - say so on the card. Propose a team on the form (3-5 named personas, adversarial voice, the "who carries this?" seat, directors and above, never PMO) - no voices until he confirms.
+2. **Stage library move: The Staged Journey** (same steps as Sunday's; on top of an unpublished Research Partner branch if it hasn't published, so the menus carry both). Publish / Hold card.
+3. Learning card (Mon). Story-bank card.
+
+## Tuesday, December 22 - last run before the holiday
+0. Greg's answers; apply; review time. The Staged Journey publishes on "publish" (in chat).
+1. Team review of AIs Need Correction Too draft 1 - ONLY with the team he confirmed (load Assemble the Team). Otherwise carry it to the next run.
+2. **Weekly HubSpot pack card** - rebuild the library pack (Research Partner and The Staged Journey join it on their moves - 21 skills); which of the 8 zips to replace; nothing changed = say so. The swap is Greg's call (Thu Dec 24 is a no-run day).
+3. **Week of Dec 28 plan and sections** - from his answer on 2026-12-17-weekplan (which nights run). If he didn't answer, write the sections as proposed and put the question on Wednesday's form. Trust the Detour fable Fri Jan 8 clean copy goes in the week of Jan 4.
+4. Learning card for Wed Dec 23. Agent feedback card is NOT due (weekly on Thursdays - next one the next Thursday that runs). Story-bank card.
 
 ## Friday, December 11
 - **Done in chat Fri (Greg's Dec 10 form):** HubSpot hk1 (Finn cleared then set to Lead - Other blocked the move), hk3 (Duncan/Kohnke-Manke/O'Neil send tasks + deal next steps moved to Mon Dec 14 - Greg: "Monday"), hk4 (Nick Kroll task closed - Greg wrote him), hk5 (CNG company note); hk2 left as is. Pack swap MOVED to Mon Dec 14 in chat (form emails fine). Fable Friday clean copy + image given in chat (card had gone to Sent). Next week: theme meeting optimization; Taco Dec 15 = The meeting facilitator (Give the Meeting a Facilitator); board bio + five board questions interview Tue Dec 15 afternoon; Christmas week runs Sun-Tue only. Fourth focus company for Sunday: Charter Manufacturing. Intelligence Layer: build the In Review page tonight (item 9 = Ghost in the Workflow).

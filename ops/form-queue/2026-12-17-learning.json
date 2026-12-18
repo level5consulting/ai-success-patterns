@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-17-learning",
+ "order": 2026121717,
+ "title": "Learning - 15 minutes",
+ "link": "https://academy.openai.com/",
+ "linkLabel": "Open OpenAI Academy",
+ "summary": "**The Copilot path (MS-4019) is complete** - your big win. Nice work.\n\n**New path (your Dec 17 chat): OpenAI Academy - Applied AI Foundations.** Finish parts 2-3, then Agents and Workflows. Mon/Wed/Fri.\n\n**Today: Applied AI Foundations, part 2 - the first 15 minutes.** Put where you stopped (page name or link) in the note and the next card links straight there.",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "night": "Thursday, December 17",
+ "status": "open"
+}

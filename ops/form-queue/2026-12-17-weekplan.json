@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-17-weekplan",
+ "order": 2026121711,
+ "title": "Christmas week plan (Dec 20-25)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-21.md",
+ "linkLabel": "Open the week plan (file)",
+ "summary": "**Night runs Sun Dec 20, Mon Dec 21, Tue Dec 22 only** (your Dec 11 answer). No runs Wed or Thu.\n\n**Theme (proposed): \"AIs need correction too\"** - Monday's interview starts the new pattern. It touches Onboard, Don't Program, Embed the Expert, The Chat Is Not Your Memory, and Research Partner (Monday's library move).\n\n- **Fri Dec 18:** Fable Friday - The Friendly Crystal (approved Thursday).\n- **Sun Dec 20 night:** your Friday answers; stage the Research Partner, Not All-Knowing Oracle library move (Publish / Hold + image prompt).\n- **Mon Dec 21:** LLM interview for AIs Need Correction Too in chat (field-expert interviewer, opening from your own words). Night: draft 1 from the interview only, a proposed team, stage The Staged Journey library move.\n- **Tue Dec 22:** The Staged Journey on your \"publish\". Night: team review only if you confirm the team; pack card (library pack goes to 21 skills).\n- **Fri Dec 25:** no Fable Friday. Trust the Detour is Fri Jan 8.\n\nLearning: OpenAI Academy Applied AI Foundations, 15 minutes Mon/Wed/Fri.",
+ "questions": [
+  {
+   "id": "theme",
+   "text": "Theme",
+   "choices": [
+    "AIs need correction too",
+    "Other - see note",
+    "No theme this week"
+   ]
+  },
+  {
+   "id": "taco",
+   "text": "Taco 'bout AI Tuesday Dec 22",
+   "choices": [
+    "Session 7 - see note",
+    "Post without a session - see note",
+    "No Taco post this week"
+   ]
+  },
+  {
+   "id": "thirsty",
+   "text": "Thirsty Thursday Dec 24 (Christmas Eve)",
+   "choices": [
+    "Post - bourbon in note",
+    "Skip this week"
+   ]
+  },
+  {
+   "id": "dec28",
+   "text": "Week of Dec 28 (New Year's week) - which nights run?",
+   "choices": [
+    "All five (Sun-Thu)",
+    "Sun-Tue only",
+    "None",
+    "See note"
+   ]
+  },
+  {
+   "id": "plan",
+   "text": "The rest of the plan",
+   "choices": [
+    "Go",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 17",
+ "status": "open"
+}

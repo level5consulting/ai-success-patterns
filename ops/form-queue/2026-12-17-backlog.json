@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-17-backlog",
+ "order": 2026121712,
+ "title": "Backlog grooming - rank and park",
+ "link": "https://claude.ai/artifact/U2P3JtuUaErJpWuo9v9aLB",
+ "linkLabel": "Open the ranking page",
+ "summary": "**Done tonight (nothing deleted):** BACKLOG.md went from 781 lines to 187. 62 finished sections moved to [BACKLOG-ARCHIVE.md](https://github.com/level5consulting/ai-success-patterns/blob/ops/BACKLOG-ARCHIVE.md), each with one line saying why (shipped, closed, superseded, or a rule that now lives in the plan). The curmudgeon idea is off the backlog (you run it elsewhere). Your new rule is at the top: no item without a date or a \"parked\" label.\n\n**20 open items** - [the list in BACKLOG.md](https://github.com/level5consulting/ai-success-patterns/blob/ops/BACKLOG.md). Two already have dates: AIs Need Correction Too (Mon Dec 21) and the Trust the Detour fable (Fri Jan 8).\n\n**The other 18:** open the ranking page. Step 1, tick what to park. Step 2, \"Which should go first?\" two at a time (same method as the Coming soon ranking). Copy the result into the note below.\n\nPlease check these archive calls (I couldn't confirm them from the files): the Value facets report (item 13) - archived as superseded by the value realized line; Sessions - which AI is on screen - kept open, may be moot after Sessions 4-6.",
+ "questions": [
+  {
+   "id": "rank",
+   "text": "Ranking from the page",
+   "choices": [
+    "Pasted in note",
+    "Not today"
+   ]
+  },
+  {
+   "id": "archive",
+   "text": "The archive calls (62 sections)",
+   "choices": [
+    "Right",
+    "Bring some back - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 17",
+ "status": "open"
+}

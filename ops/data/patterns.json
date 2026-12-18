@@ -211,7 +211,7 @@
   "level": "",
   "redTeam": "",
   "record": "",
-  "nextStep": "Next in the ranking. Greg picks this or the curmudgeon idea, and the interview day (form 2026-12-16-next-pattern)",
+  "nextStep": "Waits until January (Greg, Dec 17 form: \"Neither until January\")",
   "queue": "",
   "useThisPattern": ""
  },
@@ -254,12 +254,12 @@
  {
   "id": "CS-09",
   "pattern": "Signal vs. Noise",
-  "status": "Coming Soon",
+  "status": "In Review (live)",
   "category": "Accuracy",
-  "level": "",
+  "level": "Leadership",
   "redTeam": "Ran Mon Dec 14 night (confirmed team): Dr. Helen Marsh adv., Victor Osei, Karen Liu, Tom Reddick - 19 items decided Dec 15. Renee Calloway ran Tue Dec 15 night - 5 items, all accepted Dec 16",
   "record": "records/signal-vs-noise-interview-2026-12-14.md; draft 1 records/signal-vs-noise-draft-1-2026-12-14.md; team review records/signal-vs-noise-team-2026-12-14.md; records/signal-vs-noise-team-2-2026-12-15.md; draft 2 records/signal-vs-noise-draft-2-2026-12-15.md (ops); draft 3 records/signal-vs-noise-draft-3-2026-12-16.md (ops)",
-  "nextStep": "In Review page built Wed Dec 16 night (overnight-2026-12-16, c16951c) - waits for Greg's \"publish\" and a level (form 2026-12-16-signal)",
+  "nextStep": "Published In Review Thu Dec 17 (Greg: \"publish\"); patterns/35-signal-vs-noise.html; level Leadership",
   "queue": "",
   "useThisPattern": ""
  },
@@ -537,6 +537,18 @@
   "record": "records/hidden-decisions-draft-3-2026-12-08.md (ops); team review records/hidden-decisions-team-2026-12-06.md",
   "nextStep": "Greg Dec 9: becomes a talk; draft 3 reads right; finance read confirmed",
   "queue": "",
+  "useThisPattern": ""
+ },
+ {
+  "id": "CS-AC",
+  "pattern": "AIs Need Correction Too (working title)",
+  "status": "Idea",
+  "category": "",
+  "level": "",
+  "redTeam": "",
+  "record": "BACKLOG.md (Dec 17)",
+  "nextStep": "LLM interview Mon Dec 21 in chat, then Assemble the Team",
+  "queue": "Next",
   "useThisPattern": ""
  }
 ]

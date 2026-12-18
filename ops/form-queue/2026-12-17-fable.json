@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-17-fable",
+ "order": 2026121715,
+ "title": "Fable Friday - The Friendly Crystal posted?",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/fable-2026-12-18/post-clean.md",
+ "linkLabel": "Open the clean copy",
+ "summary": "You approved the copy and uploaded \"Three Visions in a Witch's Crystal Ball\" on Thursday - saved with the post. Once it's up, paste the post's link (and any change you made while posting) in the note. Sunday night adds it to the Fables page on a branch, Publish / Hold.",
+ "questions": [
+  {
+   "id": "posted",
+   "text": "Posted?",
+   "choices": [
+    "Posted - link in note",
+    "Posted with changes - see note",
+    "Not yet"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 17",
+ "status": "open"
+}

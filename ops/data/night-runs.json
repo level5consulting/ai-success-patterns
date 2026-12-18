@@ -907,15 +907,62 @@
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-16.md"
  },
  {
+  "id": "mr-2026-12-17",
+  "night": "2026-12-17",
+  "time": "11:41 AM",
+  "workstream": "Morning review",
+  "item": "Finished 11:41 AM CT (started 9:47): 15 items, 71 answers, 0 left open",
+  "status": "MorningReview",
+  "output": "",
+  "needsDecision": "",
+  "notes": ""
+ },
+ {
   "id": "r70",
   "night": "2026-12-17",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Thursday run: Greg's answers and review time; week of Dec 21 plan (runs Sun-Tue only); library moves Research Partner and The Staged Journey planned; agent feedback card; candidate-lines card; story card",
+  "item": "Thursday run: Greg's answers and review time; backlog grooming (62 sections archived, 20 open, ranking page); Christmas week plan; private team-review decisions saved; agent feedback, lines, fable, learning and story cards",
+  "status": "Done",
+  "output": "ops: BACKLOG.md 781 -> 187 lines, BACKLOG-ARCHIVE.md (nothing deleted), records/week-plan-2026-12-21.md, Fable Friday image saved, Christmas week sections in NIGHTLY.md. Backlog Ranking page (artifact). 8 form items (orders 2026121711-18). No overnight branch needed - Thursday's site work was published in chat. No publishes, no web.",
+  "needsDecision": "Form: week plan (theme, Taco Dec 22, Thirsty Dec 24, Dec 28 nights); backlog rank and park; agent feedback; 4 lines; Fable posted link; two private items; learning; story",
+  "notes": "Morning review Thu Dec 17: 9:47-11:41 AM CT, 15 items, 71 answers, nothing open. The Thirsty page and the Signal/Fables/Bourbon/Stories publish were done in chat - not redone.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-17.md"
+ },
+ {
+  "id": "r71",
+  "night": "2026-12-20",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Sunday run: Greg's Friday answers; backlog order into BACKLOG.md; agent feedback into the registry; Plans cleanup; weekly record; stage Research Partner library move; Fable Dec 18 page on a branch",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",
   "notes": "",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+ },
+ {
+  "id": "r72",
+  "night": "2026-12-21",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Monday run: AIs Need Correction Too draft 1 from the interview; proposed team; stage The Staged Journey library move",
+  "status": "Scheduled",
+  "output": "",
+  "needsDecision": "",
+  "notes": "",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+ },
+ {
+  "id": "r73",
+  "night": "2026-12-22",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Tuesday run (last before the holiday): team review if confirmed; pack card; week of Dec 28 plan",
+  "status": "Scheduled",
+  "output": "",
+  "needsDecision": "",
+  "notes": "No runs Wed Dec 23 or Thu Dec 24",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  }
 ]

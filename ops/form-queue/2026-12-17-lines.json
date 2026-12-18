@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-17-lines",
+ "order": 2026121714,
+ "title": "Lines that sound like you - keep?",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md",
+ "linkLabel": "Open the plan",
+ "summary": "Things you said this week that aren't in your techniques file yet. Word for word, with where you said them. Keep adds them to the file in chat (the night run never writes to it).\n\n**1.** \"AI Policies need to be like security policies, they can protect you from bad actors, but they will not drive organizational value.\" - your Dec 17 form note.\n\n**2.** \"sometimes don't use AI is the answer.\" - your Dec 17 form note.\n\n**3.** \"It's not about my business, I give the patterns away for free.\" - your Dec 17 form note.\n\n**4.** \"It is about programmatic uses of AI, not generative large language models\" - your Dec 15 answer on Signal vs. Noise.",
+ "questions": [
+  {
+   "id": "l1",
+   "text": "1. \"AI Policies need to be like security policies...\"",
+   "choices": [
+    "Keep",
+    "Skip"
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "2. \"sometimes don't use AI is the answer.\"",
+   "choices": [
+    "Keep",
+    "Skip"
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "3. \"I give the patterns away for free.\"",
+   "choices": [
+    "Keep",
+    "Skip"
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "4. \"programmatic uses of AI, not generative large language models\"",
+   "choices": [
+    "Keep",
+    "Skip"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Thursday, December 17",
+ "status": "open"
+}
