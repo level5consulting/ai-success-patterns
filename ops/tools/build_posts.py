@@ -19,6 +19,27 @@ want = sys.argv[2:] or list(SECTIONS)
 P = '../patterns/'
 
 POSTS = [
+ dict(id='the-friendly-crystal', kind='fable', title='The Friendly Crystal', date='December 18, 2026',
+  img='the-friendly-crystal.jpg', alt='A young witch on a country road holds up a cloudy crystal ball showing three unfriendly faces: a merchant, a farmer and a rival.',
+  blurb='A witch asks her crystal ball about her plan. It loves everything. The Guild master does not.',
+  links=[(P+'08-assemble-the-team.html', 'Assemble the Team', 'The pattern behind the fable')], pack='starter',
+  text='''If your AI has loved every idea you've had this week, this one is for you. #FableFriday
+
+The night before she pitched the Merchants' Guild, a young witch asked her crystal ball what it thought of her plan.
+
+"Brilliant," it said. She asked about her prices. "Wise." She asked about her rivals. "None worth worrying about." She went to bed happy.
+
+The next morning, the Guild master turned to her fourth page and asked, "Whose customers are you taking?"
+
+She didn't have an answer. The rest of the hour was polite.
+
+On the road home she held up the crystal and said, "Be the merchant who said no this morning. Then be the farmer who'd buy from me. Then be the rival across the bridge."
+
+The crystal clouded over and spoke in three voices. None of them were friendly. Her next pitch went better.
+
+And that's why we say: Assemble the Team.
+
+Assemble the Team is one of five free skills in my starter pack, for Claude, ChatGPT, Gemini or Copilot. #AI #AISuccessPatterns'''),
  dict(id='the-endless-scroll', kind='fable', title='The Endless Scroll', date='December 11, 2026',
   img='the-endless-scroll.jpg', alt='An archmage at the top of a tower staircase holds a scroll that runs down every step, out the door and across the courtyard to a puzzled owl.',
   blurb='An archmage keeps three months of decisions in one endless conversation. Then the Council asks why.',
