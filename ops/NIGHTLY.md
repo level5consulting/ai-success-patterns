@@ -768,3 +768,16 @@ Theme (proposed): "AIs need correction too". No runs Wed Dec 23 or Thu Dec 24. N
 - **Mon Dec 21 "AIs Need Correction Too" interview STAYS ON (Greg, Dec 17: "yes").** The form's "Neither until January" covers new patterns past this one; this interview still runs Monday in chat.
 - **LEARNING: new path (Greg, Dec 17 in chat): ChatGPT - OpenAI Academy Applied AI Foundations** (finish parts 2-3, then Agents and Workflows). MS-4019 Copilot path is complete (Greg, Dec 16 form). Next learning cards point here, 15-minute start, Mon/Wed/Fri.
 - **Fable Friday Dec 18 POSTED** (The Friendly Crystal, clean copy as is, approved image). Post link: https://lnkd.in/p/gRSTCne2. Added to build_posts.py; Fables page update staged on branch fable-friendly-crystal (waits for "publish").
+
+## Sunday, December 20 - done in chat (afternoon) - don't redo
+Greg's answers on the 2026-12-17-* items read and applied:
+- **HubSpot hk1-hk3 done in chat** - details in the private repo (marketing-helper/nightly/2026-12-16.md). Don't redo.
+- **Lines:** all 4 kept, added to the techniques file (private repo).
+- **Story rule:** one story Greg doesn't want asked about - see the rule in the private story bank. Drop it from every story card.
+- **Board questions:** Draft 3 - Wait; item 14 coffee line - Keep it; item 7 founder's side - Leave it out.
+- **Backlog:** archive calls and ranking - Greg does them **Monday Dec 21** (put both back on Monday's form).
+- **Agent registry feedback:** Nightly run - Very; preview email - Very; LinkedIn comment helper - Somewhat; marketing helper - Very.
+- **Learning:** Not today (Fri). Next card: Applied AI Foundations part 2, same start.
+- **Fable Dec 18:** posted and already on the Fables page (published in chat Fri). Don't re-stage.
+- **Christmas pause:** approved as described (marketing paused until Jan 4; reply checks stay on).
+- **Christmas week plan:** Go, with changes - **no theme this week, no Taco 'bout AI post Tue Dec 22, skip Thirsty Thursday Dec 24.** Week of Dec 28: nights run **Sun-Tue only**.
