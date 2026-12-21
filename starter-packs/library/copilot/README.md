@@ -1,6 +1,6 @@
 # AI Success Patterns - Library Pack (Copilot)
 
-The rest of the published library, after the five Start here patterns (19 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
+The rest of the published library, after the five Start here patterns (20 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
 
 ## What's inside
 - AI Friction
@@ -16,6 +16,7 @@ The rest of the published library, after the five Start here patterns (19 skills
 - Onboard, Don't Program
 - Own the Thinking
 - Redesign the Stream, Not the Role
+- Research Partner, Not All-Knowing Oracle
 - Right Tool, Right Job
 - Ten People, One Idea
 - Test Adversarially
