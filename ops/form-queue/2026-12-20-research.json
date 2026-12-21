@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-20-research",
+ "order": 2026122011,
+ "title": "Research Partner, Not All-Knowing Oracle - ready for the library (today's move)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-20/research-library.jpg",
+ "linkLabel": "Open the library card screenshot",
+ "summary": "**Staged, not published.** Say \"publish\" here or in chat and it goes live: In Review tag off, library entry on (Accuracy, Practice - the level the page already has), and a new skill in the library pack for Claude, ChatGPT, Gemini and Copilot. That makes 26 published patterns and 20 library skills. The page text didn't change.\n\nScreenshots: [library card](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-20/research-library.jpg) - [page top](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-20/research-page-top.jpg) - [Use this pattern box](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-20/research-use-this-pattern.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-20/research-phone.jpg). New tonight, worth a read: [the skill](https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-20/starter-packs/library/claude/skills/research-partner-not-all-knowing-oracle/SKILL.md).\n\n**One line to check:** the Notes say \"Every statistic on this site was checked at its source.\" That was written after the October 15 source check. Pages added since then haven't been re-checked as a set, so I can't confirm it for the whole site today. The narrower version would be: \"The statistics on this site were checked at their source on October 15, 2026.\" The next sentence would then start \"That check found four errors on the live site and fixed them\".\n\n**Image prompt (photo-realistic):**\nPhoto-realistic image, 16:9, warm natural-light office. A Latina woman in her late 30s, business casual, sits at a light wood table and runs one finger along a single highlighted passage in an open, printed report, checking it against a short list of sources on a page beside it. Two sources on the list have a neat check mark in pen and one is crossed out. A laptop to her side shows an AI chat window, slightly out of focus. She looks focused and a little skeptical. A green plant, a brass desk lamp, warm off-white walls, soft window light from the left, soft shadows. No logos, no brand names, no readable text.\n\n**Packs:** no swap card today. Tuesday night builds the 4 library files, with The Staged Journey if you publish both. Starter pack: no changes.",
+ "questions": [
+  {
+   "id": "pub",
+   "text": "Library move",
+   "choices": [
+    "Publish",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "line",
+   "text": "\"Every statistic on this site was checked at its source\"",
+   "choices": [
+    "Keep it as is",
+    "Use the narrower version",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "Image - upload yours here (your upload is your approval)",
+   "choices": [
+    "Use my upload",
+    "Change the prompt - see note",
+    "Publish without an image for now"
+   ],
+   "upload": true
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Sunday, December 20",
+ "status": "open"
+}

@@ -698,34 +698,29 @@ Done: Greg's answers and review time (9:47-11:41 AM CT, 15 items, 71 answers, no
 3. Agent feedback card for Friday; candidate-lines card (skip lines already in voice/talk-techniques.md); story-bank card.
 
 ## Christmas week (Dec 20-25) - runs Sun Dec 20, Mon Dec 21, Tue Dec 22 only (Greg, Dec 11) - plan records/week-plan-2026-12-21.md (Greg confirms on 2026-12-17-weekplan)
-Theme (proposed): "AIs need correction too". No runs Wed Dec 23 or Thu Dec 24. No Fable Friday Dec 25. Trust the Detour fable Fri Jan 8.
+**Greg, Dec 20: no theme this week, no Taco post Dec 22, no Thirsty Dec 24.** No runs Wed Dec 23 or Thu Dec 24. No Fable Friday Dec 25. Trust the Detour fable Fri Jan 8.
 
-## Sunday, December 20
-- **From Thursday night (read Greg's answers on 2026-12-17-* first; review time is Fri Dec 18 if he answered then):**
-  - weekplan - apply theme, Taco Dec 22 (session or post or none), Thirsty Dec 24 (post or skip), week of Dec 28 nights (write the answer into the Tuesday section). "Change" = apply his note to records/week-plan-2026-12-21.md.
-  - backlog - put his pasted ranking (order + parked) into the Open items table at the top of BACKLOG.md: ranked items get a "next" order, parked ones say "parked (Dec 18)". Rule: no item without a date or "parked". "Bring some back" = move the named sections back from BACKLOG-ARCHIVE.md (never delete either file's lines). Save the ranking word for word in a new record records/backlog-ranking-2026-12-18.md.
-  - agents - copy answers into the registry rows (r14 preview email, r15 nightly, r40 comment helper, r47 marketing helper) with his words and the date.
-  - lines - Keep = list them for chat (the run never writes the techniques file).
-  - fable - posted + link = add The Friendly Crystal to the POSTS list in ops/tools/build_posts.py (text from records/fable-2026-12-18/post-clean.md plus any change he names; image records/fable-2026-12-18/the-friendly-crystal.png - his upload, approved), build the Fables page on overnight-2026-12-20, Publish / Hold card. Not yet = ask again Sunday.
-  - board-q7 - PRIVATE: answers go to customers board/board-questions-decisions-2026-12-17.md. Draft 3 only if he picked "Write it now" (private repo, from accepted items only; item 8 stays open). Nothing in public files.
-  - learning - Done = next 15 minutes from where his note says he stopped (OpenAI Academy Applied AI Foundations); Not today = same card. Cards Mon/Wed/Fri only - next card Mon Dec 21.
-  - story - an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
-0. Greg's answers; apply; review time. Plans in Motion weekly cleanup (Done before Mon Dec 21 -> archive). Weekly record: finalize the week of Dec 14.
-1. **Stage library move: Research Partner, Not All-Knowing Oracle** on overnight-2026-12-20 from main (In Review tag and card off, home library entry on, build_menu.py, email-wall box to the library pack, skill added to the library pack for all four tools, zip check, screenshots) + photo-realistic image prompt (read records/image-style.md first; mix who is in the picture; card question `upload: true`). Publish / Hold card.
-2. Pack check (standing). Story-bank card.
+## Sunday, December 20 - DONE (records/overnight-2026-12-20.md on ops; started 11:21 PM, no web)
+Done: Greg's answers (answered Sun Dec 20, 1:30-1:37 PM CT, 11 items, 37 answers, nothing open - most were applied in chat that afternoon, not redone); Research Partner, Not All-Knowing Oracle library move staged (b9c9ff2 on overnight-2026-12-20, records/research-partner-library-move-2026-12-20.md); agent feedback in the registry; Plans in Motion weekly cleanup (17 Done cards archived); weekly record for the week of Dec 14 finalized; pack check - main matches the last swapped builds. Form items 2026-12-20-research, -backlog, -learning, -story (orders 2026122011-14). Nothing published.
 
 ## Monday, December 21
+- **From Sunday night (read Greg's answers on 2026-12-20-* first):**
+  - research - publish only on "publish" (in chat): cherry-pick b9c9ff2, add his uploaded image (og:image + figure, patterns/images/19-research-partner-not-oracle.jpg, as Judge the Outcome 5c9868f), apply his answer on the "Every statistic on this site was checked at its source" line. Then mark 19 Published. If it published in chat, branch tonight from main.
+  - backlog - put his pasted ranking (order + parked) into the Open items table at the top of BACKLOG.md: ranked items get a "next" order, parked ones say "parked (Dec 21)". Rule: no item without a date or "parked". "Bring some back" = move the named sections back from BACKLOG-ARCHIVE.md (never delete either file's lines). Save the ranking word for word in records/backlog-ranking-2026-12-21.md.
+  - learning - next card is Wed Dec 23 (written Tuesday night). Done = next 15 minutes from where his note says he stopped; Not today = same card.
+  - story - an answer goes ONLY to customers comment-helper/story-bank.md, word for word. Two questions are left; the third is off for good (see the rule in the private story bank).
+  - Marketing helper items (2026-12-20-mkt-*) are not the night run's.
 - **In chat (Greg): LLM interview for "AIs Need Correction Too"** (Greg, Dec 17: "yes" - it stays on). Load Avoid AI Slop with an LLM Interview; field-expert interviewer; open from Greg's own words (BACKLOG.md item 1 has the three sources and his Morning Review example). Research Partner publishes on "publish".
 0. Greg's answers; apply; review time.
 1. **AIs Need Correction Too draft 1** - only from the interview record (records/ais-need-correction-too-interview-2026-12-21.md, saved in chat); his words exact; if there is no interview record, do NOT draft - say so on the card. Propose a team on the form (3-5 named personas, adversarial voice, the "who carries this?" seat, directors and above, never PMO) - no voices until he confirms.
 2. **Stage library move: The Staged Journey** (same steps as Sunday's; on top of an unpublished Research Partner branch if it hasn't published, so the menus carry both). Publish / Hold card.
-3. Learning card (Mon). Story-bank card.
+3. Story-bank card. (No learning card tonight - Monday's went out Sunday night; the next is Wednesday's, written Tuesday night.)
 
 ## Tuesday, December 22 - last run before the holiday
 0. Greg's answers; apply; review time. The Staged Journey publishes on "publish" (in chat).
 1. Team review of AIs Need Correction Too draft 1 - ONLY with the team he confirmed (load Assemble the Team). Otherwise carry it to the next run.
 2. **Weekly HubSpot pack card** - rebuild the library pack (Research Partner and The Staged Journey join it on their moves - 21 skills); which of the 8 zips to replace; nothing changed = say so. The swap is Greg's call (Thu Dec 24 is a no-run day).
-3. **Week of Dec 28 plan and sections** - from his answer on 2026-12-17-weekplan (which nights run). If he didn't answer, write the sections as proposed and put the question on Wednesday's form. Trust the Detour fable Fri Jan 8 clean copy goes in the week of Jan 4.
+3. **Week of Dec 28 plan and sections** - Greg, Dec 20: nights run **Sun-Tue only** (Sun Dec 27, Mon Dec 28, Tue Dec 29); no runs Wed Dec 30 or Thu Dec 31. Library: Iterate to the Destination (stage Sun), AI as Amplifier, Not Foundation (stage Mon). No Fable Friday Jan 1; Trust the Detour is Fri Jan 8, clean copy in the week of Jan 4. Ask on Wednesday's form about a theme, Taco Dec 29 and Thirsty Dec 31 - don't assume either way. Marketing stays paused until Jan 4.
 4. Learning card for Wed Dec 23. Agent feedback card is NOT due (weekly on Thursdays - next one the next Thursday that runs). Story-bank card.
 
 ## Friday, December 11

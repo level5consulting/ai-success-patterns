@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-20-learning",
+ "order": 2026122013,
+ "title": "Learning - 15 minutes",
+ "link": "https://academy.openai.com/",
+ "linkLabel": "Open OpenAI Academy",
+ "summary": "**Applied AI Foundations, part 2 - the first 15 minutes.** Same start as Friday's card.\n\nPut where you stopped (page name or link) in the note and the next card starts there. The next one is Wednesday.",
+ "questions": [
+  {
+   "id": "done",
+   "text": "Today's 15 minutes",
+   "choices": [
+    "Done",
+    "Not today",
+    "Too long - make it smaller"
+   ]
+  }
+ ],
+ "night": "Sunday, December 20",
+ "status": "open"
+}

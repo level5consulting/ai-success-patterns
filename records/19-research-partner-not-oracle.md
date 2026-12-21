@@ -31,3 +31,4 @@ Names the failure of treating AI research answers as the source, and the fix: le
 - October 22-23, 2026 (overnight): first draft and this record.
 - October 25-26, 2026 (overnight): red team.
 - October 26-27, 2026 (overnight): Greg's 9 calls applied (draft 2).
+- December 20, 2026 (overnight): library move staged (records/research-partner-library-move-2026-12-20.md); skill written for the library pack. Waits for Greg's image and "publish".

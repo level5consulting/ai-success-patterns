@@ -122,7 +122,7 @@
   "may": "Sends one email to Greg; changes nothing else",
   "lastRun": "Nov 12, 3:47 PM",
   "lastResult": "Failed - Microsoft 365 returned 502/503 twice; a phone notification went instead and the 4 PM checks ran in chat",
-  "feedback": "\"Very effective\" - reads it every day (Greg, Nov 4) Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful.",
+  "feedback": "\"Very effective\" - reads it every day (Greg, Nov 4) Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful. Dec 20: Very useful.",
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
@@ -136,9 +136,9 @@
   "needsDecision": "Next morning",
   "notes": "Up to 5 a week into In Review; 2 a week to Published",
   "may": "Works on branches; writes the form and trackers. Never merges, emails or posts",
-  "lastRun": "Dec 16, 11:21 PM",
-  "lastResult": "Finished about 11:35 PM, no stall",
-  "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful.",
+  "lastRun": "Dec 20, 11:21 PM",
+  "lastResult": "Finished, no stall",
+  "feedback": "Nov 13: Very useful. Nov 20: Very useful. Dec 5: Very useful. Dec 11: Very useful. Dec 20: Very useful.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  },
  {
@@ -422,7 +422,7 @@
   "may": "Sends one email to Greg. Never touches LinkedIn",
   "lastRun": "Nov 4, 10:47 AM",
   "lastResult": "Succeeded",
-  "feedback": "Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Somewhat. Dec 11: Somewhat.",
+  "feedback": "Nov 6: Very useful. Nov 13: Very useful. Nov 20: Very useful. Dec 5: Somewhat. Dec 11: Somewhat. Dec 20: Somewhat.",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/main/records/linkedin-comment-helper.md"
  },
  {
@@ -580,7 +580,7 @@
   "may": "Talks with Greg in chat; changes nothing on its own",
   "lastRun": "",
   "lastResult": "First one Mon Nov 16",
-  "feedback": "Nov 20: Very useful (marketing helper - its own night shift + Monday 1:1). Dec 5: Somewhat. Dec 11: Somewhat.",
+  "feedback": "Nov 20: Very useful (marketing helper - its own night shift + Monday 1:1). Dec 5: Somewhat. Dec 11: Somewhat. Dec 20: Very useful.",
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY"
  },
  {
@@ -934,12 +934,12 @@
   "night": "2026-12-20",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Sunday run: Greg's Friday answers; backlog order into BACKLOG.md; agent feedback into the registry; Plans cleanup; weekly record; stage Research Partner library move; Fable Dec 18 page on a branch",
-  "status": "Scheduled",
-  "output": "",
-  "needsDecision": "",
-  "notes": "",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+  "item": "Sunday run: Greg's Dec 20 answers and review time; Research Partner, Not All-Knowing Oracle library move staged; Plans in Motion weekly cleanup; weekly record finalized; pack check; backlog, learning and story cards",
+  "status": "Done",
+  "output": "overnight-2026-12-20 (from main ad37c3c): library move b9c9ff2, new skill in all four library packs. ops: move record, screenshots, plan changes. 4 form items (orders 2026122011-14). No publishes, no web.",
+  "needsDecision": "Form: Research Partner Publish / Hold, one line on the page and the image; backlog rank and park; learning; story",
+  "notes": "Morning review: answered Sun Dec 20, 1:30-1:37 PM CT, 11 items, nothing open. The Fable page was already published in chat Fri - not redone. Backlog ranking moved to Monday at Greg's word.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/overnight-2026-12-20.md"
  },
  {
   "id": "r72",

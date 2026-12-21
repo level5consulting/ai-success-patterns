@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-20-backlog",
+ "order": 2026122012,
+ "title": "Backlog - rank and park (you said Monday)",
+ "link": "https://claude.ai/artifact/U2P3JtuUaErJpWuo9v9aLB",
+ "linkLabel": "Open the ranking page",
+ "summary": "Back from Friday's card, as you asked. Two things:\n\n**1. The other 18 open items** ([the list](https://github.com/level5consulting/ai-success-patterns/blob/ops/BACKLOG.md)). On the ranking page: step 1, tick what to park. Step 2, \"Which should go first?\" two at a time. Copy the result into the note below. Tonight it goes into the list.\n\n**2. The archive** ([62 finished sections, one line why each](https://github.com/level5consulting/ai-success-patterns/blob/ops/BACKLOG-ARCHIVE.md)). Nothing was deleted. The one I couldn't confirm: the Value facets report, archived because the value realized line replaced it.",
+ "questions": [
+  {
+   "id": "rank",
+   "text": "Ranking from the page",
+   "choices": [
+    "Pasted in note",
+    "Not today"
+   ]
+  },
+  {
+   "id": "archive",
+   "text": "The archive calls (62 sections)",
+   "choices": [
+    "Right",
+    "Bring some back - see note"
+   ]
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Sunday, December 20",
+ "status": "open"
+}

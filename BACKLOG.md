@@ -7,7 +7,7 @@ Lower-priority site work, kept here so nothing is lost between sessions. Each it
 **Rule (Greg, Dec 17, 2026 - "when I pick it up doesn't work"):** no backlog item without a date or a "parked" label. Finished items move to BACKLOG-ARCHIVE.md with one line saying why - nothing is deleted.
 
 ## Open items (groomed Dec 17, 2026 - 62 finished sections moved to BACKLOG-ARCHIVE.md)
-Greg ranks the undated ones and parks what he wants on the Morning Review card 2026-12-17-backlog (ranking page https://claude.ai/artifact/U2P3JtuUaErJpWuo9v9aLB). The order and dates go here once he answers.
+Greg ranks the undated ones and parks what he wants on the Morning Review card 2026-12-20-backlog (moved to Mon Dec 21 at his word) (ranking page https://claude.ai/artifact/U2P3JtuUaErJpWuo9v9aLB). The order and dates go here once he answers.
 
 | # | Item | Raised | Date or parked | Waiting on |
 |---|---|---|---|---|

@@ -252,5 +252,14 @@
   "questions": 71,
   "open": 0,
   "notes": "Form timestamps (first save 15:47 UTC, submitted 17:41 UTC). Items 2026-12-16-*: thirsty approved (posted), packs in chat, fable approved + image, signal/fables/bourbon/stories Publish (live in chat), next-pattern neither until January, learning Done (MS-4019 path complete), story skipped, a private team review (18 answers; two to finish); 4 marketing helper items. 114 minutes, 71 answers - the heaviest morning this week."
+ },
+ {
+  "date": "2026-12-20",
+  "started": "1:30 PM CT",
+  "finished": "1:37 PM CT",
+  "items": 11,
+  "questions": 37,
+  "open": 0,
+  "notes": "Form timestamps (last save on the first item 19:30 UTC, submitted 19:37 UTC). savedAt holds only each item's last save, so the real start may be a little earlier. Items 2026-12-17-*: answered Sunday, not Friday. Week plan Go with changes; backlog moved to Monday; 4 lines kept; agents rated; Fable posted; board items closed, draft 3 waits; learning not today; story skipped, one question removed for good; 3 marketing helper items."
  }
 ]

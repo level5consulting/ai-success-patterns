@@ -295,7 +295,7 @@
   "level": "Leadership",
   "redTeam": "Overnight Oct 20; Greg calls applied Oct 21",
   "record": "Yes",
-  "nextStep": "Value realized line LIVE (published Wed Nov 18 night)",
+  "nextStep": "Library move staged Mon Dec 21 night",
   "queue": "1",
   "useThisPattern": "Yes"
  },
@@ -391,9 +391,9 @@
   "level": "Practice",
   "redTeam": "Oct 25 - 9 findings, all accepted and applied Oct 26",
   "record": "Yes",
-  "nextStep": "Value realized line LIVE (published Wed Nov 18 night)",
+  "nextStep": "Library move staged Sun Dec 20 night (b9c9ff2 on overnight-2026-12-20) - Publish / Hold and image on Monday's form",
   "queue": "",
-  "useThisPattern": "Draft"
+  "useThisPattern": "Skill staged for the library pack"
  },
  {
   "id": "20",
