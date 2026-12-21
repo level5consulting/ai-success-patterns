@@ -776,3 +776,10 @@ Greg's answers on the 2026-12-17-* items read and applied:
 - **Fable Dec 18:** posted and already on the Fables page (published in chat Fri). Don't re-stage.
 - **Christmas pause:** approved as described (marketing paused until Jan 4; reply checks stay on).
 - **Christmas week plan:** Go, with changes - **no theme this week, no Taco 'bout AI post Tue Dec 22, skip Thirsty Thursday Dec 24.** Week of Dec 28: nights run **Sun-Tue only**.
+
+## Monday, December 21 - done in chat (afternoon) - don't redo
+- **HubSpot hl1, hl2 done in chat; hl3 waits for Tuesday's check; hl4 waits until Greg sends the request** - details in the private repo (marketing-helper/nightly/2026-12-16.md).
+- **Research Partner, Not All-Knowing Oracle: HOLD - Greg: "no publish until Jan".** Keep the "every statistic" line as is. Image later. Keep the staged branch.
+- **Backlog:** archive calls - delay until January; ranking - not today.
+- **Learning:** not today. Next card Wed, same start (Applied AI Foundations part 2).
+- **Stories:** skip.
