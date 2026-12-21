@@ -783,4 +783,4 @@ Greg's answers on the 2026-12-17-* items read and applied:
 - **Backlog:** archive calls - delay until January; ranking - not today.
 - **Learning:** not today. Next card Wed, same start (Applied AI Foundations part 2).
 - **Stories:** skip.
-- **"AIs Need Correction Too" interview MOVED to January (Greg, Dec 21: "no wait until January").** Not run Mon Dec 21. Date to confirm with Greg (backlog rule: a date or "parked").
+- **"AIs Need Correction Too" interview MOVED to January (Greg, Dec 21: "no wait until January").** Not run Mon Dec 21. **New date: Mon Jan 4 (Greg, Dec 21: "yes").** Update the BACKLOG.md item to Mon Jan 4.

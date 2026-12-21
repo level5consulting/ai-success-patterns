@@ -11,7 +11,7 @@ Greg ranks the undated ones and parks what he wants on the Morning Review card 2
 
 | # | Item | Raised | Date or parked | Waiting on |
 |---|---|---|---|---|
-| 1 | AIs Need Correction Too (new pattern) | Dec 17 | **Mon Dec 21** - LLM interview in chat | Interview, then Assemble the Team |
+| 1 | AIs Need Correction Too (new pattern) | Dec 17 | **Mon Jan 4** - LLM interview in chat (moved Dec 21, Greg) | Interview, then Assemble the Team |
 | 2 | Fable: Trust the Detour | Dec 1 | **Fri Jan 8** (first fable of 2027) | Clean copy in the week of Jan 4 |
 | 3 | UI redesign / site look and feel (item 1 + Site redesign) | Oct 15, Oct 19 | not set | Jeff's specifics; Greg's direction |
 | 4 | Quoted sources - how to quote (item 3) | Oct 15 | not set | Greg's call on quotes vs. "Inspired by" |
@@ -175,6 +175,7 @@ Thinking captured for upcoming patterns, so the reasoning survives until each on
 ## New pattern: AIs Need Correction Too (Greg, Dec 17, 2026)
 - **Date:** LLM interview Mon Dec 21 in chat, then Assemble the Team
 - 2026-12-17 - NEW PATTERN (Greg: "Let's add this as a pattern next week. AIs need correction too") - DATE: week of Dec 21 (Christmas week runs Sun-Tue only): LLM interview Mon Dec 21, then Assemble the Team. Working title from Greg: "AIs Need Correction Too". The idea: when AI gets something wrong, don't just fix the answer - tell it why, and save the why somewhere durable (skill, instructions, record) so the system gets better, not just the answer. Three sources: Honeywell on Me, Myself, and AI (operators label false positives, the model learns - Dec 14 check); Greg's Signal vs. Noise feedback loop (Dec 14); Caleb Waack's LinkedIn post on How I AI / Hoopsalytics coaches ("So the next time AI gets something wrong, don't just fix it. Tell it why.", Dec 17). Overlap to sort in the interview: Onboard, Don't Program (context up front), Embed the Expert (judgment once), The Chat Is Not Your Memory (durable record). Greg's own example: the Morning Review "Change - see note" -> rule in the plan.
+- 2026-12-21 - MOVED (Greg: "no wait until January"; Mon Jan 4 confirmed "yes"). Interview Mon Jan 4 in chat, then Assemble the Team.
 
 
 ## "For organizations" page (Greg, October 16, 2026 - carried from item 12 and Redesign the Stream on Dec 17)
