@@ -1,6 +1,6 @@
 # AI Success Patterns - Library Pack (Claude)
 
-The rest of the published library, after the five Start here patterns (20 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
+The rest of the published library, after the five Start here patterns (21 skills). The Productivity-to-Headcount Trap is a leadership warning, not a guided routine, so it has no skill - read it on the site. Free from aisuccesspatterns.com.
 
 ## What's inside
 - AI Friction
@@ -23,6 +23,7 @@ The rest of the published library, after the five Start here patterns (20 skills
 - The AI Operations Manager
 - The Compressed Apprenticeship
 - The Expertise Bridge
+- The Staged Journey
 
 ## Load them into Claude
 1. Open the download (double-click it). The zips folder has one small zip per skill - leave those as they are.
