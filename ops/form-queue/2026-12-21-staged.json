@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-21-staged",
+ "order": 2026122111,
+ "title": "The Staged Journey - ready for the library (for January, like Research Partner?)",
+ "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-21/staged-library.jpg",
+ "linkLabel": "Open the library card screenshot",
+ "summary": "**Staged, not published.** It sits on top of Research Partner, which you held to January today. Say \"publish\" here or in chat when you want it live: In Review tag off, library entry on (Governance, Leadership - the level the page already has), and a new skill in the library pack for Claude, ChatGPT, Gemini and Copilot. With Research Partner, that makes 27 published patterns and 21 library skills. The page text didn't change.\n\nScreenshots: [library card](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-21/staged-library.jpg) - [page top](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-21/staged-page-top.jpg) - [Use this pattern box](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-21/staged-use-this-pattern.jpg) - [phone](https://github.com/level5consulting/ai-success-patterns/blob/ops/records/shots-2026-12-21/staged-phone.jpg). New tonight, worth a read: [the skill](https://github.com/level5consulting/ai-success-patterns/blob/overnight-2026-12-21/starter-packs/library/claude/skills/the-staged-journey/SKILL.md).\n\n**Two things I found and didn't change:**\n1. The Notes say \"Redesign the Stream, Not the Role (coming soon)\". It's in the library now. I'd drop \"(coming soon)\".\n2. The pattern's record marks the PwC 2025 survey figures (54%, 14%, 92%, 58%) as \"secondary, not verified\", and no later check is on file. I can't open web pages at night, so a check would be a 4 PM item in January.\n\n**Image prompt (photo-realistic):**\nPhoto-realistic image, 16:9, warm natural-light office. A Black man in his mid-50s, a department head in a business-casual sweater, sits at a light wood table with two colleagues. On his left, a younger man in his late 20s sits back with his arms loosely folded, his closed laptop pushed slightly away, looking unsure. On his right, a woman in her 40s leans forward and turns her open laptop toward him, pointing at something on the screen, clearly excited. The department head is listening to both, a pen and a notepad in front of him, calm and attentive. A green plant, a brass desk lamp, warm off-white walls, soft window light from the left, soft shadows. No logos, no brand names, no readable text.\n\n**Packs:** no swap card. Nothing changed on main this week, so the HubSpot files are still current.",
+ "questions": [
+  {
+   "id": "pub",
+   "text": "Library move",
+   "choices": [
+    "Publish",
+    "Hold to January with Research Partner",
+    "Hold - see note"
+   ]
+  },
+  {
+   "id": "soon",
+   "text": "Drop \"(coming soon)\" after Redesign the Stream, Not the Role",
+   "choices": [
+    "Drop it",
+    "Leave it",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "pwc",
+   "text": "PwC figures",
+   "choices": [
+    "Check them at 4 PM in January",
+    "They're fine as is",
+    "Change - see note"
+   ]
+  },
+  {
+   "id": "img",
+   "text": "Image - upload yours here (your upload is your approval)",
+   "choices": [
+    "Use my upload",
+    "Change the prompt - see note",
+    "Later"
+   ],
+   "upload": true
+  },
+  {
+   "id": "when",
+   "text": "When?",
+   "choices": [
+    "Do now",
+    "Tonight",
+    "Later"
+   ],
+   "detail": "Later: say when in the note."
+  }
+ ],
+ "night": "Monday, December 21",
+ "status": "open"
+}

@@ -165,10 +165,10 @@
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Two open questions on Monday's card",
+  "nextStep": "Skipped Mon; same two questions on Tuesday's card",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-20-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-21-story"
  },
  {
   "id": "P106",
@@ -187,7 +187,7 @@
   "plan": "Backlog grooming - rank and park",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Back on Monday's form at your word: rank and park the 18 undated items; check the archive calls",
+  "nextStep": "Ranking not today; archive calls delayed to January (Greg, Dec 21)",
   "due": "2026-12-21",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-20-backlog"
@@ -210,8 +210,8 @@
   "plan": "New pattern: AIs Need Correction Too",
   "horizon": "This week",
   "status": "Planned",
-  "nextStep": "LLM interview Mon Dec 21 in chat, then a team",
-  "due": "2026-12-21",
+  "nextStep": "LLM interview moved to Mon Jan 4 (Greg, Dec 21)",
+  "due": "2027-01-04",
   "owner": "Greg",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/BACKLOG.md"
  },
@@ -221,10 +221,10 @@
   "plan": "Library moves week of Dec 21: Research Partner, The Staged Journey",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Research Partner staged - Publish / Hold and image on Monday's form. The Staged Journey staged Mon night",
-  "due": "2026-12-22",
+  "nextStep": "Both staged (Research Partner b9c9ff2, The Staged Journey 3dbae36). Research Partner on hold to January (Greg, Dec 21); The Staged Journey Publish / Hold on the form",
+  "due": "2027-01-04",
   "owner": "Claude",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-20-research"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-21-staged"
  },
  {
   "id": "P130",

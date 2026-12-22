@@ -703,7 +703,8 @@ Done: Greg's answers and review time (9:47-11:41 AM CT, 15 items, 71 answers, no
 ## Sunday, December 20 - DONE (records/overnight-2026-12-20.md on ops; started 11:21 PM, no web)
 Done: Greg's answers (answered Sun Dec 20, 1:30-1:37 PM CT, 11 items, 37 answers, nothing open - most were applied in chat that afternoon, not redone); Research Partner, Not All-Knowing Oracle library move staged (b9c9ff2 on overnight-2026-12-20, records/research-partner-library-move-2026-12-20.md); agent feedback in the registry; Plans in Motion weekly cleanup (17 Done cards archived); weekly record for the week of Dec 14 finalized; pack check - main matches the last swapped builds. Form items 2026-12-20-research, -backlog, -learning, -story (orders 2026122011-14). Nothing published.
 
-## Monday, December 21
+## Monday, December 21 - DONE (records/overnight-2026-12-21.md on ops; started 11:21 PM, no web)
+Done: Greg's answers (answered Mon Dec 21, 3:01-3:10 PM CT, 10 items, 35 answers, nothing open - all applied in chat that afternoon, not redone); **The Staged Journey library move staged (3dbae36 on overnight-2026-12-21**, on top of Research Partner b9c9ff2; records/staged-journey-library-move-2026-12-21.md); AIs Need Correction Too draft 1 NOT written - the interview moved to Mon Jan 4 (Greg), no interview record; story card. Form items 2026-12-21-staged, -story (orders 2026122111-12). Nothing published.
 - **From Sunday night (read Greg's answers on 2026-12-20-* first):**
   - research - publish only on "publish" (in chat): cherry-pick b9c9ff2, add his uploaded image (og:image + figure, patterns/images/19-research-partner-not-oracle.jpg, as Judge the Outcome 5c9868f), apply his answer on the "Every statistic on this site was checked at its source" line. Then mark 19 Published. If it published in chat, branch tonight from main.
   - backlog - put his pasted ranking (order + parked) into the Open items table at the top of BACKLOG.md: ranked items get a "next" order, parked ones say "parked (Dec 21)". Rule: no item without a date or "parked". "Bring some back" = move the named sections back from BACKLOG-ARCHIVE.md (never delete either file's lines). Save the ranking word for word in records/backlog-ranking-2026-12-21.md.
@@ -717,9 +718,10 @@ Done: Greg's answers (answered Sun Dec 20, 1:30-1:37 PM CT, 11 items, 37 answers
 3. Story-bank card. (No learning card tonight - Monday's went out Sunday night; the next is Wednesday's, written Tuesday night.)
 
 ## Tuesday, December 22 - last run before the holiday
-0. Greg's answers; apply; review time. The Staged Journey publishes on "publish" (in chat).
-1. Team review of AIs Need Correction Too draft 1 - ONLY with the team he confirmed (load Assemble the Team). Otherwise carry it to the next run.
-2. **Weekly HubSpot pack card** - rebuild the library pack (Research Partner and The Staged Journey join it on their moves - 21 skills); which of the 8 zips to replace; nothing changed = say so. The swap is Greg's call (Thu Dec 24 is a no-run day).
+- **From Monday night (read Greg's answers on 2026-12-21-* first):** staged - publish only on "publish" (in chat). Research Partner is on HOLD to January (Greg, Dec 21), so "Hold to January" = carry both staged moves (b9c9ff2, 3dbae36) to the week of Jan 4 plan. Publishing The Staged Journey alone = cherry-pick 3dbae36, rerun build_menu.py on main, and set the pack counts back to 20 skills / "twenty" (see the move record). soon - "Drop it" = remove "(coming soon)" on the overnight-2026-12-21 branch. pwc - "Check" = a [4 PM] item in the week of Jan 4. story - an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
+0. Greg's answers; apply; review time.
+1. ~~Team review of AIs Need Correction Too draft 1~~ - no draft: the interview moved to Mon Jan 4 (Greg, Dec 21). Put it in the week of Jan 4 plan.
+2. **Weekly HubSpot pack card** - main has not changed this week (both library moves are held), so the HubSpot files are still current - say so on the card unless something publishes Tuesday. The swap is Greg's call (Thu Dec 24 is a no-run day).
 3. **Week of Dec 28 plan and sections** - Greg, Dec 20: nights run **Sun-Tue only** (Sun Dec 27, Mon Dec 28, Tue Dec 29); no runs Wed Dec 30 or Thu Dec 31. Library: Iterate to the Destination (stage Sun), AI as Amplifier, Not Foundation (stage Mon). No Fable Friday Jan 1; Trust the Detour is Fri Jan 8, clean copy in the week of Jan 4. Ask on Wednesday's form about a theme, Taco Dec 29 and Thirsty Dec 31 - don't assume either way. Marketing stays paused until Jan 4.
 4. Learning card for Wed Dec 23. Agent feedback card is NOT due (weekly on Thursdays - next one the next Thursday that runs). Story-bank card.
 

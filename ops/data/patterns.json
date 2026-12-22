@@ -295,9 +295,9 @@
   "level": "Leadership",
   "redTeam": "Overnight Oct 20; Greg calls applied Oct 21",
   "record": "Yes",
-  "nextStep": "Library move staged Mon Dec 21 night",
+  "nextStep": "Library move staged Mon Dec 21 night (3dbae36 on overnight-2026-12-21, on top of Research Partner) - Publish / Hold and image on the form; expected to wait for January",
   "queue": "1",
-  "useThisPattern": "Yes"
+  "useThisPattern": "Skill staged for the library pack"
  },
  {
   "id": "CS-13",
@@ -391,7 +391,7 @@
   "level": "Practice",
   "redTeam": "Oct 25 - 9 findings, all accepted and applied Oct 26",
   "record": "Yes",
-  "nextStep": "Library move staged Sun Dec 20 night (b9c9ff2 on overnight-2026-12-20) - Publish / Hold and image on Monday's form",
+  "nextStep": "Library move staged (b9c9ff2) - HOLD: Greg, Dec 21: no publish until Jan; line kept; image later",
   "queue": "",
   "useThisPattern": "Skill staged for the library pack"
  },
