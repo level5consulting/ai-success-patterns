@@ -10,3 +10,4 @@ NOT on the backlog yet - Greg: "No I want to groom this more before we add to th
 - On AI freeing time / helping prep (Claude asked if that crosses the line): "No this is an interesting thought I have been having. What if the AI suggested things for people whenever it saved time? This entire thread could be one of the things it suggested. Something like you saved 30 minutes here are the items from you backlog file"
 - What goes on the list: "Both things should be there. Maybe segregated here are the top 5 from your backlog and here are 5 suggestions from your delopment plan and 5 suggestions tied to company strategy."
 - Who decides: "The person for their plan and their manager for the org items"
+- Manager rhythm: "I envision every manager having a weekly groom your team's strategic backlog"
