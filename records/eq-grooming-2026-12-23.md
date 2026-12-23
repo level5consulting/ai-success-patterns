@@ -1,0 +1,8 @@
+# Success patterns + EQ - grooming notes (Greg, Dec 23, 2026, in chat)
+NOT on the backlog yet - Greg: "No I want to groom this more before we add to the backlog". Greg's words verbatim.
+
+- Spark: "I saw it as a person being celebrated for their accomplishments as an EQ coach and thought AI needs this"
+- What missing EQ looks like in a rollout: "Showing understanding of the amount of change, reinforcement of this will replace no one, being there to listen to people's concerns. These all have to be a person, never give it to AI."
+- On giving the AI EQ: "For the AI I don't know if giving it EQ is wise"
+- The worry: "The worry is some people will think that gives them license to ignore their responsibilities for showing EQ"
+- Related (Claude's notes, not Greg's): AI Friction (where AI should not be used by default); Greg's lines "sometimes don't use AI is the answer", "feel useful", lens of human needs.
