@@ -12,3 +12,4 @@ NOT on the backlog yet - Greg: "No I want to groom this more before we add to th
 - Who decides: "The person for their plan and their manager for the org items"
 - Manager rhythm: "I envision every manager having a weekly groom your team's strategic backlog"
 - What goes in: "All of the above. They should be adding to the team strategy backlog continuously and grooming on a schedule" (projects, goals, problems to solve)
+- The vision: "Now imagine an enterprise where this flows from top to bottom. That is an AI enablement that would provide immense value"
