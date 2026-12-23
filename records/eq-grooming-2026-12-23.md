@@ -8,3 +8,4 @@ NOT on the backlog yet - Greg: "No I want to groom this more before we add to th
 - Related (Claude's notes, not Greg's): AI Friction (where AI should not be used by default); Greg's lines "sometimes don't use AI is the answer", "feel useful", lens of human needs.
 - A leader who did it well: "They did 1:1 with people who needed it. They did group meetings when needed. They shut up when they needed to listen."
 - On AI freeing time / helping prep (Claude asked if that crosses the line): "No this is an interesting thought I have been having. What if the AI suggested things for people whenever it saved time? This entire thread could be one of the things it suggested. Something like you saved 30 minutes here are the items from you backlog file"
+- What goes on the list: "Both things should be there. Maybe segregated here are the top 5 from your backlog and here are 5 suggestions from your delopment plan and 5 suggestions tied to company strategy."
