@@ -7,3 +7,4 @@ NOT on the backlog yet - Greg: "No I want to groom this more before we add to th
 - The worry: "The worry is some people will think that gives them license to ignore their responsibilities for showing EQ"
 - Related (Claude's notes, not Greg's): AI Friction (where AI should not be used by default); Greg's lines "sometimes don't use AI is the answer", "feel useful", lens of human needs.
 - A leader who did it well: "They did 1:1 with people who needed it. They did group meetings when needed. They shut up when they needed to listen."
+- On AI freeing time / helping prep (Claude asked if that crosses the line): "No this is an interesting thought I have been having. What if the AI suggested things for people whenever it saved time? This entire thread could be one of the things it suggested. Something like you saved 30 minutes here are the items from you backlog file"
