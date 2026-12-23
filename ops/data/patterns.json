@@ -295,7 +295,7 @@
   "level": "Leadership",
   "redTeam": "Overnight Oct 20; Greg calls applied Oct 21",
   "record": "Yes",
-  "nextStep": "Library move staged Mon Dec 21 night (3dbae36 on overnight-2026-12-21, on top of Research Partner) - Publish / Hold and image on the form; expected to wait for January",
+  "nextStep": "Library move staged (3dbae36 on overnight-2026-12-21, on top of Research Partner) - held to January with Research Partner; Publish / Hold card still open",
   "queue": "1",
   "useThisPattern": "Skill staged for the library pack"
  },
@@ -547,7 +547,7 @@
   "level": "",
   "redTeam": "",
   "record": "BACKLOG.md (Dec 17)",
-  "nextStep": "LLM interview Mon Dec 21 in chat, then Assemble the Team",
+  "nextStep": "LLM interview Mon Jan 4 in chat (Greg, Dec 21), then draft 1 and Assemble the Team",
   "queue": "Next",
   "useThisPattern": ""
  }

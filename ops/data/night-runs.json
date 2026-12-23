@@ -969,11 +969,58 @@
   "night": "2026-12-22",
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
-  "item": "Tuesday run (last before the holiday): team review if confirmed; pack card; week of Dec 28 plan",
+  "item": "Tuesday run (last before the holiday): week of Dec 28 plan and sections; week of Jan 4 carry-overs; pack card; learning and story cards",
+  "status": "Done",
+  "output": "ops: records/week-plan-2026-12-28.md, NIGHTLY sections Sun Dec 27-Tue Dec 29 and week of Jan 4, run record, trackers. 4 form items (orders 2026122211-14). No publishes, nothing staged, no web.",
+  "needsDecision": "Form: week of Dec 28 (theme, Taco Dec 29, Thirsty Dec 31, library staging); packs (no swap); learning; story. Monday's Staged Journey card still open",
+  "notes": "Started 11:21 PM, about 30 minutes, no stall. No answers to apply - no review Tue Dec 22.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+ },
+ {
+  "id": "mr-2026-12-22",
+  "night": "2026-12-22",
+  "time": "",
+  "workstream": "Morning review",
+  "item": "No review Tue Dec 22 - Monday's 2 cards still open",
+  "status": "MorningReview",
+  "output": "",
+  "needsDecision": "",
+  "notes": ""
+ },
+ {
+  "id": "r74",
+  "night": "2026-12-27",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Sunday run: answers, cleanup, weekly record, Iterate to the Destination staged if Greg says keep staging",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",
-  "notes": "No runs Wed Dec 23 or Thu Dec 24",
+  "notes": "",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+ },
+ {
+  "id": "r75",
+  "night": "2026-12-28",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Monday run: answers, AI as Amplifier staged if Greg says so, Taco card only if he wants a post",
+  "status": "Scheduled",
+  "output": "",
+  "needsDecision": "",
+  "notes": "",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+ },
+ {
+  "id": "r76",
+  "night": "2026-12-29",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Tuesday run (last of 2026): answers, pack check, Thirsty card only if wanted, week of Jan 4 plan",
+  "status": "Scheduled",
+  "output": "",
+  "needsDecision": "",
+  "notes": "No runs Wed Dec 30 or Thu Dec 31",
   "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
  }
 ]

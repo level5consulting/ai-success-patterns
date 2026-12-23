@@ -270,5 +270,14 @@
   "questions": 35,
   "open": 0,
   "notes": "Form timestamps (first last-save 21:01 UTC, submitted 21:10 UTC). savedAt holds only each item's last save, so the real start may be earlier. Items 2026-12-20-*: research Hold - no publish until Jan, line kept, image later; backlog - ranking not today, archive calls delayed to January; learning not today; story skipped; 6 marketing helper items. All applied in chat Monday afternoon."
+ },
+ {
+  "date": "2026-12-22",
+  "started": "",
+  "finished": "",
+  "items": 0,
+  "questions": 0,
+  "open": 2,
+  "notes": "No review Tuesday. Items 2026-12-21-staged and -story still open (plus marketing helper items)."
  }
 ]

@@ -77,10 +77,10 @@
   "plan": "AI learning - Claude, Copilot, ChatGPT",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "Applied AI Foundations part 2, first 15 minutes - Monday's card",
+  "nextStep": "Applied AI Foundations part 2, first 15 minutes - Wednesday's card (Dec 23); next card Mon Dec 28",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-20-learning"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-learning"
  },
  {
   "id": "P36",
@@ -165,10 +165,10 @@
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Skipped Mon; same two questions on Tuesday's card",
+  "nextStep": "Same two questions on Monday's and Tuesday's cards - answer on either",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-21-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-story"
  },
  {
   "id": "P106",
@@ -221,7 +221,7 @@
   "plan": "Library moves week of Dec 21: Research Partner, The Staged Journey",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Both staged (Research Partner b9c9ff2, The Staged Journey 3dbae36). Research Partner on hold to January (Greg, Dec 21); The Staged Journey Publish / Hold on the form",
+  "nextStep": "Both staged (b9c9ff2, 3dbae36), held to January. The Staged Journey card (Publish / Hold, coming soon, PwC, image) still open",
   "due": "2027-01-04",
   "owner": "Claude",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-21-staged"
@@ -237,5 +237,28 @@
   "owner": "Greg",
   "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY",
   "doneDate": "2026-12-20"
+ },
+ {
+  "id": "P131",
+  "workstream": "Ops",
+  "plan": "Week of Dec 28 plan (Sun-Tue runs)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Your calls on the card: theme, Taco Dec 29, Thirsty Dec 31, keep staging library moves; then Go",
+  "due": "2026-12-27",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-weekplan"
+ },
+ {
+  "id": "P132",
+  "workstream": "Packs",
+  "plan": "Weekly HubSpot pack check",
+  "horizon": "This week",
+  "status": "Done",
+  "nextStep": "Nothing changed on main - all 8 zips current, no swap",
+  "due": "2026-12-24",
+  "owner": "Claude",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-packs",
+  "doneDate": "2026-12-22"
  }
 ]

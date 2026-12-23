@@ -717,13 +717,46 @@ Done: Greg's answers (answered Mon Dec 21, 3:01-3:10 PM CT, 10 items, 35 answers
 2. **Stage library move: The Staged Journey** (same steps as Sunday's; on top of an unpublished Research Partner branch if it hasn't published, so the menus carry both). Publish / Hold card.
 3. Story-bank card. (No learning card tonight - Monday's went out Sunday night; the next is Wednesday's, written Tuesday night.)
 
-## Tuesday, December 22 - last run before the holiday
+## Tuesday, December 22 - last run before the holiday - DONE (records/overnight-2026-12-22.md on ops; started 11:21 PM, no web)
+Done: Greg's answers - none to apply (Monday's cards 2026-12-21-staged and -story still open; no review Tue Dec 22); week of Dec 28 plan (records/week-plan-2026-12-28.md) and the sections below; week of Jan 4 carry-overs; pack card (main unchanged, no swap); learning card for Wed Dec 23; story card. Form items 2026-12-22-weekplan, -packs, -learning, -story (orders 2026122211-14). Nothing published, nothing staged.
 - **From Monday night (read Greg's answers on 2026-12-21-* first):** staged - publish only on "publish" (in chat). Research Partner is on HOLD to January (Greg, Dec 21), so "Hold to January" = carry both staged moves (b9c9ff2, 3dbae36) to the week of Jan 4 plan. Publishing The Staged Journey alone = cherry-pick 3dbae36, rerun build_menu.py on main, and set the pack counts back to 20 skills / "twenty" (see the move record). soon - "Drop it" = remove "(coming soon)" on the overnight-2026-12-21 branch. pwc - "Check" = a [4 PM] item in the week of Jan 4. story - an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
 0. Greg's answers; apply; review time.
 1. ~~Team review of AIs Need Correction Too draft 1~~ - no draft: the interview moved to Mon Jan 4 (Greg, Dec 21). Put it in the week of Jan 4 plan.
 2. **Weekly HubSpot pack card** - main has not changed this week (both library moves are held), so the HubSpot files are still current - say so on the card unless something publishes Tuesday. The swap is Greg's call (Thu Dec 24 is a no-run day).
 3. **Week of Dec 28 plan and sections** - Greg, Dec 20: nights run **Sun-Tue only** (Sun Dec 27, Mon Dec 28, Tue Dec 29); no runs Wed Dec 30 or Thu Dec 31. Library: Iterate to the Destination (stage Sun), AI as Amplifier, Not Foundation (stage Mon). No Fable Friday Jan 1; Trust the Detour is Fri Jan 8, clean copy in the week of Jan 4. Ask on Wednesday's form about a theme, Taco Dec 29 and Thirsty Dec 31 - don't assume either way. Marketing stays paused until Jan 4.
 4. Learning card for Wed Dec 23. Agent feedback card is NOT due (weekly on Thursdays - next one the next Thursday that runs). Story-bank card.
+
+## Week of Dec 28 - Sun Dec 27, Mon Dec 28, Tue Dec 29 only (Greg, Dec 20) - plan records/week-plan-2026-12-28.md (Greg confirms on 2026-12-22-weekplan)
+No runs Wed Dec 30 or Thu Dec 31. No Fable Friday Jan 1. Marketing paused until Jan 4. Theme, Taco Dec 29, Thirsty Dec 31 and library staging are Greg's answers on 2026-12-22-weekplan - if he hasn't answered by Sunday night, do NOT stage, draft or plan posts; carry the card's questions forward and say so.
+
+## Sunday, December 27
+- **Read Greg's answers first:** 2026-12-22-weekplan, -packs, -learning, -story, and Monday's still-open 2026-12-21-staged and -story. Apply only what he accepted. staged: "Publish" = in chat only; "Hold to January" = already the plan (see the week of Jan 4); "Drop it" = remove "(coming soon)" on overnight-2026-12-21; pwc "Check" = [4 PM] item in the week of Jan 4. story: an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
+0. Greg's answers; apply; review time (the last review was Mon Dec 21 - log any day with none as no review).
+1. Plans in Motion weekly cleanup (Done cards with doneDate before Mon Dec 28 to plans-archive.json); weekly record - finalize the week of Dec 21.
+2. **Stage library move: Iterate to the Destination** - only if Greg chose "Stage both as planned". On top of overnight-2026-12-21 (3dbae36) so the menus carry all three. Publish / Hold card with a photo-realistic image prompt (records/image-style.md first) and the upload button.
+3. Learning card for Mon Dec 28 (Applied AI Foundations part 2 - from where his note says he stopped, or the same start). Story card.
+
+## Monday, December 28
+0. Greg's answers; apply; review time.
+1. **Stage library move: AI as Amplifier, Not Foundation** - same condition as Sunday; on top of Sunday's branch.
+2. Taco 'bout AI Tuesday Dec 29 card - only if Greg said yes on 2026-12-22-weekplan (his topic from the note; POSTING FORMAT; image card with upload). Otherwise nothing.
+3. Story card. (No learning card - Wednesday's is written Tuesday.)
+
+## Tuesday, December 29 - last run of 2026
+0. Greg's answers; apply; review time.
+1. Pack check - main against the last swapped builds (starter Dec 9, library Dec 17). Unchanged = say so on a card; the swap is Greg's call (Thursday is a no-run day).
+2. Thirsty Thursday Dec 31 card - only if Greg said yes (his bourbon and words; [GREG] spots, never invented tasting notes; image card with upload).
+3. **Week of Jan 4 plan** (records/week-plan-2027-01-04.md) - first full week back; Sun-Thu runs unless Greg says otherwise. Start from the "Week of Jan 4" carry-over list below. Ask about the theme on the card.
+4. Learning card for Wed Dec 30. Story card. Agent feedback card is due on the first Thursday that runs (Thu Jan 7).
+
+## Week of Jan 4 - carried over (written Tue Dec 22 night; Tuesday Dec 29 night turns this into the plan)
+- **Library moves held to January (Greg, Dec 21):** Research Partner (b9c9ff2) and The Staged Journey (3dbae36) publish on "publish" only. Then Iterate to the Destination and AI as Amplifier if staged in the week of Dec 28. Images: Greg's uploads (his upload = approval).
+- **The Staged Journey:** "(coming soon)" after Redesign the Stream and the PwC figures - per Greg's answers on 2026-12-21-staged. A PwC check is a [4 PM] web item.
+- **Mon Jan 4 - AIs Need Correction Too LLM interview in chat** (Greg, Dec 21). Then draft 1 only from the interview record (his words exact), propose the team on the form (3-5 named personas, adversarial voice, "who carries this?" seat, directors and above, never PMO), team review only after he confirms (moved here from Tue Dec 22).
+- **Backlog:** ranking (page https://claude.ai/artifact/U2P3JtuUaErJpWuo9v9aLB) and the archive calls - "delay until January" (Greg, Dec 21). Put both on a January card; Greg names the day.
+- **Fable Friday Jan 8 - Trust the Detour:** clean copy (word for word from the kept version) + storybook image card (fable exception in records/image-style.md) during the week.
+- **Marketing helper restarts Jan 4** (its own runs; not the night run's).
+- Board bio and board questions draft 3 - still Greg's call, in chat.
 
 ## Friday, December 11
 - **Done in chat Fri (Greg's Dec 10 form):** HubSpot hk1 (Finn cleared then set to Lead - Other blocked the move), hk3 (Duncan/Kohnke-Manke/O'Neil send tasks + deal next steps moved to Mon Dec 14 - Greg: "Monday"), hk4 (Nick Kroll task closed - Greg wrote him), hk5 (CNG company note); hk2 left as is. Pack swap MOVED to Mon Dec 14 in chat (form emails fine). Fable Friday clean copy + image given in chat (card had gone to Sent). Next week: theme meeting optimization; Taco Dec 15 = The meeting facilitator (Give the Meeting a Facilitator); board bio + five board questions interview Tue Dec 15 afternoon; Christmas week runs Sun-Tue only. Fourth focus company for Sunday: Charter Manufacturing. Intelligence Layer: build the In Review page tonight (item 9 = Ghost in the Workflow).
