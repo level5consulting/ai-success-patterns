@@ -11,3 +11,4 @@ NOT on the backlog yet - Greg: "No I want to groom this more before we add to th
 - What goes on the list: "Both things should be there. Maybe segregated here are the top 5 from your backlog and here are 5 suggestions from your delopment plan and 5 suggestions tied to company strategy."
 - Who decides: "The person for their plan and their manager for the org items"
 - Manager rhythm: "I envision every manager having a weekly groom your team's strategic backlog"
+- What goes in: "All of the above. They should be adding to the team strategy backlog continuously and grooming on a schedule" (projects, goals, problems to solve)
