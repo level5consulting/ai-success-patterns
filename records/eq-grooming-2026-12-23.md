@@ -14,3 +14,4 @@ NOT on the backlog yet - Greg: "No I want to groom this more before we add to th
 - What goes in: "All of the above. They should be adding to the team strategy backlog continuously and grooming on a schedule" (projects, goals, problems to solve)
 - The vision: "Now imagine an enterprise where this flows from top to bottom. That is an AI enablement that would provide immense value"
 - Where it breaks first: "At the top. They won't use the laptop interface it will have to be easy for them"
+- How executives give input that sticks: "On their phone, through their executive assistant, or in strategy sessions"
