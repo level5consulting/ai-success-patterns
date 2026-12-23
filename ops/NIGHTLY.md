@@ -819,3 +819,10 @@ Greg's answers on the 2026-12-17-* items read and applied:
 - **Learning:** not today. Next card Wed, same start (Applied AI Foundations part 2).
 - **Stories:** skip.
 - **"AIs Need Correction Too" interview MOVED to January (Greg, Dec 21: "no wait until January").** Not run Mon Dec 21. **New date: Mon Jan 4 (Greg, Dec 21: "yes").** Update the BACKLOG.md item to Mon Jan 4.
+
+## Wednesday, December 23 - done in chat (morning) - don't redo
+- HubSpot hm1, hl3 done; bench candidates added - details in the private repo (marketing-helper/nightly/2026-12-16.md).
+- **The Staged Journey: HOLD to January with Research Partner.** Drop "(coming soon)" after Redesign the Stream, Not the Role on its staged branch. PwC figures: check at a 4 PM session in January. Image later.
+- **Week of Dec 28:** Go - nights Sun-Tue only; no theme; no Taco post Dec 29; no Thirsty Thursday Dec 31; **hold library staging to January.**
+- **Holiday runs:** quiet as planned. Greg: "Send me an email if you need anything. I will do my best to answer". Email only for something that truly needs him.
+- Learning: not today. Stories: skip. Packs: nothing to swap.
