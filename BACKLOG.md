@@ -186,3 +186,9 @@ Thinking captured for upcoming patterns, so the reasoning survives until each on
 ## Fable: the car at the end of the driveway (Greg, Nov 25, 2026 - carried from "AI without organizational change" on Dec 17)
 - **Date / parked:** not set - Dec 18 ranking card (no fables until Fri Jan 8; Trust the Detour is that one)
 - Greg's decision 3 (Nov 25): a Fable Friday about the person who buys a car and keeps riding to the end of the driveway. Greg picks the date. Greg's words: BACKLOG-ARCHIVE.md, "Idea: AI without organizational change".
+
+## New idea: AI Success Patterns + EQ (Greg, Dec 23, 2026)
+- 2026-12-28 - DATE: **Mon Jan 11** - LLM interview in chat, then Assemble the Team (Greg: "EQ Jan 11"). Grooming notes, Greg's words: records/eq-grooming-2026-12-23.md. Shape: EQ in an AI rollout is a person's job ("never give it to AI"); when AI saves time it offers 5 from your backlog, 5 from your development plan (person decides), 5 tied to company strategy (manager decides); managers groom a team strategy backlog weekly; flows top to bottom; breaks first at the top - executives via phone, their executive assistant, or strategy sessions.
+
+## New idea: Who can tell you you're wrong? (Greg, Dec 28, 2026)
+- 2026-12-28 - DATE: **Wed Jan 13** - dig deeper in chat (Greg: "dig deeper on this Wed Jan 13"). Spark: a LinkedIn post on leaders getting too little correction (source in the private repo). Greg: "Use the LLM to tell you when youa re wrong. It mayu just be an application of a current pattern LLM Interview perhaps". Open: new use of an existing pattern (Test Adversarially, Assemble the Team, Own the Thinking) or its own pattern; possible pair with AIs Need Correction Too.
