@@ -830,3 +830,6 @@ Greg's answers on the 2026-12-17-* items read and applied:
 - **Week of Dec 28:** Go - nights Sun-Tue only; no theme; no Taco post Dec 29; no Thirsty Thursday Dec 31; **hold library staging to January.**
 - **Holiday runs:** quiet as planned. Greg: "Send me an email if you need anything. I will do my best to answer". Email only for something that truly needs him.
 - Learning: not today. Stories: skip. Packs: nothing to swap.
+
+## Monday, December 28 - done in chat
+- Learning: Not today (4th skip in a row since Dec 18). Stories: skip. Backlog adds today: EQ Mon Jan 11, Who can tell you you're wrong Wed Jan 13, hosting follow-up interview Wed Jan 6.
