@@ -279,5 +279,41 @@
   "questions": 0,
   "open": 2,
   "notes": "No review Tuesday. Items 2026-12-21-staged and -story still open (plus marketing helper items)."
+ },
+ {
+  "date": "2026-12-23",
+  "started": "8:44 AM CT",
+  "finished": "8:46 AM CT",
+  "items": 9,
+  "questions": 27,
+  "open": 0,
+  "notes": "Form timestamps (first last-save 14:44 UTC, submitted 14:46 UTC). Answered Wednesday morning: items 2026-12-21-* and 2026-12-22-*. Week of Dec 28 Go - no theme, no posts, library staging held to January; Staged Journey held, coming soon dropped, PwC check in January; packs got it; learning not today; stories skipped; 3 marketing helper items. Applied in chat that morning."
+ },
+ {
+  "date": "2026-12-24",
+  "started": "",
+  "finished": "",
+  "items": 0,
+  "questions": 0,
+  "open": 0,
+  "notes": "No review (holiday, no runs)."
+ },
+ {
+  "date": "2026-12-25",
+  "started": "",
+  "finished": "",
+  "items": 0,
+  "questions": 0,
+  "open": 0,
+  "notes": "No review (holiday, no runs)."
+ },
+ {
+  "date": "2026-12-26",
+  "started": "",
+  "finished": "",
+  "items": 0,
+  "questions": 0,
+  "open": 0,
+  "notes": "No review (holiday, no runs)."
  }
 ]

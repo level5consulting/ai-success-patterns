@@ -729,7 +729,8 @@ Done: Greg's answers - none to apply (Monday's cards 2026-12-21-staged and -stor
 ## Week of Dec 28 - Sun Dec 27, Mon Dec 28, Tue Dec 29 only (Greg, Dec 20) - plan records/week-plan-2026-12-28.md (Greg confirms on 2026-12-22-weekplan)
 No runs Wed Dec 30 or Thu Dec 31. No Fable Friday Jan 1. Marketing paused until Jan 4. Theme, Taco Dec 29, Thirsty Dec 31 and library staging are Greg's answers on 2026-12-22-weekplan - if he hasn't answered by Sunday night, do NOT stage, draft or plan posts; carry the card's questions forward and say so.
 
-## Sunday, December 27
+## Sunday, December 27 - DONE (records/overnight-2026-12-27.md on ops; started 11:21 PM, no web)
+Done: Greg's answers (answered Wed Dec 23, 8:44-8:46 AM CT, 9 items, 27 answers, nothing open - all applied in chat Dec 23, not redone; Dec 24-26 logged as no review); The Staged Journey "(coming soon)" dropped (756bc55 on overnight-2026-12-27, on top of 3dbae36 - held to January); Plans in Motion weekly cleanup (P127, P130, P132 archived; P131 Done); weekly record - week of Dec 21 finalized, week of Dec 28 started; learning card for Mon Dec 28; story card. Library staging NOT done - Greg held it to January (Dec 23). Form items 2026-12-27-learning, -story (orders 2026122711-12). Nothing published.
 - **Read Greg's answers first:** 2026-12-22-weekplan, -packs, -learning, -story, and Monday's still-open 2026-12-21-staged and -story. Apply only what he accepted. staged: "Publish" = in chat only; "Hold to January" = already the plan (see the week of Jan 4); "Drop it" = remove "(coming soon)" on overnight-2026-12-21; pwc "Check" = [4 PM] item in the week of Jan 4. story: an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
 0. Greg's answers; apply; review time (the last review was Mon Dec 21 - log any day with none as no review).
 1. Plans in Motion weekly cleanup (Done cards with doneDate before Mon Dec 28 to plans-archive.json); weekly record - finalize the week of Dec 21.
@@ -737,21 +738,24 @@ No runs Wed Dec 30 or Thu Dec 31. No Fable Friday Jan 1. Marketing paused until 
 3. Learning card for Mon Dec 28 (Applied AI Foundations part 2 - from where his note says he stopped, or the same start). Story card.
 
 ## Monday, December 28
+- **Greg, Dec 23 (2026-12-22-weekplan): Go - no theme, no Taco post Dec 29, no Thirsty Dec 31, hold library staging to January.** So no staging and no Taco card tonight. Quiet holiday run; email only for something that truly needs him.
+- Read Greg's answers on 2026-12-27-learning and -story first. learning: Done = next card starts where his note says; Not today = same start. story: an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
 0. Greg's answers; apply; review time.
-1. **Stage library move: AI as Amplifier, Not Foundation** - same condition as Sunday; on top of Sunday's branch.
-2. Taco 'bout AI Tuesday Dec 29 card - only if Greg said yes on 2026-12-22-weekplan (his topic from the note; POSTING FORMAT; image card with upload). Otherwise nothing.
+1. ~~Stage library move: AI as Amplifier~~ - held to January (Greg, Dec 23).
+2. ~~Taco Dec 29 card~~ - no post (Greg, Dec 23).
 3. Story card. (No learning card - Wednesday's is written Tuesday.)
 
 ## Tuesday, December 29 - last run of 2026
 0. Greg's answers; apply; review time.
 1. Pack check - main against the last swapped builds (starter Dec 9, library Dec 17). Unchanged = say so on a card; the swap is Greg's call (Thursday is a no-run day).
-2. Thirsty Thursday Dec 31 card - only if Greg said yes (his bourbon and words; [GREG] spots, never invented tasting notes; image card with upload).
+2. ~~Thirsty Thursday Dec 31 card~~ - no post (Greg, Dec 23).
 3. **Week of Jan 4 plan** (records/week-plan-2027-01-04.md) - first full week back; Sun-Thu runs unless Greg says otherwise. Start from the "Week of Jan 4" carry-over list below. Ask about the theme on the card.
 4. Learning card for Wed Dec 30. Story card. Agent feedback card is due on the first Thursday that runs (Thu Jan 7).
 
 ## Week of Jan 4 - carried over (written Tue Dec 22 night; Tuesday Dec 29 night turns this into the plan)
 - **Library moves held to January (Greg, Dec 21):** Research Partner (b9c9ff2) and The Staged Journey (3dbae36) publish on "publish" only. Then Iterate to the Destination and AI as Amplifier if staged in the week of Dec 28. Images: Greg's uploads (his upload = approval).
-- **The Staged Journey:** "(coming soon)" after Redesign the Stream and the PwC figures - per Greg's answers on 2026-12-21-staged. A PwC check is a [4 PM] web item.
+- **The Staged Journey:** "(coming soon)" dropped Sun Dec 27 (756bc55 on overnight-2026-12-27, on top of b9c9ff2 + 3dbae36 - publish from this branch). PwC figures: check at a [4 PM] web session in January (Greg, Dec 23). Image later.
+- **Library staging held to January (Greg, Dec 23):** Iterate to the Destination and AI as Amplifier were NOT staged in the week of Dec 28 - stage them in January after the two held moves publish.
 - **Mon Jan 4 - AIs Need Correction Too LLM interview in chat** (Greg, Dec 21). Then draft 1 only from the interview record (his words exact), propose the team on the form (3-5 named personas, adversarial voice, "who carries this?" seat, directors and above, never PMO), team review only after he confirms (moved here from Tue Dec 22).
 - **Backlog:** ranking (page https://claude.ai/artifact/U2P3JtuUaErJpWuo9v9aLB) and the archive calls - "delay until January" (Greg, Dec 21). Put both on a January card; Greg names the day.
 - **Fable Friday Jan 8 - Trust the Detour:** clean copy (word for word from the kept version) + storybook image card (fable exception in records/image-style.md) during the week.

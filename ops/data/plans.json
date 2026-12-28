@@ -193,18 +193,6 @@
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-20-backlog"
  },
  {
-  "id": "P127",
-  "workstream": "Ops",
-  "plan": "Christmas week plan (Dec 20-25)",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Go, with changes: no theme, no Taco Dec 22, no Thirsty Dec 24; week of Dec 28 runs Sun-Tue only",
-  "due": "2026-12-18",
-  "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-21.md",
-  "doneDate": "2026-12-20"
- },
- {
   "id": "P128",
   "workstream": "Patterns",
   "plan": "New pattern: AIs Need Correction Too",
@@ -220,45 +208,33 @@
   "workstream": "Library",
   "plan": "Library moves week of Dec 21: Research Partner, The Staged Journey",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Both staged (b9c9ff2, 3dbae36), held to January. The Staged Journey card (Publish / Hold, coming soon, PwC, image) still open",
+  "status": "Planned",
+  "nextStep": "Both staged and held to January (Greg, Dec 23). \"(coming soon)\" dropped on overnight-2026-12-27 (756bc55, on top of 3dbae36). PwC check at a January 4 PM; image later",
   "due": "2027-01-04",
-  "owner": "Claude",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-21-staged"
- },
- {
-  "id": "P130",
-  "workstream": "Ops",
-  "plan": "Agent feedback and lines (weekly)",
-  "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Feedback in the registry (nightly Very, preview email Very, comment helper Somewhat, marketing helper Very); all 4 lines kept, added in chat",
-  "due": "2026-12-18",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/MjuCxQgA7Uwa6uvueWtUPY",
-  "doneDate": "2026-12-20"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/staged-journey-library-move-2026-12-21.md"
  },
  {
   "id": "P131",
   "workstream": "Ops",
   "plan": "Week of Dec 28 plan (Sun-Tue runs)",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "Your calls on the card: theme, Taco Dec 29, Thirsty Dec 31, keep staging library moves; then Go",
+  "status": "Done",
+  "nextStep": "Go (Greg, Dec 23): no theme, no Taco Dec 29, no Thirsty Dec 31, library staging held to January. Quiet runs Sun-Tue",
   "due": "2026-12-27",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-weekplan"
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2026-12-28.md",
+  "doneDate": "2026-12-27"
  },
  {
-  "id": "P132",
-  "workstream": "Packs",
-  "plan": "Weekly HubSpot pack check",
+  "id": "P133",
+  "workstream": "Learning",
+  "plan": "Learning - Applied AI Foundations part 2 (Mon Dec 28)",
   "horizon": "This week",
-  "status": "Done",
-  "nextStep": "Nothing changed on main - all 8 zips current, no swap",
-  "due": "2026-12-24",
-  "owner": "Claude",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-packs",
-  "doneDate": "2026-12-22"
+  "status": "Needs Greg",
+  "nextStep": "15 minutes, same start (Dec 23: not today)",
+  "due": "2026-12-28",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-27-learning"
  }
 ]
