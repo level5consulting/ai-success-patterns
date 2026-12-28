@@ -192,3 +192,6 @@ Thinking captured for upcoming patterns, so the reasoning survives until each on
 
 ## New idea: Who can tell you you're wrong? (Greg, Dec 28, 2026)
 - 2026-12-28 - DATE: **Wed Jan 13** - dig deeper in chat (Greg: "dig deeper on this Wed Jan 13"). Spark: a LinkedIn post on leaders getting too little correction (source in the private repo). Greg: "Use the LLM to tell you when youa re wrong. It mayu just be an application of a current pattern LLM Interview perhaps". Open: new use of an existing pattern (Test Adversarially, Assemble the Team, Own the Thinking) or its own pattern; possible pair with AIs Need Correction Too.
+
+## Hosting follow-up interview (Greg, Nov 25, 2026)
+- 2026-12-28 - DATE: **Wed Jan 6** (Greg: "No next week" / "Wednesday please"). Run Avoid AI Slop with an LLM Interview in chat: how the HubSpot form test went, whether download links and contacts worked, whether hosting needs to change. Start from records/hosting-handoff-chatgpt-interview-2026-11-25.md and records/hosting-move-netlify-2026-11-25.md; ask Greg whether to reuse the ChatGPT consultant's name and background.
