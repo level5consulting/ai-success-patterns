@@ -315,5 +315,23 @@
   "questions": 0,
   "open": 0,
   "notes": "No review (holiday, no runs)."
+ },
+ {
+  "date": "2026-12-27",
+  "started": "",
+  "finished": "",
+  "items": 0,
+  "questions": 0,
+  "open": 0,
+  "notes": "No review Sunday."
+ },
+ {
+  "date": "2026-12-28",
+  "started": "11:28 AM CT",
+  "finished": "11:29 AM CT",
+  "items": 2,
+  "questions": 3,
+  "open": 0,
+  "notes": "Form timestamps (first last-save 17:28 UTC, submitted 17:29 UTC). Items 2026-12-27-learning (Not today - 4th skip in a row since Dec 18) and -story (skipped). Also noted in chat Dec 28 with backlog adds (EQ Jan 11, Who can tell you you're wrong Jan 13, hosting follow-up interview Jan 6)."
  }
 ]

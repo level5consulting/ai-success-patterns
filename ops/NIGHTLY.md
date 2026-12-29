@@ -737,7 +737,8 @@ Done: Greg's answers (answered Wed Dec 23, 8:44-8:46 AM CT, 9 items, 27 answers,
 2. **Stage library move: Iterate to the Destination** - only if Greg chose "Stage both as planned". On top of overnight-2026-12-21 (3dbae36) so the menus carry all three. Publish / Hold card with a photo-realistic image prompt (records/image-style.md first) and the upload button.
 3. Learning card for Mon Dec 28 (Applied AI Foundations part 2 - from where his note says he stopped, or the same start). Story card.
 
-## Monday, December 28
+## Monday, December 28 - DONE (records/overnight-2026-12-28.md on ops; started 11:21 PM, no web)
+Done: learning Not today, story skipped (answered Mon 11:28-11:29 AM CT); review time; story card (order 2026122811); trackers; weekly record. No staging, no Taco card, no overnight branch. Nothing published.
 - **Greg, Dec 23 (2026-12-22-weekplan): Go - no theme, no Taco post Dec 29, no Thirsty Dec 31, hold library staging to January.** So no staging and no Taco card tonight. Quiet holiday run; email only for something that truly needs him.
 - Read Greg's answers on 2026-12-27-learning and -story first. learning: Done = next card starts where his note says; Not today = same start. story: an answer goes ONLY to customers comment-helper/story-bank.md, word for word.
 0. Greg's answers; apply; review time.
@@ -746,11 +747,11 @@ Done: Greg's answers (answered Wed Dec 23, 8:44-8:46 AM CT, 9 items, 27 answers,
 3. Story card. (No learning card - Wednesday's is written Tuesday.)
 
 ## Tuesday, December 29 - last run of 2026
-0. Greg's answers; apply; review time.
+0. Greg's answers (2026-12-28-story); apply; review time. Next form order: 2026122911+.
 1. Pack check - main against the last swapped builds (starter Dec 9, library Dec 17). Unchanged = say so on a card; the swap is Greg's call (Thursday is a no-run day).
 2. ~~Thirsty Thursday Dec 31 card~~ - no post (Greg, Dec 23).
 3. **Week of Jan 4 plan** (records/week-plan-2027-01-04.md) - first full week back; Sun-Thu runs unless Greg says otherwise. Start from the "Week of Jan 4" carry-over list below. Ask about the theme on the card.
-4. Learning card for Wed Dec 30. Story card. Agent feedback card is due on the first Thursday that runs (Thu Jan 7).
+4. Learning card for Wed Dec 30 (Applied AI Foundations part 2, same start - Mon Dec 28 was Not today, 4th skip since Dec 18). Story card. Agent feedback card is due on the first Thursday that runs (Thu Jan 7).
 
 ## Week of Jan 4 - carried over (written Tue Dec 22 night; Tuesday Dec 29 night turns this into the plan)
 - **Library moves held to January (Greg, Dec 21):** Research Partner (b9c9ff2) and The Staged Journey (3dbae36) publish on "publish" only. Then Iterate to the Destination and AI as Amplifier if staged in the week of Dec 28. Images: Greg's uploads (his upload = approval).

@@ -77,7 +77,7 @@
   "plan": "AI learning - Claude, Copilot, ChatGPT",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "Applied AI Foundations part 2, first 15 minutes - Wednesday's card (Dec 23); next card Mon Dec 28",
+  "nextStep": "Applied AI Foundations part 2, first 15 minutes - not today Mon Dec 28; next card Wed Dec 30 (written Tue night), same start",
   "due": "",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-learning"
@@ -165,10 +165,10 @@
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Same two questions on Monday's and Tuesday's cards - answer on either",
+  "nextStep": "Same two questions on Monday night's card (skipped Dec 23 and Dec 28) - answer one or none",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-28-story"
  },
  {
   "id": "P106",
@@ -229,11 +229,11 @@
  {
   "id": "P133",
   "workstream": "Learning",
-  "plan": "Learning - Applied AI Foundations part 2 (Mon Dec 28)",
+  "plan": "Learning - Applied AI Foundations part 2 (Wed Dec 30)",
   "horizon": "This week",
-  "status": "Needs Greg",
-  "nextStep": "15 minutes, same start (Dec 23: not today)",
-  "due": "2026-12-28",
+  "status": "Planned",
+  "nextStep": "Mon Dec 28: not today (4th skip in a row since Dec 18). Next card Wed Dec 30, same start - written Tue night",
+  "due": "2026-12-30",
   "owner": "Greg",
   "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-27-learning"
  }
