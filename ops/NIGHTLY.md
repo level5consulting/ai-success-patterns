@@ -876,5 +876,5 @@ Greg's answers on the 2026-12-17-* items read and applied:
 - **Held library moves (Research Partner, The Staged Journey): Greg wants them Mon Jan 4.** Have both ready with a Publish card; still go live only on Greg's word "publish" in chat. Images still needed (Greg uploads; upload = approval).
 - **Taco 'bout AI Tue Jan 5: YES - topic "Onboard don't program"** (Greg's note). Mon night drafts in the posting format, Greg's words only, opening like a story out loud; the In the chat interview may be needed for his story.
 - **Thirsty Thursday Thu Jan 7: YES - "New Years eve recap"** (Greg's note). Needs Greg's own words on what he poured NYE - ask him Mon/Tue; draft only from his words.
-- **Backlog ranking and archive calls: Not this week.** Date to confirm with Greg (backlog rule).
+- **Backlog ranking and archive calls: Mon Jan 11** (Greg, Dec 30: "yes"). Put both on that day's form.
 - Learning: not today (5th skip). Next card Mon Jan 4. Stories: skip. Packs: nothing to swap.
