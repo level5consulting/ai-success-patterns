@@ -1028,10 +1028,22 @@
   "time": "11:21 PM",
   "workstream": "AI Success Patterns",
   "item": "Tuesday run (last of 2026): answers, pack check, week of Jan 4 plan, learning and story cards. No Thirsty post (Greg, Dec 23)",
+  "status": "Done",
+  "output": "ops: week plan records/week-plan-2027-01-04.md, NIGHTLY week of Jan 4 sections, run record, trackers, review times, weekly record. 4 form items (orders 2026122911-14). No overnight branch, no publishes, no web.",
+  "needsDecision": "Form: weekplan, packs, learning, story",
+  "notes": "Started 11:21 PM, no stall. Found: no written Trust the Detour fable (outline only) - drafted Sun Jan 3. Pack check: no swap.",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+ },
+ {
+  "id": "r77",
+  "night": "2027-01-03",
+  "time": "11:21 PM",
+  "workstream": "AI Success Patterns",
+  "item": "Sunday run: answers, Plans cleanup, weekly record (finalize week of Dec 28), Trust the Detour draft 1, learning card Mon Jan 4, story card",
   "status": "Scheduled",
   "output": "",
   "needsDecision": "",
-  "notes": "No runs Wed Dec 30 or Thu Dec 31",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/ops/NIGHTLY.md"
+  "notes": "No runs Wed Dec 30 - Sat Jan 2. First full week back: Sun-Thu",
+  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/week-plan-2027-01-04.md"
  }
 ]

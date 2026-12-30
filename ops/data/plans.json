@@ -77,10 +77,10 @@
   "plan": "AI learning - Claude, Copilot, ChatGPT",
   "horizon": "This week",
   "status": "On track",
-  "nextStep": "Applied AI Foundations part 2, first 15 minutes - not today Mon Dec 28; next card Wed Dec 30 (written Tue night), same start",
+  "nextStep": "Applied AI Foundations part 2, first 15 minutes - Wednesday's card (Dec 30), same start; next card Mon Jan 4",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-22-learning"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-29-learning"
  },
  {
   "id": "P36",
@@ -165,10 +165,10 @@
   "plan": "Story bank: open questions",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Same two questions on Monday night's card (skipped Dec 23 and Dec 28) - answer one or none",
+  "nextStep": "Same two questions on Monday's and Tuesday's cards - answer on either, or none",
   "due": "",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-28-story"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-29-story"
  },
  {
   "id": "P106",
@@ -187,10 +187,10 @@
   "plan": "Backlog grooming - rank and park",
   "horizon": "This week",
   "status": "Needs Greg",
-  "nextStep": "Ranking not today; archive calls delayed to January (Greg, Dec 21)",
+  "nextStep": "Archive calls and ranking delayed to January (Greg, Dec 21) - pick the day on the week of Jan 4 card",
   "due": "2026-12-21",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-20-backlog"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-29-weekplan"
  },
  {
   "id": "P128",
@@ -209,10 +209,10 @@
   "plan": "Library moves week of Dec 21: Research Partner, The Staged Journey",
   "horizon": "This week",
   "status": "Planned",
-  "nextStep": "Both staged and held to January (Greg, Dec 23). \"(coming soon)\" dropped on overnight-2026-12-27 (756bc55, on top of 3dbae36). PwC check at a January 4 PM; image later",
+  "nextStep": "Both staged and held to January (Greg, Dec 23); publish from overnight-2026-12-27. Which day - your call on the week of Jan 4 card",
   "due": "2027-01-04",
   "owner": "Greg",
-  "link": "https://github.com/level5consulting/ai-success-patterns/blob/ops/records/staged-journey-library-move-2026-12-21.md"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-29-weekplan"
  },
  {
   "id": "P131",
@@ -231,10 +231,33 @@
   "workstream": "Learning",
   "plan": "Learning - Applied AI Foundations part 2 (Wed Dec 30)",
   "horizon": "This week",
-  "status": "Planned",
-  "nextStep": "Mon Dec 28: not today (4th skip in a row since Dec 18). Next card Wed Dec 30, same start - written Tue night",
+  "status": "Needs Greg",
+  "nextStep": "15 minutes, same start (Dec 28: not today). Card on the form for Wed Dec 30",
   "due": "2026-12-30",
   "owner": "Greg",
-  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-27-learning"
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-29-learning"
+ },
+ {
+  "id": "P134",
+  "workstream": "AI Success Patterns",
+  "plan": "Week of Jan 4 plan (first full week back, Sun-Thu runs)",
+  "horizon": "This week",
+  "status": "Needs Greg",
+  "nextStep": "Theme, Taco Jan 5, Thirsty Jan 7, library publish day, backlog day - your calls on the card. Trust the Detour has no draft yet - drafted Sun Jan 3 from your outline",
+  "due": "2027-01-03",
+  "owner": "Greg",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-29-weekplan"
+ },
+ {
+  "id": "P135",
+  "workstream": "AI Success Patterns",
+  "plan": "HubSpot packs check (Dec 29)",
+  "horizon": "This week",
+  "status": "Done",
+  "doneDate": "2026-12-29",
+  "nextStep": "No swap - main unchanged since Dec 18; all 8 zips current",
+  "due": "2026-12-29",
+  "owner": "Claude",
+  "link": "https://claude.ai/artifact/Qki5RDPiqT6N2orsZ9Vb4d#2026-12-29-packs"
  }
 ]

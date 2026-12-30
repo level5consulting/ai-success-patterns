@@ -746,14 +746,50 @@ Done: learning Not today, story skipped (answered Mon 11:28-11:29 AM CT); review
 2. ~~Taco Dec 29 card~~ - no post (Greg, Dec 23).
 3. Story card. (No learning card - Wednesday's is written Tuesday.)
 
-## Tuesday, December 29 - last run of 2026
+## Tuesday, December 29 - last run of 2026 - DONE (records/overnight-2026-12-29.md on ops; started 11:21 PM, no web)
+Done: no answers to apply (2026-12-28-story still open; no review Tue Dec 29); pack check - main (ad37c3c) unchanged since Dec 18, no swap; week of Jan 4 plan (records/week-plan-2027-01-04.md) and the sections above; learning card Wed Dec 30; story card. Found: no written Trust the Detour fable - drafted Sun Jan 3 from the outline. Form items 2026-12-29-weekplan, -packs, -learning, -story (orders 2026122911-14). Nothing published, no overnight branch.
 0. Greg's answers (2026-12-28-story); apply; review time. Next form order: 2026122911+.
 1. Pack check - main against the last swapped builds (starter Dec 9, library Dec 17). Unchanged = say so on a card; the swap is Greg's call (Thursday is a no-run day).
 2. ~~Thirsty Thursday Dec 31 card~~ - no post (Greg, Dec 23).
 3. **Week of Jan 4 plan** (records/week-plan-2027-01-04.md) - first full week back; Sun-Thu runs unless Greg says otherwise. Start from the "Week of Jan 4" carry-over list below. Ask about the theme on the card.
 4. Learning card for Wed Dec 30 (Applied AI Foundations part 2, same start - Mon Dec 28 was Not today, 4th skip since Dec 18). Story card. Agent feedback card is due on the first Thursday that runs (Thu Jan 7).
 
-## Week of Jan 4 - carried over (written Tue Dec 22 night; Tuesday Dec 29 night turns this into the plan)
+## Week of Jan 4 - plan records/week-plan-2027-01-04.md (written Tue Dec 29 night; Greg confirms on 2026-12-29-weekplan)
+Runs Sun Jan 3 - Thu Jan 7 unless Greg's card says otherwise. Theme, Taco Jan 5, Thirsty Jan 7, the library publish days and the backlog day are Greg's answers on 2026-12-29-weekplan - **if he hasn't answered by Sunday night, draft no posts, publish nothing, and ask again; the drafts and staging below still go ahead** (none of them publish). **Found Dec 29: there is no written Trust the Detour fable** - only the Dec 8 interview outline (records/fable-ideas/trust-the-detour-interview-2026-12-08.md). Draft it Sunday; clean copy only from the draft Greg approves.
+
+## Sunday, January 3
+0. Greg's answers (2026-12-28-story if still open, 2026-12-29-weekplan, -packs, -learning, -story); apply only what he accepted; review time (Dec 29 - Jan 2: log days with none as no review). Next form order: 2027010311+ (marketing helper uses 01-10).
+1. Plans in Motion weekly cleanup (Done cards with doneDate before Mon Jan 4 to plans-archive.json); weekly record - finalize the week of Dec 28.
+2. **Trust the Detour draft 1** - from the Dec 8 outline only, wizard series voice (records/fable-wizards-2026-11-16.md), Greg's lesson words exact, ~100-150 words, ending with the pattern name (Think Together, Not Alone), no explanation of the moral. New records/fable-2027-01-08/ folder. Review card (Approve / Change - see note). No image yet.
+3. Learning card Mon Jan 4 (Applied AI Foundations part 2 - from where his note says, or the same start). Story card.
+
+## Monday, January 4
+**In chat: AIs Need Correction Too LLM interview** (Greg, Dec 21). Marketing helper restarts.
+0. Greg's answers; apply; review time. Library: publish only on "publish" (in chat) - from overnight-2026-12-27 (b9c9ff2 + 3dbae36 + 756bc55), his uploaded images; rerun build_menu.py on main; mark 19 and The Staged Journey Published.
+1. **AIs Need Correction Too draft 1** - only from the interview record saved in chat (records/ais-need-correction-too-interview-2027-01-04.md or the name chat used); his words exact. No record = no draft; say so on the card. Propose the team on the form (3-5 named personas, adversarial voice, "who carries this?" seat, directors and above, never PMO) - no voices until he confirms.
+2. Taco Jan 5 card only if Greg gave a topic on the weekplan card (POSTING FORMAT, techniques file first). Story card.
+
+## Tuesday, January 5
+0. Greg's answers; apply; review time.
+1. AIs Need Correction Too team review - only with the team Greg confirmed (load the assemble-the-team skill; numbered list, persona in brackets, no recommendations, one decision at a time).
+2. **Stage library move: Iterate to the Destination** - on main if the held two published, otherwise on top of overnight-2026-12-27 so the menus carry all three. Publish / Hold card with a photo-realistic image prompt (records/image-style.md first) and the upload button.
+3. Learning card Wed Jan 6. Story card.
+
+## Wednesday, January 6
+**In chat: hosting follow-up interview** (BACKLOG, Greg Dec 28).
+0. Greg's answers; apply; review time.
+1. **Stage library move: AI as Amplifier, Not Foundation** (on top of Tuesday's). Publish / Hold card with image prompt and upload button.
+2. **Thursday pack card** (for Thursday morning): build_packs.py against the last swapped builds (starter Dec 9, library Dec 17). If Research Partner / The Staged Journey published, fresh library zips (21 skills) with direct download links; otherwise "no swap".
+3. **Trust the Detour clean copy + storybook image card** for Fri Jan 8 - only from the draft Greg approved (fable exception in records/image-style.md; upload button). If he hasn't approved draft 1, carry the review card instead and say so.
+4. Thirsty Jan 7 card only if Greg named a bourbon (his words only). Story card.
+
+## Thursday, January 7
+0. Greg's answers; apply; review time.
+1. **Week of Jan 11 plan** (records/week-plan-2027-01-11.md) and its sections here: EQ interview Mon Jan 11, Who can tell you you're wrong Wed Jan 13 (BACKLOG.md); library cadence; Fable Friday Jan 15 (Greg picks).
+2. **Agent feedback card** for Friday (one question per agent: Very / Somewhat / Not really + note).
+3. Learning card Fri Jan 8. Story card.
+
+## Week of Jan 4 - carried over (written Tue Dec 22 night; turned into the plan above Tue Dec 29 night - kept for reference)
 - **Library moves held to January (Greg, Dec 21):** Research Partner (b9c9ff2) and The Staged Journey (3dbae36) publish on "publish" only. Then Iterate to the Destination and AI as Amplifier if staged in the week of Dec 28. Images: Greg's uploads (his upload = approval).
 - **The Staged Journey:** "(coming soon)" dropped Sun Dec 27 (756bc55 on overnight-2026-12-27, on top of b9c9ff2 + 3dbae36 - publish from this branch). PwC figures: check at a [4 PM] web session in January (Greg, Dec 23). Image later.
 - **Library staging held to January (Greg, Dec 23):** Iterate to the Destination and AI as Amplifier were NOT staged in the week of Dec 28 - stage them in January after the two held moves publish.
