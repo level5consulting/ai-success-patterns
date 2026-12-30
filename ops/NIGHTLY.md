@@ -870,3 +870,11 @@ Greg's answers on the 2026-12-17-* items read and applied:
 
 ## Monday, December 28 - done in chat
 - Learning: Not today (4th skip in a row since Dec 18). Stories: skip. Backlog adds today: EQ Mon Jan 11, Who can tell you you're wrong Wed Jan 13, hosting follow-up interview Wed Jan 6.
+
+## Wednesday, December 30 - done in chat - don't redo
+- **Week of Jan 4 plan: Go.** No theme.
+- **Held library moves (Research Partner, The Staged Journey): Greg wants them Mon Jan 4.** Have both ready with a Publish card; still go live only on Greg's word "publish" in chat. Images still needed (Greg uploads; upload = approval).
+- **Taco 'bout AI Tue Jan 5: YES - topic "Onboard don't program"** (Greg's note). Mon night drafts in the posting format, Greg's words only, opening like a story out loud; the In the chat interview may be needed for his story.
+- **Thirsty Thursday Thu Jan 7: YES - "New Years eve recap"** (Greg's note). Needs Greg's own words on what he poured NYE - ask him Mon/Tue; draft only from his words.
+- **Backlog ranking and archive calls: Not this week.** Date to confirm with Greg (backlog rule).
+- Learning: not today (5th skip). Next card Mon Jan 4. Stories: skip. Packs: nothing to swap.
